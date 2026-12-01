@@ -1376,6 +1376,7 @@ CATEGORY_LABEL = {
 # `updated` con la fecha del día. Los 21 posts iniciales salieron el
 # 2026-05-23 (commit "6 posts long-tail"); el de Móstoles el 2026-10-01.
 POST_DATES = {
+    "limpieza-despues-incendio-vigas-madera-murcia": ("2026-12-01", "2026-12-01"),
     "seguro-cubre-limpieza-incendio": ("2026-05-23", "2026-11-26"),
     "cuanto-cuesta-limpieza-tras-incendio": ("2026-05-23", "2026-11-19"),
     "limpieza-despues-incendio-suelo-porcelanico-mostoles": ("2026-10-01", "2026-10-01"),
