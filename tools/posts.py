@@ -988,6 +988,93 @@ POSTS = [
               'calendario aplicable a todas las viviendas.')],
      'related': ['cuanto-cuesta-limpieza-tras-incendio',
                  'limpieza-despues-incendio-suelo-porcelanico-mostoles',
+                 'como-eliminar-olor-humo']},
+    # ---------------- 20261114-0902 · alpha ----------------
+    {'slug': 'limpieza-despues-incendio-portal-comunidad-paiporta',
+     'title': 'Limpieza después de incendio en Paiporta: por qué el portal tardó más de lo esperado',
+     'meta': 'Incendio eléctrico en Paiporta: el portal quedó negro de hollín. Qué puede hacer un vecino antes de que llegue el equipo, qué no debe tocar y por qué el orden de las fases cambia el resultado.',
+     'category': 'ciudad',
+     'quick_answer': 'Un incendio eléctrico en Paiporta dejó el portal de la comunidad completamente ennegrecido. La limpieza después del incendio tardó más de lo previsto en algunas zonas porque alguien había intentado limpiar en seco antes de llamar. Qué hace bien quien actúa rápido y qué error lo complica todo.',
+     'sections': [
+         {'h2': 'Llega el olor antes que nadie',
+          'paragraphs': [
+              '<img src="/assets/limpieza-despues-incendio-portal-comunidad-paiporta.webp" '
+              'width="1200" height="800" '
+              'alt="Técnico en escalera limpiando azulejos negros de hollín en portal de comunidad de vecinos en Paiporta tras incendio eléctrico" '
+              'loading="lazy">',
+              'Cuando hay un incendio en un edificio, los vecinos del portal lo saben antes de ver nada. '
+              'El olor a quemado baja por la escalera y se instala en el rellano. Después viene la imagen: '
+              'las paredes que eran blancas son negras. Los azulejos que brillaban están opacos. El techo '
+              'ha cambiado de color.',
+              'En una comunidad de Paiporta, un incendio eléctrico produjo exactamente eso. El humo subió '
+              'por el portal y se depositó en los azulejos de gres de suelo a techo. El aspecto era el de '
+              'un espacio completamente ahumado, aunque la estructura no había sufrido daños mayores.',
+              'La reacción natural de los vecinos fue querer limpiar. Y eso, en algunas zonas, complicó el '
+              'trabajo posterior.',
+          ]},
+         {'h2': 'Lo que un vecino puede hacer bien antes de que llegue el equipo',
+          'paragraphs': [
+              'No todo lo que se puede hacer es malo. Hay acciones que ayudan y no estropean nada:',
+              'Fotografiar el estado del portal desde distintos ángulos, con y sin flash. Esas fotos son '
+              'útiles para el seguro, para el administrador de finca y como registro del antes. Ventilar '
+              'el espacio sin forzar corrientes de aire que redistribuyan el hollín suelto. Avisar al '
+              'administrador de finca para que notifique el seguro antes de que nadie toque nada.',
+              'Lo que conviene no hacer: pasar trapos en seco por las paredes, usar agua sin producto '
+              'específico, ni encender la aspiradora doméstica para intentar retirar el hollín de las '
+              'superficies verticales.',
+          ]},
+         {'h2': 'Por qué el hollín fijado tarda más en salir',
+          'paragraphs': [
+              'El hollín seco sobre azulejo liso tiene una ventana de actuación. Mientras está en la '
+              'superficie, sin contacto y sin humedad, se puede retirar con aspiración y productos '
+              'adecuados de forma relativamente eficaz.',
+              'Cuando alguien frota en seco, el hollín se incrusta en las juntas y en cualquier '
+              'irregularidad de la superficie. Cuando alguien aplica agua sin producto específico, las '
+              'partículas se disuelven parcialmente y penetran. En el portal de Paiporta, las zonas que '
+              'nadie había tocado salieron más rápido que las que algún vecino había intentado limpiar '
+              'a su manera.',
+              'La '
+              '<a href="/servicios/limpieza-tras-incendio/">limpieza después de incendio</a> '
+              'requiere un orden: primero aspiración del hollín suelto, luego producto específico '
+              'aplicado de arriba abajo, luego aclarado. Saltarse el primer paso multiplica el tiempo '
+              'del segundo.',
+          ]},
+         {'h2': 'Qué se recupera y qué no',
+          'paragraphs': [
+              'El azulejo de gres es una superficie que aguanta bien la limpieza después de un incendio '
+              'cuando no ha habido calor directo. En el portal de Paiporta, los azulejos recuperaron su '
+              'color blanco original. Las fotos del antes y el después muestran el contraste completo.',
+              'Las juntas entre azulejos necesitaron más atención: son más porosas que la superficie lisa '
+              'y retienen el hollín con más fuerza. En algunos casos, las juntas muy afectadas necesitan '
+              'rejuntado posterior a la limpieza.',
+              'Los marcos de madera, las luminarias y el buzón también reciben hollín. Dependiendo del '
+              'material y del tiempo transcurrido, pueden limpiarse o necesitar sustitución.',
+              'Si el portal de tu comunidad ha sufrido un incendio, lo primero es documentar y no tocar. '
+              'Consulta también la sección de '
+              '<a href="/faq/">preguntas frecuentes sobre limpieza después de incendio</a> '
+              'o mira si cubrimos tu zona en '
+              '<a href="/limpieza-despues-de-incendio-valencia/">limpieza después de incendio en Valencia</a>. '
+              'Para recibir orientación paso a paso, llama al '
+              '<a href="tel:681811301">681 81 13 01</a>.',
+          ]},
+     ],
+     'howto_steps': [],
+     'faq': [
+         ('¿Qué hago si un vecino ha intentado limpiar el hollín antes de llamar a un profesional?',
+          'No estropees más. Deja de intentar limpiar y llama al profesional. Cuéntale qué se hizo y '
+          'en qué zonas: eso le permite ajustar el producto y la técnica para recuperar esas áreas, '
+          'aunque requieran más tiempo.'),
+         ('¿Se puede recuperar el color original de los azulejos del portal tras un incendio?',
+          'En la mayoría de los casos sí, si la superficie no ha sufrido calor directo intenso. El '
+          'azulejo de gres responde bien a la limpieza profesional. Las juntas pueden necesitar más '
+          'trabajo o rejuntado posterior.'),
+         ('¿Cuánto tiempo puede pasar desde el incendio hasta la limpieza sin que empeore?',
+          'Cuanto antes mejor, especialmente si hay humedad ambiental. El hollín seco se fija con la '
+          'humedad y el tiempo. En un portal cerrado, unas horas pueden marcar la diferencia en el '
+          'trabajo necesario.'),
+     ],
+     'related': ['limpieza-despues-incendio-suelo-porcelanico-mostoles',
+                 'que-hacer-despues-de-un-incendio',
                  'como-eliminar-olor-humo']}
 ]
 
