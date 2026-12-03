@@ -726,37 +726,208 @@ POSTS = [
         ],
         "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
     },
-    {
-        "slug": "seguro-no-cubre-limpieza-incendio",
-        "title": "Qué hacer si el seguro no cubre la limpieza tras incendio",
-        "meta": "Qué hacer si el seguro no cubre la limpieza tras incendio: revisa las cláusulas, pide informe pericial alternativo y financia el trabajo por fases si es necesario.",
-        "category": "seguros",
-        "quick_answer": "Si el seguro no cubre la limpieza tras incendio, primero revisa las cláusulas exactas que aplican y pide reclamación por escrito al Servicio de Atención al Cliente. En paralelo, prioriza la intervención: empieza por lo crítico (cocina y baño) y deja lo estético para una segunda fase. Una empresa profesional siempre puede planificar en etapas.",
-        "sections": [
-            {"h2": "Causas habituales de denegación",
-             "list_items": [
-                "Negligencia probada (por ejemplo, dejar olla en fuego desatendida).",
-                "Causa excluida en póliza (incendio intencional, sobrecargas de instalación no homologada).",
-                "Falta de mantenimiento de instalaciones eléctricas o de gas.",
-                "Retraso en avisar a la compañía.",
-             ]},
-            {"h2": "Qué puedes hacer",
-             "list_items": [
-                "Pedir el motivo exacto de denegación por escrito.",
-                "Presentar reclamación formal al SAC de la aseguradora.",
-                "Acudir al Defensor del Asegurado y, después, al Banco de España.",
-                "Encargar peritaje independiente que contradiga el de la aseguradora.",
-                "Planificar la limpieza en fases si el coste pesa.",
-             ]},
-        ],
-        "faq": [
-            ("¿Vale la pena pelearlo?",
-             "Casi siempre sí. Una buena memoria técnica revierte muchas denegaciones iniciales."),
-            ("¿Cuánto tarda una reclamación?",
-             "El SAC tiene 2 meses; el Banco de España resuelve en 6-12 meses."),
-        ],
-        "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
-    },
+    {'slug': 'seguro-no-cubre-limpieza-incendio',
+     'title': 'Qué hacer si el seguro no cubre la limpieza tras incendio: motivos, reclamación y plan '
+              'B',
+     'meta': 'El seguro no cubre la limpieza tras incendio: por qué deniegan, cómo reclamar al SAC, al '
+             'Defensor del Asegurado y a la DGSFP, qué plazos hay y cómo limpiar por fases mientras '
+             'tanto.',
+     'category': 'seguros',
+     'quick_answer': 'Si el seguro no cubre la limpieza tras incendio, pida la denegación por escrito '
+                     'con la cláusula exacta, reclame al Servicio de Atención al Cliente de la '
+                     'compañía y, si no responde o mantiene la negativa, a la Dirección General de '
+                     'Seguros. Mientras tanto, limpie por fases: primero lo que impide vivir en casa.',
+     'sections': [{'h2': 'Primero: ¿es una denegación o un recorte?',
+                   'paragraphs': ['La mayoría de los "no cubre" que vemos no son denegaciones '
+                                  'completas. Son recortes de una partida (la ozonización, los '
+                                  'textiles, la escalera), un sublímite de humo que se queda corto o '
+                                  'una valoración del perito por debajo del presupuesto. Cada caso se '
+                                  'pelea distinto, así que lo primero es saber exactamente qué le han '
+                                  'dicho y por qué.',
+                                  'Pida la respuesta por escrito, con el artículo de la póliza en que '
+                                  'se apoya y la cantidad que sí reconocen. Sin ese papel no hay '
+                                  'reclamación posible, y muchas compañías cambian de postura solo con '
+                                  'tener que ponerlo negro sobre blanco.']},
+                  {'h2': 'Por qué deniegan o recortan la limpieza',
+                   'paragraphs': ['Estos son los motivos que más se repiten y lo que hay detrás de '
+                                  'cada uno:'],
+                   'table': [('Motivo que dan', 'Qué suele haber detrás', 'Se puede discutir'),
+                             ('"La limpieza no es un daño cubierto"',
+                              'Confunden limpieza doméstica con descontaminación. El hollín y el humo '
+                              'son daños del incendio y el desescombro suele tener partida propia',
+                              'Sí, casi siempre'),
+                             ('Sublímite de humo y hollín',
+                              'La póliza cubre el humo con un tope bajo o solo si es "accidental y '
+                              'repentino"',
+                              'Depende del condicionado; un incendio es siempre repentino'),
+                             ('"Negligencia del asegurado"',
+                              'Sartén olvidada, vela, estufa. La ley solo excluye el dolo y la culpa '
+                              'grave; el descuido doméstico está cubierto',
+                              'Sí'),
+                             ('Causa excluida',
+                              'Instalación eléctrica no homologada, obras sin licencia, uso '
+                              'profesional de la vivienda sin declarar',
+                              'A veces; depende de lo que diga la póliza y de lo que pruebe el perito'),
+                             ('Retraso en dar el parte',
+                              'Más de siete días desde el siniestro (art. 16 de la Ley de Contrato de '
+                              'Seguro)',
+                              'Sí, si el retraso no causó perjuicio a la aseguradora'),
+                             ('Vivienda desocupada',
+                              'Segunda residencia vacía más días seguidos de los que permite la póliza',
+                              'Difícil si el plazo está en el condicionado'),
+                             ('Infraseguro',
+                              'Capitales asegurados muy por debajo del valor real; aplican la regla '
+                              'proporcional',
+                              'No, pero se puede discutir el valor real'),
+                             ('Valoración por debajo del presupuesto',
+                              'El perito no ha visto partidas, o el presupuesto no estaba desglosado',
+                              'Sí, con memoria y presupuesto por estancias')]},
+                  {'h2': 'Cómo reclamar, en orden',
+                   'paragraphs': ['El camino tiene tres escalones y no se puede saltar ninguno. Hay '
+                                  'que guardar justificante de cada paso, porque el siguiente escalón '
+                                  'pide prueba del anterior.',
+                                  '<strong>1. Servicio de Atención al Cliente o Defensor del Asegurado '
+                                  'de la compañía.</strong> Reclamación por escrito con sus datos, '
+                                  'número de póliza y de siniestro, los hechos, la cláusula que '
+                                  'considera mal aplicada, la documentación que aporta y la cantidad '
+                                  'que reclama. Pida acuse de recibo. La compañía tiene un plazo legal '
+                                  'para contestar: un mes según la normativa más reciente, dos meses '
+                                  'en los reglamentos más antiguos; compruebe cuál figura en su '
+                                  'póliza.',
+                                  '<strong>2. Servicio de Reclamaciones de la Dirección General de '
+                                  'Seguros y Fondos de Pensiones (DGSFP).</strong> Si la compañía no '
+                                  'contesta en plazo o mantiene la negativa, puede acudir a la DGSFP, '
+                                  'que es el supervisor público de los seguros en España. No es el '
+                                  'Banco de España, que supervisa bancos. Su informe no obliga a la '
+                                  'aseguradora a pagar, pero tiene peso: muchas compañías rectifican '
+                                  'antes de que llegue, y si llega a juicio el informe cuenta como '
+                                  'prueba.',
+                                  '<strong>3. Vía judicial.</strong> Si todo lo anterior falla, queda '
+                                  'la demanda. La acción por un siniestro de daños prescribe a los dos '
+                                  'años (art. 23 de la Ley de Contrato de Seguro), así que el reloj '
+                                  'corre desde el día del incendio, no desde la última carta. Para '
+                                  'importes de hasta 2.000 euros no hace falta abogado ni procurador; '
+                                  'por encima, sí, y conviene valorar si compensa.',
+                                  'Si el problema no es la cobertura sino la cantidad, hay un atajo: '
+                                  'el artículo 38 de la misma ley permite nombrar un perito propio y, '
+                                  'si no hay acuerdo con el de la compañía, un tercer perito cuyo '
+                                  'dictamen vincula a las dos partes. Lo explicamos en <a '
+                                  'href="/blog/como-reclamar-seguro-incendio/">cómo reclamar al seguro '
+                                  'tras un incendio</a> y en <a '
+                                  'href="/blog/plazos-seguro-incendio/">los plazos del seguro</a>.']},
+                  {'h2': 'Qué documentación convierte un "no" en un "sí"',
+                   'paragraphs': ['En nuestra experiencia, la mayoría de las denegaciones iniciales se '
+                                  'revierten con papel, no con llamadas. Lo que más pesa:'],
+                   'list_items': ['<strong>Fotos del estado inicial</strong> por estancia, antes de '
+                                  'que nadie limpiara nada. Si ya no las tiene, las nuestras de la '
+                                  'primera visita valen.',
+                                  '<strong>Presupuesto desglosado</strong> por estancias y conceptos, '
+                                  'separando continente y contenido, con la ozonización y los textiles '
+                                  'como partidas propias.',
+                                  '<strong>Memoria técnica</strong> que explique por qué el hollín no '
+                                  'se va con una limpieza doméstica: naturaleza ácida, porosidad del '
+                                  'yeso, olor en conductos y textiles. Es lo que diferencia un daño de '
+                                  'una suciedad.',
+                                  '<strong>Atestado de bomberos o policía</strong>, si lo hay, con la '
+                                  'causa probable. Desmonta la mayoría de las acusaciones de '
+                                  'negligencia.',
+                                  '<strong>Inventario</strong> de lo irrecuperable, con foto y '
+                                  'referencia.',
+                                  '<strong>El condicionado completo de la póliza</strong>, no solo las '
+                                  'condiciones particulares. Los sublímites y exclusiones están en el '
+                                  'general.']},
+                  {'h2': 'Mientras tanto: limpiar por fases',
+                   'paragraphs': ['Una reclamación tarda semanas o meses, y el hollín no espera: '
+                                  'pasadas 72 horas empieza a fijarse en el yeso y en los textiles, y '
+                                  'lo que hoy se limpia en un mes hay que reponerlo. Por eso, en '
+                                  'cuanto hay una denegación, planteamos la limpieza en etapas para '
+                                  'que el coste inmediato sea el mínimo y nada se pierda por esperar.'],
+                   'table': [('Fase', 'Qué incluye', 'Por qué va primero'),
+                             ('1. Habitable',
+                              'Cocina, baño y un dormitorio: hollín, desengrasado y ozonización de '
+                              'esas estancias; cuadro eléctrico y mecanismos si el fuego fue eléctrico',
+                              'Permite volver a dormir y cocinar en casa; evita el gasto de '
+                              'alojamiento'),
+                             ('2. Frenar el daño',
+                              'Limpieza en seco de paredes y techos del resto de estancias, retirada '
+                              'de textiles para tratamiento, conductos y extractor',
+                              'Lo que no se trate ahora se fija y pasa de limpieza a reposición'),
+                             ('3. Estético y reposición',
+                              'Repaso final, pintura por parte de un tercero, muebles y textiles '
+                              'irrecuperables',
+                              'Puede esperar a la resolución de la reclamación o al pago')]},
+                  {'h2': 'Errores que cierran la puerta a la reclamación',
+                   'list_items': ['<strong>Firmar la conformidad con la valoración</strong> para '
+                                  'cobrar algo rápido. Después es casi imposible reabrir.',
+                                  '<strong>Reclamar por teléfono.</strong> Solo cuenta lo escrito y '
+                                  'con acuse de recibo.',
+                                  '<strong>Saltarse el SAC</strong> y escribir directamente a la '
+                                  'DGSFP: la devuelven sin tramitar.',
+                                  '<strong>Limpiar o tirar cosas</strong> antes de documentar. Sin '
+                                  'fotos no hay partida.',
+                                  '<strong>Dejar pasar los dos años</strong> de prescripción mientras '
+                                  'se cruzan cartas.',
+                                  '<strong>Aceptar un "no" verbal</strong> sin pedir la cláusula. '
+                                  'Muchas veces no existe tal exclusión.']},
+                  {'h2': 'Qué hacemos nosotros cuando el seguro dice que no',
+                   'paragraphs': ['No somos abogados ni mediadores, y no podemos obligar a nadie a '
+                                  'pagar. Lo que sí hacemos: le entregamos la memoria técnica y el '
+                                  'presupuesto en el formato que la DGSFP y los peritos entienden, le '
+                                  'decimos por escrito qué partida consideramos mal recortada y por '
+                                  'qué, y planificamos la limpieza por fases para que el daño no '
+                                  'crezca mientras reclama. En las páginas de <a '
+                                  'href="/limpieza-despues-de-incendio-madrid/">Madrid</a>, <a '
+                                  'href="/limpieza-despues-de-incendio-valencia/">Valencia</a> y <a '
+                                  'href="/limpieza-despues-de-incendio-zaragoza/">Zaragoza</a> '
+                                  'explicamos cómo lo documentamos según el tipo de finca. Y si la '
+                                  'denegación nos parece sólida, también se lo decimos: hay casos que '
+                                  'no compensa pelear.']}],
+     'howto_steps': [{'name': 'Pida la denegación por escrito',
+                      'text': 'Con la cláusula exacta y la cantidad que sí reconocen. Sin ese '
+                              'documento no hay reclamación.'},
+                     {'name': 'Reúna la documentación',
+                      'text': 'Fotos iniciales, presupuesto desglosado, memoria técnica, atestado si '
+                              'lo hay, inventario y el condicionado general de la póliza.'},
+                     {'name': 'Reclame al SAC o al Defensor del Asegurado',
+                      'text': 'Por escrito, con acuse de recibo, citando la cláusula que cree mal '
+                              'aplicada y la cantidad que reclama. Guarde el justificante.'},
+                     {'name': 'Empiece la fase 1 de limpieza',
+                      'text': 'Cocina, baño y un dormitorio. No espere la respuesta para esto: cada '
+                              'día que pasa hay más superficie que ya no se recupera.'},
+                     {'name': 'Si no contestan en plazo o mantienen el no, acuda a la DGSFP',
+                      'text': 'Con copia de la reclamación al SAC y de su respuesta. Su informe no '
+                              'obliga, pero pesa.'},
+                     {'name': 'Si es solo cuestión de cantidad, perito propio',
+                      'text': 'Artículo 38 de la Ley de Contrato de Seguro: su perito, el de la '
+                              'compañía y, si no hay acuerdo, un tercero cuyo dictamen vincula.'}],
+     'faq': [('¿Merece la pena pelear una denegación?',
+              'Casi siempre, al menos hasta el SAC. Una memoria técnica bien hecha revierte muchas '
+              'negativas iniciales, sobre todo las que confunden limpieza doméstica con '
+              'descontaminación. Si la exclusión es clara y está en el condicionado, le diremos que no '
+              'compensa.'),
+             ('¿Cuánto tarda una reclamación?',
+              'El SAC de la compañía tiene un plazo legal para contestar, de uno a dos meses según la '
+              'normativa que aplique a su póliza. La DGSFP suele tardar varios meses más. La vía '
+              'judicial, más de un año. Por eso la limpieza no puede esperar a la reclamación.'),
+             ('¿Puedo reclamar directamente a la Dirección General de Seguros?',
+              'No. Exige prueba de haber reclamado antes al SAC o al Defensor del Asegurado de la '
+              'compañía y de que no han contestado en plazo o han dicho que no. Si se salta ese paso, '
+              'la devuelven.'),
+             ('El seguro dice que fue negligencia porque dejé la sartén al fuego. ¿Tienen razón?',
+              'Normalmente no. La Ley de Contrato de Seguro solo excluye el siniestro causado con dolo '
+              'o culpa grave. Un descuido doméstico es exactamente lo que cubre un seguro de hogar. '
+              'Pida la cláusula y el fundamento por escrito.'),
+             ('¿Quién paga la limpieza mientras reclamo?',
+              'Usted, al menos la fase 1. Si después el seguro paga, recupera lo adelantado. Por eso '
+              'planteamos la limpieza por fases: el gasto inmediato es el mínimo para poder vivir en '
+              'casa y para que el daño no crezca.'),
+             ('¿Y si lo que no cubre es la escalera o el patio?',
+              'Eso no es su seguro, es el de la comunidad de propietarios. Hable con el administrador '
+              'de fincas: la reclamación la presenta la comunidad contra su propia póliza, con el '
+              'presupuesto separado que le entregamos.')],
+     'related': ['seguro-cubre-limpieza-incendio',
+                 'como-reclamar-seguro-incendio',
+                 'plazos-seguro-incendio']},
     {
         "slug": "plazos-seguro-incendio",
         "title": "Plazos del seguro tras un incendio: cuándo recibirás el pago",
@@ -1463,6 +1634,8 @@ CATEGORY_LABEL = {
 # `updated` con la fecha del día. Los 21 posts iniciales salieron el
 # 2026-05-23 (commit "6 posts long-tail"); el de Móstoles el 2026-10-01.
 POST_DATES = {
+    "seguro-no-cubre-limpieza-incendio": ("2026-05-23", "2026-12-03"),
+    "limpieza-despues-incendio-portal-comunidad-paiporta": ("2026-12-03", "2026-12-03"),
     "limpieza-despues-incendio-vigas-madera-murcia": ("2026-12-01", "2026-12-01"),
     "seguro-cubre-limpieza-incendio": ("2026-05-23", "2026-11-26"),
     "cuanto-cuesta-limpieza-tras-incendio": ("2026-05-23", "2026-11-19"),
