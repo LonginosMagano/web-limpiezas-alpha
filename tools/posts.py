@@ -127,49 +127,236 @@ POSTS = [
         ],
         "related": ["como-eliminar-olor-humo", "que-hacer-despues-de-un-incendio"],
     },
-    {
-        "slug": "cuanto-cuesta-limpieza-tras-incendio",
-        "title": "Cuánto cuesta una limpieza tras incendio en una vivienda",
-        "meta": "Cuánto cuesta una limpieza tras incendio: rangos de precio por tipo (cocina, piso, local), qué incluye un presupuesto serio y cómo lo cubre el seguro.",
-        "category": "general",
-        "quick_answer": "Una limpieza tras incendio cuesta entre 800 y 3.000 euros para una cocina, entre 2.500 y 8.000 para un piso completo y entre 5.000 y 30.000 para un local o nave, según superficie y tipo de hollín. En la mayoría de pólizas de hogar el coste lo cubre el seguro con la memoria que entrega la empresa.",
-        "sections": [
-            {"h2": "Qué hace variar el precio",
-             "list_items": [
-                "Superficie afectada y nivel de hollín.",
-                "Tipo de combustión: cocina (grasa) vs eléctrica (carbón seco) vs sintéticos (pegajoso).",
-                "Necesidad o no de retirar textiles y mobiliario para tratamiento aparte.",
-                "Número de estancias que necesitan ozonización.",
-                "Si hace falta limpieza de fachada o trasteros además de la vivienda.",
-             ]},
-            {"h2": "Rangos orientativos (vivienda)",
-             "table": [
-                ("Tipo", "Rango habitual", "Plazo"),
-                ("Cocina pequeña con hollín local", "800 – 1.500 €", "1-2 días"),
-                ("Cocina con propagación a salón", "1.500 – 3.000 €", "2-3 días"),
-                ("Piso completo con hollín y olor", "2.500 – 8.000 €", "5-10 días"),
-                ("Vivienda grande / chalet", "6.000 – 15.000 €", "1-3 semanas"),
-                ("Local comercial pequeño", "3.000 – 8.000 €", "3-7 días"),
-                ("Nave industrial", "Desde 8.000 €", "Según superficie"),
-             ]},
-            {"h2": "Qué debe incluir un presupuesto serio",
-             "list_items": [
-                "Visita técnica gratuita previa.",
-                "Desglose por estancias y por concepto.",
-                "Memoria con fotos antes/después para el seguro incluida.",
-                "Tratamiento de olor (ozono/hidroxilo) incluido.",
-                "Garantía: si pasadas 48h hay olor residual, vuelta sin coste.",
-                "Plazo cerrado de ejecución.",
-             ]},
-        ],
-        "faq": [
-            ("¿Hay que pagar la visita técnica?",
-             "No. La visita y el presupuesto son gratis y sin compromiso."),
-            ("¿Quién paga si lo cubre el seguro?",
-             "Tú adelantas o pagamos contra la aseguradora, según la póliza. Lo dejamos claro antes."),
-        ],
-        "related": ["seguro-cubre-limpieza-incendio", "documentacion-perito-seguros", "limpieza-despues-incendio-suelo-porcelanico-mostoles"],
-    },
+    {'slug': 'cuanto-cuesta-limpieza-tras-incendio',
+     'title': 'Cuánto cuesta una limpieza tras incendio en 2026: precios por tipo de vivienda y qué '
+              'incluye',
+     'meta': 'Cuánto cuesta una limpieza tras incendio: rangos de precio por cocina, piso, chalet y '
+             'local, qué incluye un presupuesto serio, qué lo encarece y cómo lo paga el seguro.',
+     'category': 'general',
+     'quick_answer': 'Una limpieza tras incendio cuesta, orientativamente, entre 800 y 1.500 euros para una cocina con hollín localizado, entre 2.500 y 8.000 para un piso completo con olor en todas las estancias y desde 3.000 para un local. El precio real sale tras la visita técnica gratuita, y en la mayoría de pólizas de hogar lo cubre el seguro.',
+     'sections': [{'h2': 'Rangos orientativos por tipo de siniestro',
+                   'paragraphs': ['Estos son los rangos que manejamos al valorar una vivienda o un '
+                                  'local. Son orientativos: el precio cerrado lo damos por escrito '
+                                  'después de ver el daño, y no cambia salvo que al desmontar aparezca '
+                                  'algo que no se veía, y en ese caso se lo decimos antes de seguir.'],
+                   'table': [('Tipo de siniestro',
+                              'Rango habitual',
+                              'Plazo de trabajo',
+                              'Qué suele incluir'),
+                             ('Cocina pequeña con hollín localizado',
+                              '800 – 1.500 €',
+                              '1-2 días',
+                              'Campana, muebles altos, techo, azulejos y ozonización de la cocina'),
+                             ('Cocina con humo en salón y pasillo',
+                              '1.500 – 3.000 €',
+                              '2-3 días',
+                              'Lo anterior más paredes, techos y textiles del salón, ozonización por '
+                              'estancias'),
+                             ('Piso completo con hollín y olor',
+                              '2.500 – 8.000 €',
+                              '5-10 días',
+                              'Todas las estancias, armarios por dentro, conductos, textiles '
+                              'inventariados y memoria para el seguro'),
+                             ('Vivienda grande o chalet',
+                              '6.000 – 15.000 €',
+                              '1-3 semanas',
+                              'Varias plantas, escaleras, garaje y exteriores afectados'),
+                             ('Local comercial pequeño',
+                              '3.000 – 8.000 €',
+                              '3-7 días',
+                              'Sala, cocina o almacén, certificado de descontaminación para reabrir'),
+                             ('Nave industrial',
+                              'Desde 8.000 €',
+                              'Según superficie',
+                              'Trabajo en altura, maquinaria y turnos para no parar la producción')]},
+                  {'h2': 'Por qué en internet ves desde 500 hasta 4.000 euros por el mismo piso',
+                   'paragraphs': ['Si busca precios, verá dos mundos. Los portales de presupuestos '
+                                  'como Habitissimo publican medias de 5 a 7 euros por metro cuadrado '
+                                  'y ponen un piso de 90 metros en unos 500 euros. Las empresas '
+                                  'especializadas en descontaminación sitúan ese mismo piso entre '
+                                  '1.500 y 4.000 euros. No es que unos mientan: es que no hablan del '
+                                  'mismo trabajo.',
+                                  'Los 500 euros corresponden a una limpieza doméstica a fondo: '
+                                  'fregar, aspirar y ventilar. Eso elimina la suciedad visible, pero '
+                                  'no el hollín ácido que ya ha entrado en el yeso, ni el olor que se '
+                                  'ha quedado en los textiles y en los conductos. A las dos semanas la '
+                                  'casa vuelve a oler y la pared vuelve a manchar. Los 1.500 a 4.000 '
+                                  'euros corresponden a una limpieza técnica: esponja química en seco '
+                                  'capa a capa, desengrasado, ozonización dosificada por estancia, '
+                                  'textiles tratados fuera de la vivienda y una memoria fotográfica '
+                                  'que el perito acepta.',
+                                  'Nuestra recomendación es sencilla: pida siempre que le detallen qué '
+                                  'incluye el precio. Si la palabra ozono, hollín o memoria para el '
+                                  'seguro no aparece, está pagando una limpieza normal para un '
+                                  'problema que no lo es.']},
+                  {'h2': 'Qué hace variar el precio',
+                   'paragraphs': ['Ocho factores explican casi toda la diferencia entre un presupuesto '
+                                  'y otro:'],
+                   'list_items': ['<strong>Superficie afectada.</strong> No la de la vivienda, sino la '
+                                  'que ha tocado el humo. Una cocina cerrada con la puerta puesta es '
+                                  'un trabajo; una cocina abierta al salón es otro.',
+                                  '<strong>Tipo de hollín.</strong> El de aceite y grasa (cocina) es '
+                                  'viscoso y se desengrasa; el de un incendio eléctrico es seco y se '
+                                  'aspira; el de plásticos y sintéticos es pegajoso y es el que más '
+                                  'horas exige.',
+                                  '<strong>Tiempo transcurrido.</strong> Pasadas 72 horas el hollín '
+                                  'empieza a fijarse en el yeso y en la madera. Lo que el primer día '
+                                  'se limpia, a la semana hay que imprimar y pintar. Cuanto más tarde '
+                                  'nos llame, más superficie hay que reponer y más cuesta.',
+                                  '<strong>Textiles y mobiliario.</strong> Sofás, colchones, cortinas '
+                                  'y ropa se tratan fuera de la vivienda con un proceso específico. Es '
+                                  'una partida aparte y la más variable.',
+                                  '<strong>Número de estancias que hay que ozonizar.</strong> La '
+                                  'ozonización se dosifica por metros cúbicos y por tiempo; cada '
+                                  'estancia cerrada es una sesión.',
+                                  '<strong>Escombros y retirada.</strong> Muebles calcinados, '
+                                  'electrodomésticos y restos de obra necesitan contenedor y gestión '
+                                  'del residuo.',
+                                  '<strong>Acceso y altura.</strong> Un cuarto sin ascensor en una '
+                                  'finca antigua, techos de más de tres metros o una nave con cerchas '
+                                  'suponen más horas por metro.',
+                                  '<strong>Zonas comunes.</strong> Si el humo ha subido por la '
+                                  'escalera o el patio, el portal y los rellanos son un presupuesto '
+                                  'aparte, que va al seguro de la comunidad.']},
+                  {'h2': 'Por metros, por horas o por estancias: cómo se calcula de verdad',
+                   'paragraphs': ['Hay tres formas de presupuestar. Por metro cuadrado es la más '
+                                  'habitual en los portales, y la menos fiable, porque el hollín no se '
+                                  'reparte por igual en toda la casa. Por horas de cuadrilla es como '
+                                  'calculan internamente la mayoría de empresas del sector: una '
+                                  'cuadrilla de dos técnicos con su equipo tiene un coste por hora '
+                                  'que, multiplicado por los días de trabajo, da el grueso del precio.',
+                                  'Nosotros presupuestamos por estancias y por conceptos. Cada '
+                                  'habitación lleva sus partidas: paredes y techos, suelo, '
+                                  'carpintería, textiles, ozonización. Así el propietario ve qué paga '
+                                  'y el perito del seguro ve qué valora, estancia por estancia, con '
+                                  'las fotos del antes al lado. Es el formato que menos discusiones '
+                                  'genera después.']},
+                  {'h2': 'Qué partidas aparecen en un presupuesto y cuáles deberían ir incluidas',
+                   'paragraphs': ['Esta es la lista de conceptos que debería ver en cualquier '
+                                  'presupuesto de limpieza tras incendio, y cómo los tratamos '
+                                  'nosotros:'],
+                   'table': [('Partida', 'Cómo se cobra en el mercado', 'En nuestro presupuesto'),
+                             ('Visita técnica y valoración',
+                              'A veces se cobra como desplazamiento',
+                              'Gratuita y sin compromiso'),
+                             ('Memoria fotográfica para el seguro',
+                              'Suele ir aparte o no existe',
+                              'Incluida, por estancias, con fotos antes y después'),
+                             ('Limpieza de hollín en paredes, techos y suelos',
+                              'Por m² o por horas',
+                              'Por estancia, con el método (seco, desengrasado, aclarado) detallado'),
+                             ('Ozonización o hidroxilo',
+                              'Aparte, por sesión (los portales citan 90-150 € por sesión)',
+                              'Incluida en cada estancia tratada'),
+                             ('Textiles, ropa y mobiliario tapizado',
+                              'Aparte, por pieza o por kilo',
+                              'Aparte, con inventario pieza a pieza y lo irrecuperable documentado'),
+                             ('Retirada de escombros y residuos',
+                              'Contenedor y gestión aparte',
+                              'Aparte, con el coste del contenedor indicado antes'),
+                             ('Zonas comunes (portal, escalera, patio)',
+                              'Mezclado con la vivienda',
+                              'Presupuesto separado para el seguro de la comunidad'),
+                             ('Garantía de olor',
+                              'Rara vez por escrito',
+                              'Si a las 48 horas de la entrega queda olor, volvemos sin coste')]},
+                  {'h2': 'Tres escenarios tipo, con números',
+                   'paragraphs': ['Son escenarios orientativos para que se haga una idea, no facturas '
+                                  'de trabajos concretos.',
+                                  '<strong>Sartén que prende en una cocina de 9 metros, puerta '
+                                  'cerrada.</strong> Hollín de grasa en campana, muebles altos, techo '
+                                  'y azulejos; olor en el pasillo. Dos técnicos, dos días, una sesión '
+                                  'de ozono en cocina y otra en pasillo. Entre 900 y 1.400 euros. El '
+                                  'seguro del hogar lo suele cubrir íntegro.',
+                                  '<strong>Incendio eléctrico en el salón de un piso de 80 metros, '
+                                  'humo en todas las habitaciones.</strong> Hollín seco en paredes y '
+                                  'techos de toda la vivienda, armarios por dentro, ropa y cortinas a '
+                                  'tratar fuera, cuadro eléctrico y mecanismos a limpiar antes de dar '
+                                  'la luz. Dos técnicos, seis a ocho días, ozonización de cinco '
+                                  'estancias. Entre 3.500 y 6.000 euros más la partida de textiles.',
+                                  '<strong>Fuego en la cocina de un restaurante de 120 '
+                                  'metros.</strong> Campana y conductos, techo de la cocina, sala con '
+                                  'olor, cámara y almacén. Turnos de noche para abrir la sala al '
+                                  'tercer día. Entre 4.000 y 8.000 euros, con certificado de '
+                                  'descontaminación.',
+                                  'Si quiere ver cómo se traduce esto en una ciudad concreta, en las '
+                                  'páginas de <a '
+                                  'href="/limpieza-despues-de-incendio-madrid/">Madrid</a>, <a '
+                                  'href="/limpieza-despues-de-incendio-barcelona/">Barcelona</a> y <a '
+                                  'href="/limpieza-despues-de-incendio-valencia/">Valencia</a> '
+                                  'explicamos qué cambia según el tipo de finca de cada zona.']},
+                  {'h2': 'Cuándo lo paga el seguro y cuánto adelanta usted',
+                   'paragraphs': ['En la mayoría de pólizas de hogar la limpieza tras incendio entra '
+                                  'dentro de la cobertura de incendio, siempre que haya parte, memoria '
+                                  'fotográfica y presupuesto desglosado. Si el humo ha afectado a la '
+                                  'escalera, el portal o el patio, eso lo cubre el seguro de la '
+                                  'comunidad de propietarios, no el suyo. Por eso entregamos dos '
+                                  'presupuestos cuando hace falta.',
+                                  'Lo que sí puede tener que asumir: la franquicia de su póliza, si la '
+                                  'tiene; los conceptos que el perito deje fuera; y, en algunas '
+                                  'compañías, el adelanto del importe hasta que la aseguradora paga. '
+                                  'Lo habitual es que trabajemos directamente con el perito y que '
+                                  'usted no adelante nada, pero lo dejamos claro antes de empezar, no '
+                                  'después. Tiene el detalle en <a '
+                                  'href="/blog/seguro-cubre-limpieza-incendio/">qué cubre el seguro en '
+                                  'una limpieza tras incendio</a> y en <a '
+                                  'href="/blog/documentacion-perito-seguros/">qué documentación pide '
+                                  'el perito</a>.']},
+                  {'h2': 'Errores que encarecen la limpieza',
+                   'list_items': ['<strong>Pasar un trapo húmedo por la pared.</strong> Fija el hollín '
+                                  'en el yeso y convierte una limpieza en una imprimación y pintura.',
+                                  '<strong>Pintar encima.</strong> El olor atraviesa la pintura en '
+                                  'días y hay que volver a empezar, ahora con dos capas que quitar.',
+                                  '<strong>Esperar más de 72 horas.</strong> Cada día que pasa hay más '
+                                  'superficie que ya no se recupera.',
+                                  '<strong>Tirar cosas sin fotografiarlas.</strong> Lo que no está '
+                                  'documentado el seguro no lo repone.',
+                                  '<strong>Llevar la ropa a una tintorería normal.</strong> El lavado '
+                                  'en seco convencional sella el olor a humo en la fibra.',
+                                  '<strong>Usar ambientadores o velas.</strong> Enmascaran el olor y '
+                                  'dificultan medir si el tratamiento ha funcionado.']}],
+     'howto_steps': [{'name': 'Llame antes de tocar nada',
+                      'text': 'Cuanto menos se mueva, mejor valora el seguro y menos cuesta limpiar. '
+                              'Haga fotos generales de cada estancia desde la puerta.'},
+                     {'name': 'Pida la visita técnica',
+                      'text': 'Debe ser gratuita. Que miren armarios por dentro, conductos, cuadro '
+                              'eléctrico y zonas comunes, no solo la habitación del fuego.'},
+                     {'name': 'Exija el desglose por estancias y conceptos',
+                      'text': 'Paredes, techos, suelo, textiles, ozonización, escombros y zonas '
+                              'comunes, cada uno con su importe. Un precio único por metro cuadrado no '
+                              'sirve para el perito.'},
+                     {'name': 'Compruebe qué va incluido',
+                      'text': 'Memoria fotográfica, tratamiento de olor y garantía por escrito. Si van '
+                              'aparte, súmelos antes de comparar.'},
+                     {'name': 'Compare el plazo, no solo el precio',
+                      'text': 'Un presupuesto más barato que tarda tres semanas le cuesta tres semanas '
+                              'fuera de casa o con el negocio cerrado.'}],
+     'faq': [('¿Hay que pagar la visita técnica o el presupuesto?',
+              'No. La visita y el presupuesto son gratuitos y sin compromiso. Si una empresa le cobra '
+              'el desplazamiento para valorar, pregunte si lo descuenta del trabajo.'),
+             ('¿Por qué mi presupuesto es más caro que la media por metro cuadrado que he visto en '
+              'internet?',
+              'Porque esa media corresponde a una limpieza doméstica, no a una descontaminación. El '
+              'hollín ácido, la ozonización por estancias, los textiles tratados fuera y la memoria '
+              'para el seguro no están en esos 5 o 7 euros por metro.'),
+             ('¿Quién paga si lo cubre el seguro?',
+              'Lo normal es que trabajemos directamente con el perito y que usted no adelante nada, '
+              'salvo la franquicia si su póliza la tiene. Lo dejamos por escrito antes de empezar.'),
+             ('¿Cuánto cuesta solo quitar el olor a humo?',
+              'Si el hollín ya está limpio, la ozonización por estancia es la partida más pequeña. '
+              'Pero el olor que vuelve suele venir de hollín que sigue en algún sitio: conductos, '
+              'extractor, tambor de la persiana. Por eso no vendemos el olor por separado sin revisar '
+              'primero.'),
+             ('¿La limpieza de la escalera va en mi presupuesto?',
+              'No. Portal, escalera, ascensor y patio son zonas comunes y las cubre el seguro de la '
+              'comunidad. Preparamos un presupuesto aparte para el administrador de fincas.'),
+             ('¿El precio puede subir una vez empezado el trabajo?',
+              'Solo si al desmontar aparece daño que no se veía, por ejemplo hollín detrás de un '
+              'armario empotrado o en un falso techo. Se lo decimos ese mismo día, con fotos, y usted '
+              'decide antes de que sigamos.')],
+     'related': ['seguro-cubre-limpieza-incendio',
+                 'documentacion-perito-seguros',
+                 'cuanto-tarda-limpiarse-casa-tras-incendio']},
     {
         "slug": "limpiar-vivienda-quemada-por-donde-empezar",
         "title": "Necesito limpiar una vivienda quemada: por dónde empezar",
@@ -234,38 +421,225 @@ POSTS = [
         "related": ["como-eliminar-olor-humo", "que-hacer-despues-de-un-incendio"],
     },
     # ---------------- CLÚSTER SEGUROS ----------------
-    {
-        "slug": "seguro-cubre-limpieza-incendio",
-        "title": "¿La limpieza tras incendio la cubre el seguro?",
-        "meta": "¿La limpieza tras incendio la cubre el seguro? Qué dicen las pólizas de hogar y comunidad y cómo presentar la documentación para que paguen sin trabas.",
-        "category": "seguros",
-        "quick_answer": "En la mayoría de pólizas de hogar y comunidad, la limpieza tras incendio está cubierta como parte de la garantía de daños por incendio, siempre que se presente memoria con fotos antes/después y desglose por estancias. La empresa de limpieza entrega esa documentación lista para el perito, lo que acelera el pago del seguro.",
-        "sections": [
-            {"h2": "Qué cubre la garantía de incendio",
-             "list_items": [
-                "Daños directos del fuego.",
-                "Daños del humo y el hollín.",
-                "Daños por el agua o productos de extinción.",
-                "Limpieza, desescombro y descontaminación post-incendio.",
-                "En algunas pólizas, alojamiento alternativo si la vivienda no es habitable.",
-             ]},
-            {"h2": "Qué pide el perito normalmente",
-             "list_items": [
-                "Parte abierto en menos de 7 días desde el siniestro (mejor 24h).",
-                "Fotos generales y de detalle de los daños.",
-                "Presupuesto desglosado de la limpieza.",
-                "Memoria final con fotos antes/después por estancia.",
-                "Inventario de bienes muebles afectados.",
-             ]},
-        ],
-        "faq": [
-            ("¿Y si el seguro pone problemas?",
-             "Lo más habitual es que pidan más documentación. Por eso entregamos memoria lista y fotos por estancia desde el inicio."),
-            ("¿Hay franquicia?",
-             "Depende de la póliza. Lo revisas con tu mediador antes de aceptar el presupuesto."),
-        ],
-        "related": ["documentacion-perito-seguros", "como-reclamar-seguro-incendio", "plazos-seguro-incendio"],
-    },
+    {'slug': 'seguro-cubre-limpieza-incendio',
+     'title': '¿La limpieza tras incendio la cubre el seguro? Guía 2026',
+     'meta': '¿La limpieza tras incendio la cubre el seguro? Qué incluye la garantía de incendio, '
+             'continente y contenido, hogar frente a comunidad, exclusiones, plazos legales y cómo '
+             'cobrar sin trabas.',
+     'category': 'seguros',
+     'quick_answer': 'Sí, en la mayoría de pólizas de hogar la limpieza tras incendio está cubierta '
+                     'dentro de la garantía de incendio: daños del fuego, del humo y del hollín, de la '
+                     'extinción, desescombro y descontaminación. Hace falta dar el parte en siete '
+                     'días, no tocar nada antes de documentar y entregar al perito una memoria con '
+                     'fotos y presupuesto por estancias.',
+     'sections': [{'h2': 'Qué cubre la garantía de incendio de una póliza de hogar',
+                   'paragraphs': ['La garantía de incendio es la base de cualquier seguro de hogar y '
+                                  'casi nunca es opcional. Lo que cambia de una compañía a otra son '
+                                  'los límites, las franquicias y la letra pequeña de humo y hollín. '
+                                  'Esto es lo que suele incluir y dónde mirarlo en su póliza:'],
+                   'table': [('Concepto', 'Cobertura habitual', 'Dónde mirarlo'),
+                             ('Daños directos del fuego',
+                              'Cubiertos hasta el capital de continente y contenido',
+                              'Garantía de incendio, capitales asegurados'),
+                             ('Daños por humo y hollín',
+                              'Cubiertos si son consecuencia de un incendio; algunas pólizas los '
+                              'limitan a humo accidental y repentino',
+                              'Garantía de incendio o de humo, límites por garantía'),
+                             ('Daños por la extinción (agua, espuma, polvo)',
+                              'Cubiertos como parte del siniestro',
+                              'Garantía de incendio'),
+                             ('Desescombro y limpieza',
+                              'Cubiertos, a veces con un límite propio (porcentaje del capital)',
+                              'Gastos de desescombro y salvamento'),
+                             ('Descontaminación y tratamiento del olor',
+                              'Cubiertos cuando forman parte del presupuesto de limpieza aceptado por '
+                              'el perito',
+                              'Garantía de incendio, presupuesto desglosado'),
+                             ('Reposición de muebles, ropa y electrodomésticos',
+                              'Cubiertos hasta el capital de contenido, a valor de nuevo o real según '
+                              'póliza',
+                              'Capital de contenido, valor de reposición'),
+                             ('Alojamiento alternativo',
+                              'En muchas pólizas, si la vivienda no es habitable, con límite de días o '
+                              'importe',
+                              'Inhabitabilidad de la vivienda'),
+                             ('Daños causados a vecinos',
+                              'Cubiertos por la responsabilidad civil de la póliza',
+                              'Responsabilidad civil familiar o del inmueble')]},
+                  {'h2': 'Continente y contenido: por qué importa en una limpieza',
+                   'paragraphs': ['La póliza reparte la vivienda en dos capitales. El '
+                                  '<strong>continente</strong> es lo que no se puede llevar: paredes, '
+                                  'techos, suelos, puertas, instalaciones fijas, cocina amueblada. El '
+                                  '<strong>contenido</strong> es todo lo demás: muebles, ropa, '
+                                  'electrodomésticos, cortinas, libros. Una limpieza tras incendio '
+                                  'toca los dos, y el perito valora cada partida contra su capital.',
+                                  'Esto tiene una consecuencia práctica: si su contenido está '
+                                  'asegurado por 20.000 euros y la ropa, los sofás y los colchones que '
+                                  'hay que tratar o reponer suman más, la compañía paga hasta el '
+                                  'límite. Y si el capital del continente es muy inferior al valor '
+                                  'real de la vivienda, puede aplicarse la regla proporcional de '
+                                  'infraseguro que recoge la Ley de Contrato de Seguro: la aseguradora '
+                                  'indemniza en la misma proporción en que estaba asegurado el bien. '
+                                  'Revise los capitales antes de que haga falta; después del incendio '
+                                  'ya no se pueden cambiar.',
+                                  'Por eso nuestra memoria separa siempre las partidas de continente '
+                                  '(paredes, techos, suelos, carpintería) de las de contenido '
+                                  '(textiles tratados, mobiliario recuperado, mobiliario irrecuperable '
+                                  'inventariado). Al perito le facilita el trabajo y al propietario le '
+                                  'evita que una partida se quede sin asignar.']},
+                  {'h2': 'Hogar o comunidad: quién paga cada parte',
+                   'paragraphs': ['Cuando el humo sale de la vivienda, entra en juego el seguro de la '
+                                  'comunidad de propietarios. La regla general es sencilla, pero '
+                                  'conviene tenerla clara antes de pedir presupuesto:'],
+                   'table': [('Elemento afectado', 'Qué póliza lo cubre'),
+                             ('Interior de la vivienda donde empezó el fuego',
+                              'Seguro de hogar del propietario (o del inquilino, según su póliza de '
+                              'contenido)'),
+                             ('Portal, escalera, rellanos, ascensor, patio de luces',
+                              'Seguro de la comunidad de propietarios'),
+                             ('Fachada, cubierta, bajantes y conductos comunes',
+                              'Seguro de la comunidad'),
+                             ('Vivienda de un vecino manchada por el humo',
+                              'Su propio seguro de hogar, que después puede repetir contra la '
+                              'responsabilidad civil del causante'),
+                             ('Garaje y trasteros comunitarios',
+                              'Seguro de la comunidad, salvo que el trastero esté asegurado como anexo '
+                              'de la vivienda')]},
+                  {'h2': 'Lo que puede quedar fuera',
+                   'paragraphs': ['La garantía de incendio es amplia, pero hay cinco situaciones en '
+                                  'las que el seguro recorta o deniega. Conviene conocerlas antes de '
+                                  'discutir con el perito:'],
+                   'list_items': ['<strong>Franquicia.</strong> Si su póliza la tiene, se descuenta de '
+                                  'la indemnización. No es un recorte de cobertura, pero sorprende si '
+                                  'no se sabía.',
+                                  '<strong>Límites de humo y hollín.</strong> Algunas compañías cubren '
+                                  'el humo solo cuando es accidental y repentino, con un sublímite, y '
+                                  'excluyen la acción continuada del humo (una chimenea que ahúma '
+                                  'durante meses). Un incendio es siempre repentino, pero el sublímite '
+                                  'puede ser bajo.',
+                                  '<strong>Dolo o culpa grave.</strong> La ley excluye el siniestro '
+                                  'causado de mala fe por el asegurado. Un descuido corriente, como '
+                                  'una sartén olvidada o una vela, no es culpa grave y está cubierto.',
+                                  '<strong>Vivienda desocupada.</strong> Muchas pólizas reducen o '
+                                  'excluyen coberturas si la vivienda lleva más de un número de días '
+                                  'seguidos sin habitar. Revise ese plazo si es segunda residencia.',
+                                  '<strong>Infraseguro y mejoras.</strong> Si los capitales son '
+                                  'inferiores al valor real, la indemnización se reduce en proporción. '
+                                  'Y el seguro repone lo que había, no una reforma mejor.']},
+                  {'h2': 'Plazos que marca la Ley de Contrato de Seguro',
+                   'paragraphs': ['Tres plazos conviene tener apuntados. El primero es suyo: el '
+                                  'artículo 16 de la Ley de Contrato de Seguro obliga a comunicar el '
+                                  'siniestro en un máximo de siete días desde que se conoce, salvo que '
+                                  'la póliza dé más. Si se pasa, la aseguradora puede reclamarle los '
+                                  'daños que ese retraso le haya causado; en la práctica, cuanto antes '
+                                  'abra el parte, antes viene el perito.',
+                                  'El segundo es de la compañía: según el artículo 18, debe pagar en '
+                                  'los cuarenta días siguientes a la declaración del siniestro, al '
+                                  'menos, el importe mínimo de lo que pueda deber, aunque la '
+                                  'valoración completa tarde más. Si se retrasa sin causa justificada, '
+                                  'el artículo 20 prevé intereses de demora.',
+                                  'El tercero es el de los peritos: si no hay acuerdo sobre el '
+                                  'importe, el artículo 38 permite que cada parte nombre un perito y, '
+                                  'si estos tampoco se ponen de acuerdo, un tercer perito. Es un '
+                                  'procedimiento que casi nunca hace falta cuando la memoria y el '
+                                  'presupuesto están bien hechos desde el principio, pero existe. Lo '
+                                  'explicamos con detalle en <a '
+                                  'href="/blog/como-reclamar-seguro-incendio/">cómo reclamar al seguro '
+                                  'tras un incendio</a> y en <a '
+                                  'href="/blog/plazos-seguro-incendio/">los plazos del seguro</a>.']},
+                  {'h2': 'Qué pide el perito y qué le entregamos nosotros',
+                   'paragraphs': ['El perito no decide si le gusta la empresa de limpieza: decide si '
+                                  'el daño está documentado y si el presupuesto es razonable para ese '
+                                  'daño. Por eso lo que más acelera el pago es la documentación, no la '
+                                  'insistencia. Esto es lo que le pide y lo que le entregamos:'],
+                   'list_items': ['<strong>Parte abierto</strong> con fecha, hora aproximada, origen '
+                                  'probable y estancias afectadas.',
+                                  '<strong>Fotos del estado inicial</strong>, generales y de detalle, '
+                                  'por estancia, antes de que nadie mueva nada. Las hacemos en la '
+                                  'primera visita.',
+                                  '<strong>Presupuesto desglosado</strong> por estancias y conceptos: '
+                                  'paredes y techos, suelos, carpintería, textiles, ozonización, '
+                                  'escombros. Separando continente y contenido.',
+                                  '<strong>Inventario</strong> de los bienes irrecuperables, con foto, '
+                                  'descripción y, si existe, factura o referencia.',
+                                  '<strong>Memoria final</strong> con fotos antes y después por '
+                                  'estancia, metros tratados, producto y horas por fase. Tiene el '
+                                  'detalle en <a href="/blog/documentacion-perito-seguros/">qué '
+                                  'documentación pide el perito</a>.']},
+                  {'h2': 'Errores que hacen que el seguro recorte',
+                   'list_items': ['<strong>Limpiar antes de que venga el perito o de hacer '
+                                  'fotos.</strong> Lo que ya no se ve no se indemniza.',
+                                  '<strong>Tirar muebles, ropa o electrodomésticos sin '
+                                  'fotografiarlos.</strong> Sin foto no hay partida de contenido.',
+                                  '<strong>Aceptar un presupuesto por metro cuadrado sin '
+                                  'desglose.</strong> El perito no puede asignarlo a continente y '
+                                  'contenido y lo recorta.',
+                                  '<strong>Firmar la conformidad con la primera valoración</strong> '
+                                  'sin comparar con el presupuesto de limpieza. Después es mucho más '
+                                  'difícil reabrir.',
+                                  '<strong>Dejar pasar los siete días</strong> para dar el parte, o '
+                                  'darlo sin mencionar el humo en las estancias donde no hubo fuego.',
+                                  '<strong>Mezclar zonas comunes y vivienda</strong> en un solo '
+                                  'presupuesto cuando son dos seguros distintos.']},
+                  {'h2': 'Cómo funciona en la práctica, ciudad a ciudad',
+                   'paragraphs': ['El proceso es el mismo en todas las comunidades donde trabajamos, pero el tipo de finca cambia '
+                                  'lo que el perito ve. En las fincas antiguas de <a '
+                                  'href="/limpieza-despues-de-incendio-madrid/">Madrid</a> y <a '
+                                  'href="/limpieza-despues-de-incendio-barcelona/">Barcelona</a> la '
+                                  'discusión suele estar en las molduras, la madera y los suelos '
+                                  'originales: ¿se limpian o se reponen? En los corrales y casas de '
+                                  'patio de <a '
+                                  'href="/limpieza-despues-de-incendio-sevilla/">Sevilla</a>, en qué '
+                                  'parte es comunidad y qué parte es vivienda. En las páginas de cada '
+                                  'ciudad explicamos cómo lo documentamos para que el perito tenga la '
+                                  'respuesta antes de preguntar.']}],
+     'howto_steps': [{'name': 'Abra el parte en 24 horas',
+                      'text': 'Por teléfono o por la app de la compañía. Indique estancias afectadas '
+                              'por fuego y por humo, aunque sean distintas. Tiene siete días por ley, '
+                              'pero cada día cuenta para el hollín.'},
+                     {'name': 'No toque nada y haga fotos',
+                      'text': 'Generales desde la puerta de cada estancia y de detalle de lo dañado. '
+                              'No limpie, no tire, no ventile con el aire acondicionado.'},
+                     {'name': 'Llame a la empresa de limpieza antes que al reformista',
+                      'text': 'La visita técnica es gratuita y documenta el estado inicial. El '
+                              'presupuesto desglosado es lo que el perito va a valorar.'},
+                     {'name': 'Pida dos presupuestos si hay zonas comunes',
+                      'text': 'Uno para su seguro (vivienda) y otro para el administrador de fincas '
+                              '(escalera, patio, ascensor).'},
+                     {'name': 'Entregue al perito la memoria y el inventario',
+                      'text': 'Con fotos antes y después, continente y contenido separados. Guarde '
+                              'copia de todo lo que envíe.'},
+                     {'name': 'Compare la valoración con el presupuesto antes de firmar',
+                      'text': 'Si hay diferencias, pida por escrito qué partidas recorta y por qué. '
+                              'Firmar la conformidad cierra la puerta.'}],
+     'faq': [('¿El seguro cubre la limpieza si el incendio fue culpa mía (una sartén, una vela)?',
+              'Sí. La ley solo excluye el siniestro causado de mala fe o por culpa grave del '
+              'asegurado. Un descuido doméstico es exactamente lo que el seguro de hogar está pensado '
+              'para cubrir.'),
+             ('Soy inquilino. ¿Quién paga?',
+              'El continente lo cubre el seguro del propietario; el contenido, el suyo si tiene póliza '
+              'de inquilino. Si no la tiene, su ropa y sus muebles quedan fuera salvo que el '
+              'propietario los tuviera asegurados. La limpieza de paredes y techos va con el seguro '
+              'del propietario.'),
+             ('¿Cubre el olor a humo en habitaciones donde no hubo fuego?',
+              'Sí, el humo y el hollín son consecuencia del incendio y forman parte del mismo '
+              'siniestro. Menciónelo en el parte y asegúrese de que el presupuesto incluye la '
+              'ozonización de esas estancias; si no aparece, el perito no la valorará.'),
+             ('¿Tengo que adelantar el dinero?',
+              'Depende de la compañía y de la póliza. Lo habitual es que trabajemos directamente con '
+              'el perito y que usted solo asuma la franquicia si la tiene. Lo dejamos por escrito '
+              'antes de empezar.'),
+             ('¿Y si el seguro dice que la limpieza no está cubierta?',
+              'Pida la denegación por escrito con el artículo de la póliza en que se apoya. Muchas '
+              'veces es un sublímite de humo o una partida mal asignada, no una exclusión real. En qué '
+              'hacer cuando el seguro no cubre la limpieza explicamos cómo reclamar.'),
+             ('¿Cuánto tarda el seguro en pagar?',
+              'Por ley debe abonar el importe mínimo en cuarenta días desde el parte. La valoración '
+              'completa suele resolverse en pocas semanas cuando la memoria y el presupuesto están '
+              'desglosados; cuando faltan fotos o inventario, se alarga meses.')],
+     'related': ['seguro-no-cubre-limpieza-incendio',
+                 'documentacion-perito-seguros',
+                 'seguro-hogar-vs-comunidad-incendio']},
     {
         "slug": "documentacion-perito-seguros",
         "title": "Qué documentación pide el perito de seguros tras un incendio",
@@ -352,37 +726,208 @@ POSTS = [
         ],
         "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
     },
-    {
-        "slug": "seguro-no-cubre-limpieza-incendio",
-        "title": "Qué hacer si el seguro no cubre la limpieza tras incendio",
-        "meta": "Qué hacer si el seguro no cubre la limpieza tras incendio: revisa las cláusulas, pide informe pericial alternativo y financia el trabajo por fases si es necesario.",
-        "category": "seguros",
-        "quick_answer": "Si el seguro no cubre la limpieza tras incendio, primero revisa las cláusulas exactas que aplican y pide reclamación por escrito al Servicio de Atención al Cliente. En paralelo, prioriza la intervención: empieza por lo crítico (cocina y baño) y deja lo estético para una segunda fase. Una empresa profesional siempre puede planificar en etapas.",
-        "sections": [
-            {"h2": "Causas habituales de denegación",
-             "list_items": [
-                "Negligencia probada (por ejemplo, dejar olla en fuego desatendida).",
-                "Causa excluida en póliza (incendio intencional, sobrecargas de instalación no homologada).",
-                "Falta de mantenimiento de instalaciones eléctricas o de gas.",
-                "Retraso en avisar a la compañía.",
-             ]},
-            {"h2": "Qué puedes hacer",
-             "list_items": [
-                "Pedir el motivo exacto de denegación por escrito.",
-                "Presentar reclamación formal al SAC de la aseguradora.",
-                "Acudir al Defensor del Asegurado y, después, al Banco de España.",
-                "Encargar peritaje independiente que contradiga el de la aseguradora.",
-                "Planificar la limpieza en fases si el coste pesa.",
-             ]},
-        ],
-        "faq": [
-            ("¿Vale la pena pelearlo?",
-             "Casi siempre sí. Una buena memoria técnica revierte muchas denegaciones iniciales."),
-            ("¿Cuánto tarda una reclamación?",
-             "El SAC tiene 2 meses; el Banco de España resuelve en 6-12 meses."),
-        ],
-        "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
-    },
+    {'slug': 'seguro-no-cubre-limpieza-incendio',
+     'title': 'Qué hacer si el seguro no cubre la limpieza tras incendio: motivos, reclamación y plan '
+              'B',
+     'meta': 'El seguro no cubre la limpieza tras incendio: por qué deniegan, cómo reclamar al SAC, al '
+             'Defensor del Asegurado y a la DGSFP, qué plazos hay y cómo limpiar por fases mientras '
+             'tanto.',
+     'category': 'seguros',
+     'quick_answer': 'Si el seguro no cubre la limpieza tras incendio, pida la denegación por escrito '
+                     'con la cláusula exacta, reclame al Servicio de Atención al Cliente de la '
+                     'compañía y, si no responde o mantiene la negativa, a la Dirección General de '
+                     'Seguros. Mientras tanto, limpie por fases: primero lo que impide vivir en casa.',
+     'sections': [{'h2': 'Primero: ¿es una denegación o un recorte?',
+                   'paragraphs': ['La mayoría de los "no cubre" que vemos no son denegaciones '
+                                  'completas. Son recortes de una partida (la ozonización, los '
+                                  'textiles, la escalera), un sublímite de humo que se queda corto o '
+                                  'una valoración del perito por debajo del presupuesto. Cada caso se '
+                                  'pelea distinto, así que lo primero es saber exactamente qué le han '
+                                  'dicho y por qué.',
+                                  'Pida la respuesta por escrito, con el artículo de la póliza en que '
+                                  'se apoya y la cantidad que sí reconocen. Sin ese papel no hay '
+                                  'reclamación posible, y muchas compañías cambian de postura solo con '
+                                  'tener que ponerlo negro sobre blanco.']},
+                  {'h2': 'Por qué deniegan o recortan la limpieza',
+                   'paragraphs': ['Estos son los motivos que más se repiten y lo que hay detrás de '
+                                  'cada uno:'],
+                   'table': [('Motivo que dan', 'Qué suele haber detrás', 'Se puede discutir'),
+                             ('"La limpieza no es un daño cubierto"',
+                              'Confunden limpieza doméstica con descontaminación. El hollín y el humo '
+                              'son daños del incendio y el desescombro suele tener partida propia',
+                              'Sí, casi siempre'),
+                             ('Sublímite de humo y hollín',
+                              'La póliza cubre el humo con un tope bajo o solo si es "accidental y '
+                              'repentino"',
+                              'Depende del condicionado; un incendio es siempre repentino'),
+                             ('"Negligencia del asegurado"',
+                              'Sartén olvidada, vela, estufa. La ley solo excluye el dolo y la culpa '
+                              'grave; el descuido doméstico está cubierto',
+                              'Sí'),
+                             ('Causa excluida',
+                              'Instalación eléctrica no homologada, obras sin licencia, uso '
+                              'profesional de la vivienda sin declarar',
+                              'A veces; depende de lo que diga la póliza y de lo que pruebe el perito'),
+                             ('Retraso en dar el parte',
+                              'Más de siete días desde el siniestro (art. 16 de la Ley de Contrato de '
+                              'Seguro)',
+                              'Sí, si el retraso no causó perjuicio a la aseguradora'),
+                             ('Vivienda desocupada',
+                              'Segunda residencia vacía más días seguidos de los que permite la póliza',
+                              'Difícil si el plazo está en el condicionado'),
+                             ('Infraseguro',
+                              'Capitales asegurados muy por debajo del valor real; aplican la regla '
+                              'proporcional',
+                              'No, pero se puede discutir el valor real'),
+                             ('Valoración por debajo del presupuesto',
+                              'El perito no ha visto partidas, o el presupuesto no estaba desglosado',
+                              'Sí, con memoria y presupuesto por estancias')]},
+                  {'h2': 'Cómo reclamar, en orden',
+                   'paragraphs': ['El camino tiene tres escalones y no se puede saltar ninguno. Hay '
+                                  'que guardar justificante de cada paso, porque el siguiente escalón '
+                                  'pide prueba del anterior.',
+                                  '<strong>1. Servicio de Atención al Cliente o Defensor del Asegurado '
+                                  'de la compañía.</strong> Reclamación por escrito con sus datos, '
+                                  'número de póliza y de siniestro, los hechos, la cláusula que '
+                                  'considera mal aplicada, la documentación que aporta y la cantidad '
+                                  'que reclama. Pida acuse de recibo. La compañía tiene un plazo legal '
+                                  'para contestar: un mes según la normativa más reciente, dos meses '
+                                  'en los reglamentos más antiguos; compruebe cuál figura en su '
+                                  'póliza.',
+                                  '<strong>2. Servicio de Reclamaciones de la Dirección General de '
+                                  'Seguros y Fondos de Pensiones (DGSFP).</strong> Si la compañía no '
+                                  'contesta en plazo o mantiene la negativa, puede acudir a la DGSFP, '
+                                  'que es el supervisor público de los seguros en España. No es el '
+                                  'Banco de España, que supervisa bancos. Su informe no obliga a la '
+                                  'aseguradora a pagar, pero tiene peso: muchas compañías rectifican '
+                                  'antes de que llegue, y si llega a juicio el informe cuenta como '
+                                  'prueba.',
+                                  '<strong>3. Vía judicial.</strong> Si todo lo anterior falla, queda '
+                                  'la demanda. La acción por un siniestro de daños prescribe a los dos '
+                                  'años (art. 23 de la Ley de Contrato de Seguro), así que el reloj '
+                                  'corre desde el día del incendio, no desde la última carta. Para '
+                                  'importes de hasta 2.000 euros no hace falta abogado ni procurador; '
+                                  'por encima, sí, y conviene valorar si compensa.',
+                                  'Si el problema no es la cobertura sino la cantidad, hay un atajo: '
+                                  'el artículo 38 de la misma ley permite nombrar un perito propio y, '
+                                  'si no hay acuerdo con el de la compañía, un tercer perito cuyo '
+                                  'dictamen vincula a las dos partes. Lo explicamos en <a '
+                                  'href="/blog/como-reclamar-seguro-incendio/">cómo reclamar al seguro '
+                                  'tras un incendio</a> y en <a '
+                                  'href="/blog/plazos-seguro-incendio/">los plazos del seguro</a>.']},
+                  {'h2': 'Qué documentación convierte un "no" en un "sí"',
+                   'paragraphs': ['En nuestra experiencia, la mayoría de las denegaciones iniciales se '
+                                  'revierten con papel, no con llamadas. Lo que más pesa:'],
+                   'list_items': ['<strong>Fotos del estado inicial</strong> por estancia, antes de '
+                                  'que nadie limpiara nada. Si ya no las tiene, las nuestras de la '
+                                  'primera visita valen.',
+                                  '<strong>Presupuesto desglosado</strong> por estancias y conceptos, '
+                                  'separando continente y contenido, con la ozonización y los textiles '
+                                  'como partidas propias.',
+                                  '<strong>Memoria técnica</strong> que explique por qué el hollín no '
+                                  'se va con una limpieza doméstica: naturaleza ácida, porosidad del '
+                                  'yeso, olor en conductos y textiles. Es lo que diferencia un daño de '
+                                  'una suciedad.',
+                                  '<strong>Atestado de bomberos o policía</strong>, si lo hay, con la '
+                                  'causa probable. Desmonta la mayoría de las acusaciones de '
+                                  'negligencia.',
+                                  '<strong>Inventario</strong> de lo irrecuperable, con foto y '
+                                  'referencia.',
+                                  '<strong>El condicionado completo de la póliza</strong>, no solo las '
+                                  'condiciones particulares. Los sublímites y exclusiones están en el '
+                                  'general.']},
+                  {'h2': 'Mientras tanto: limpiar por fases',
+                   'paragraphs': ['Una reclamación tarda semanas o meses, y el hollín no espera: '
+                                  'pasadas 72 horas empieza a fijarse en el yeso y en los textiles, y '
+                                  'lo que hoy se limpia en un mes hay que reponerlo. Por eso, en '
+                                  'cuanto hay una denegación, planteamos la limpieza en etapas para '
+                                  'que el coste inmediato sea el mínimo y nada se pierda por esperar.'],
+                   'table': [('Fase', 'Qué incluye', 'Por qué va primero'),
+                             ('1. Habitable',
+                              'Cocina, baño y un dormitorio: hollín, desengrasado y ozonización de '
+                              'esas estancias; cuadro eléctrico y mecanismos si el fuego fue eléctrico',
+                              'Permite volver a dormir y cocinar en casa; evita el gasto de '
+                              'alojamiento'),
+                             ('2. Frenar el daño',
+                              'Limpieza en seco de paredes y techos del resto de estancias, retirada '
+                              'de textiles para tratamiento, conductos y extractor',
+                              'Lo que no se trate ahora se fija y pasa de limpieza a reposición'),
+                             ('3. Estético y reposición',
+                              'Repaso final, pintura por parte de un tercero, muebles y textiles '
+                              'irrecuperables',
+                              'Puede esperar a la resolución de la reclamación o al pago')]},
+                  {'h2': 'Errores que cierran la puerta a la reclamación',
+                   'list_items': ['<strong>Firmar la conformidad con la valoración</strong> para '
+                                  'cobrar algo rápido. Después es casi imposible reabrir.',
+                                  '<strong>Reclamar por teléfono.</strong> Solo cuenta lo escrito y '
+                                  'con acuse de recibo.',
+                                  '<strong>Saltarse el SAC</strong> y escribir directamente a la '
+                                  'DGSFP: la devuelven sin tramitar.',
+                                  '<strong>Limpiar o tirar cosas</strong> antes de documentar. Sin '
+                                  'fotos no hay partida.',
+                                  '<strong>Dejar pasar los dos años</strong> de prescripción mientras '
+                                  'se cruzan cartas.',
+                                  '<strong>Aceptar un "no" verbal</strong> sin pedir la cláusula. '
+                                  'Muchas veces no existe tal exclusión.']},
+                  {'h2': 'Qué hacemos nosotros cuando el seguro dice que no',
+                   'paragraphs': ['No somos abogados ni mediadores, y no podemos obligar a nadie a '
+                                  'pagar. Lo que sí hacemos: le entregamos la memoria técnica y el '
+                                  'presupuesto en el formato que la DGSFP y los peritos entienden, le '
+                                  'decimos por escrito qué partida consideramos mal recortada y por '
+                                  'qué, y planificamos la limpieza por fases para que el daño no '
+                                  'crezca mientras reclama. En las páginas de <a '
+                                  'href="/limpieza-despues-de-incendio-madrid/">Madrid</a>, <a '
+                                  'href="/limpieza-despues-de-incendio-valencia/">Valencia</a> y <a '
+                                  'href="/limpieza-despues-de-incendio-zaragoza/">Zaragoza</a> '
+                                  'explicamos cómo lo documentamos según el tipo de finca. Y si la '
+                                  'denegación nos parece sólida, también se lo decimos: hay casos que '
+                                  'no compensa pelear.']}],
+     'howto_steps': [{'name': 'Pida la denegación por escrito',
+                      'text': 'Con la cláusula exacta y la cantidad que sí reconocen. Sin ese '
+                              'documento no hay reclamación.'},
+                     {'name': 'Reúna la documentación',
+                      'text': 'Fotos iniciales, presupuesto desglosado, memoria técnica, atestado si '
+                              'lo hay, inventario y el condicionado general de la póliza.'},
+                     {'name': 'Reclame al SAC o al Defensor del Asegurado',
+                      'text': 'Por escrito, con acuse de recibo, citando la cláusula que cree mal '
+                              'aplicada y la cantidad que reclama. Guarde el justificante.'},
+                     {'name': 'Empiece la fase 1 de limpieza',
+                      'text': 'Cocina, baño y un dormitorio. No espere la respuesta para esto: cada '
+                              'día que pasa hay más superficie que ya no se recupera.'},
+                     {'name': 'Si no contestan en plazo o mantienen el no, acuda a la DGSFP',
+                      'text': 'Con copia de la reclamación al SAC y de su respuesta. Su informe no '
+                              'obliga, pero pesa.'},
+                     {'name': 'Si es solo cuestión de cantidad, perito propio',
+                      'text': 'Artículo 38 de la Ley de Contrato de Seguro: su perito, el de la '
+                              'compañía y, si no hay acuerdo, un tercero cuyo dictamen vincula.'}],
+     'faq': [('¿Merece la pena pelear una denegación?',
+              'Casi siempre, al menos hasta el SAC. Una memoria técnica bien hecha revierte muchas '
+              'negativas iniciales, sobre todo las que confunden limpieza doméstica con '
+              'descontaminación. Si la exclusión es clara y está en el condicionado, le diremos que no '
+              'compensa.'),
+             ('¿Cuánto tarda una reclamación?',
+              'El SAC de la compañía tiene un plazo legal para contestar, de uno a dos meses según la '
+              'normativa que aplique a su póliza. La DGSFP suele tardar varios meses más. La vía '
+              'judicial, más de un año. Por eso la limpieza no puede esperar a la reclamación.'),
+             ('¿Puedo reclamar directamente a la Dirección General de Seguros?',
+              'No. Exige prueba de haber reclamado antes al SAC o al Defensor del Asegurado de la '
+              'compañía y de que no han contestado en plazo o han dicho que no. Si se salta ese paso, '
+              'la devuelven.'),
+             ('El seguro dice que fue negligencia porque dejé la sartén al fuego. ¿Tienen razón?',
+              'Normalmente no. La Ley de Contrato de Seguro solo excluye el siniestro causado con dolo '
+              'o culpa grave. Un descuido doméstico es exactamente lo que cubre un seguro de hogar. '
+              'Pida la cláusula y el fundamento por escrito.'),
+             ('¿Quién paga la limpieza mientras reclamo?',
+              'Usted, al menos la fase 1. Si después el seguro paga, recupera lo adelantado. Por eso '
+              'planteamos la limpieza por fases: el gasto inmediato es el mínimo para poder vivir en '
+              'casa y para que el daño no crezca.'),
+             ('¿Y si lo que no cubre es la escalera o el patio?',
+              'Eso no es su seguro, es el de la comunidad de propietarios. Hable con el administrador '
+              'de fincas: la reclamación la presenta la comunidad contra su propia póliza, con el '
+              'presupuesto separado que le entregamos.')],
+     'related': ['seguro-cubre-limpieza-incendio',
+                 'como-reclamar-seguro-incendio',
+                 'plazos-seguro-incendio']},
     {
         "slug": "plazos-seguro-incendio",
         "title": "Plazos del seguro tras un incendio: cuándo recibirás el pago",
@@ -1083,3 +1628,21 @@ CATEGORY_LABEL = {
     "seguros": "Seguros",
     "ciudad": "Por ciudad",
 }
+
+# Fechas reales por post (ISO). `published` = cuándo se publicó; `updated` =
+# última revisión de contenido. Al ampliar o corregir un post, poner aquí su
+# `updated` con la fecha del día. Los 21 posts iniciales salieron el
+# 2026-05-23 (commit "6 posts long-tail"); el de Móstoles el 2026-10-01.
+POST_DATES = {
+    "seguro-no-cubre-limpieza-incendio": ("2026-05-23", "2026-12-03"),
+    "limpieza-despues-incendio-portal-comunidad-paiporta": ("2026-12-03", "2026-12-03"),
+    "limpieza-despues-incendio-vigas-madera-murcia": ("2026-12-01", "2026-12-01"),
+    "seguro-cubre-limpieza-incendio": ("2026-05-23", "2026-11-26"),
+    "cuanto-cuesta-limpieza-tras-incendio": ("2026-05-23", "2026-11-19"),
+    "limpieza-despues-incendio-suelo-porcelanico-mostoles": ("2026-10-01", "2026-10-01"),
+}
+_DEFAULT_DATES = ("2026-05-23", "2026-05-23")
+for _p in POSTS:
+    _pub, _upd = POST_DATES.get(_p["slug"], _DEFAULT_DATES)
+    _p.setdefault("published", _pub)
+    _p.setdefault("updated", _upd)
