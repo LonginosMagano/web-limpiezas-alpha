@@ -37,8 +37,8 @@ Mecanismo: `tools/contenido_local/<slug>.py` con `CONTENIDO` (title, h1, meta, i
 - [x] Sevilla (24-11-2026)
 - [x] Málaga (01-12-2026)
 - [x] Zaragoza (01-12-2026)
-- [ ] Murcia
-- [ ] Alicante
+- [x] Murcia (08-12-2026)
+- [x] Alicante (08-12-2026)
 - [ ] Valladolid
 - [ ] Toledo
 
