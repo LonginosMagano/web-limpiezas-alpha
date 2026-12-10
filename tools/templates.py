@@ -6,7 +6,7 @@ placeholders {keyword}, {kw_var}, {ciudad}, {provincia}, {brand}.
 
 TITLE = [
     "{keyword} en {ciudad} | {brand}",
-    "{keyword} en {ciudad}: respuesta 24h | {brand}",
+    "{keyword} en {ciudad}: respuesta rápida | {brand}",
     "{keyword} en {ciudad}: empresa profesional | {brand}",
     "{keyword} en {ciudad} con respuesta urgente | {brand}",
     "{keyword} en {ciudad} | Hollín, humo y olor | {brand}",
@@ -37,12 +37,12 @@ META = [
     "{keyword} en {ciudad}: nuestro equipo cubre la zona con intervención técnica, ozonización y memoria para el seguro.",
     "{keyword} en {ciudad} para vivienda, comunidad o local. Valoración sin compromiso al {phone}.",
     "{keyword} en {ciudad} con criterio técnico y trato cercano. Hollín, humo y olor a quemado bajo control.",
-    "{keyword} en {ciudad}: empresa local. Te llamamos, valoramos y planificamos la limpieza en menos de 24h.",
+    "{keyword} en {ciudad}: empresa local. Te llamamos, valoramos y planificamos la limpieza sin esperas.",
 ]
 
 H1 = [
     "{keyword} en {ciudad}",
-    "{keyword} en {ciudad} con respuesta 24h",
+    "{keyword} en {ciudad} con respuesta rápida",
     "{keyword} en {ciudad}: empresa profesional",
     "{keyword} en {ciudad}: servicio especializado",
     "{keyword} en {ciudad}: hollín, humo y olor fuera",

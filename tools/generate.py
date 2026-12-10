@@ -146,7 +146,7 @@ def fit_title(base: str, slug: str = "", min_len: int = 30, max_len: int = 60) -
 def geo_title(ciudad: str, slug: str) -> str:
     """Title de landing local 30-60 chars, con keyword + ciudad + marca."""
     base = f"{KEYWORD} en {ciudad}"
-    quals = ["", ": 24h", ": hollín y humo", ": urgente",
+    quals = ["", ": presupuesto gratis", ": hollín y humo", ": urgente",
              ": humo y olor", ": empresa local"]
     q = quals[h("tq-" + slug) % len(quals)]
     t = fit_title(base + q, slug)
@@ -734,7 +734,7 @@ def render_geo_page(p: GeoPage) -> str:
          "fotográfica lista para tu compañía de seguros."),
     ]
 
-    # Párrafo de respuesta directa (40-50 palabras, con teléfono y 24h).
+    # Párrafo de respuesta directa (40-50 palabras, con teléfono y horario).
     zero_para = (
         f"Nuestro equipo de limpieza técnica post-incendio retira escombros, "
         f"elimina el hollín y desinfecta con <strong>ozono</strong> y "
@@ -1112,9 +1112,9 @@ def render_geo_page(p: GeoPage) -> str:
 
 def render_home() -> str:
     url = "/"
-    title = f"{KEYWORD} 24h | {BRAND_SHORT}"
-    desc = (f"{KEYWORD} con respuesta 24h: hollín, humo, olor a quemado y "
-            f"documentación para el seguro. Llámanos al {PHONE} y te valoramos hoy.")
+    title = f"{KEYWORD} | Presupuesto gratis | {BRAND_SHORT}"
+    desc = (f"{KEYWORD} con respuesta rápida: hollín, humo, olor a quemado y "
+            f"documentación para el seguro. Llámanos al {PHONE} de lunes a viernes de 8:00 a 18:00.")
     jsonld = [organization_ld(), website_ld(), local_business_ld("España", "/"),
               breadcrumb_ld([("Inicio", "/")])]
     head = head_block(title, desc, url, extra_jsonld=jsonld)
@@ -1179,7 +1179,7 @@ def render_home() -> str:
 </div></section>
 
 <section class="stats-strip"><div class="wrap">
-  <div class="stat"><strong>24h</strong><span>Primera valoración</span></div>
+  <div class="stat"><strong>8–18h</strong><span>Atención L–V</span></div>
   <div class="stat"><strong>72h</strong><span>Fase crítica</span></div>
   <div class="stat"><strong>0€</strong><span>Visita técnica</span></div>
   <div class="stat"><strong>30+</strong><span>Provincias atendidas</span></div>
@@ -1254,7 +1254,7 @@ def render_home() -> str:
 
 def render_servicio_madre() -> str:
     url = "/servicios/limpieza-tras-incendio/"
-    title = f"{KEYWORD}: servicio 24h | Alpha"
+    title = f"{KEYWORD}: servicio profesional | Alpha"
     desc = (f"Servicio profesional de {KEYWORD.lower()}: hollín, humo, olor, "
             f"cocina, vivienda y documentación para el seguro. Atención al {PHONE}.")
     crumbs = [("Inicio", "/"), ("Servicio", url)]
@@ -1603,7 +1603,7 @@ def render_llms() -> str:
         "",
         "## Información de la empresa",
         "- Servicio: solo limpieza y descontaminación tras incendio. No reformamos, no reparamos.",
-        "- Respuesta 24h en las primeras 72 horas tras el incendio.",
+        f"- Horario de atención: {HORARIO_FRASE}. Respuesta rápida en las primeras 72 horas tras el incendio.",
         "- Documentación lista para el seguro: fotos antes/después y memoria por estancias.",
     ]
     return "\n".join(lines) + "\n"
