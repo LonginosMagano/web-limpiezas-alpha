@@ -14,48 +14,234 @@ Cada post tiene:
 
 POSTS = [
     # ---------------- GENERALES ----------------
-    {
-        "slug": "que-hacer-despues-de-un-incendio",
-        "title": "Qué hacer después de un incendio en casa: guía paso a paso",
-        "meta": "Qué hacer después de un incendio en casa: pasos en las primeras 72 horas, contacto con el seguro, limpieza del hollín y eliminación del olor a humo.",
-        "category": "general",
-        "quick_answer": "Después de un incendio en casa: no entres sin permiso de bomberos, llama al seguro y haz fotos antes de tocar nada. Ventila con cuidado, no limpies hollín en seco con bayetas, retira textiles dañados y llama cuanto antes a una empresa especializada porque las primeras 72 horas son críticas.",
-        "sections": [
-            {"h2": "¿Por qué importan las primeras 72 horas?",
-             "paragraphs": [
-                "El hollín es ácido y empieza a fijarse en superficies porosas en cuestión de horas. Si pasas más de 72 horas sin tratarlo, las paredes, los techos, los plásticos y los textiles absorben el olor a humo de forma permanente y los metales se empiezan a corroer.",
-                "Por eso lo primero no es limpiar: es proteger, documentar y llamar a quien sepa intervenir sin fijar más daño del que ya hay.",
-             ]},
-            {"h2": "Qué NO hacer",
-             "paragraphs": [
-                "Estos errores son los más caros tras un incendio en una vivienda:",
-             ],
-             "list_items": [
-                "<strong>No limpies el hollín con un trapo húmedo.</strong> Lo fijas en la pared y deja una mancha que ya no sale.",
-                "<strong>No conectes electrodomésticos</strong> hasta que el SAT confirme que es seguro.",
-                "<strong>No pintes encima del hollín.</strong> El olor traspasa la pintura en días.",
-                "<strong>No tires nada a la basura</strong> sin haberlo fotografiado para el seguro.",
-                "<strong>No uses ambientadores</strong>: enmascaran pero no eliminan, y luego es peor.",
-             ]},
-        ],
-        "howto_steps": [
-            {"name": "Confirma con bomberos que se puede entrar", "text": "Solo cuando los bomberos certifican que la estructura es segura puedes acceder a la vivienda."},
-            {"name": "Avisa al seguro en menos de 24 horas", "text": "Llama a tu compañía de seguros y abre el parte. Te asignarán perito."},
-            {"name": "Haz fotos generales y de detalle antes de mover nada", "text": "Una serie por estancia, otra por daño concreto. Sirven para el perito y para la empresa de limpieza."},
-            {"name": "Ventila con cuidado, sin corrientes fuertes", "text": "Las corrientes fuertes esparcen el hollín a habitaciones sin daño. Mejor ventanas semiabiertas."},
-            {"name": "Llama a una empresa especializada en limpieza tras incendio", "text": "Cuanto antes intervengan, menos pierdes. Pide presupuesto cerrado y memoria para el seguro."},
-            {"name": "No vuelvas a dormir en la vivienda hasta haber neutralizado el olor", "text": "El olor a humo concentrado es tóxico. Espera a la entrega final con ozonización completada."},
-        ],
-        "faq": [
-            ("¿Cuánto tarda la limpieza tras un incendio doméstico?",
-             "Entre 2 y 10 días según el tamaño: una cocina pequeña suele estar lista en 2-3 días, un piso completo entre 5 y 10."),
-            ("¿La cubre el seguro?",
-             "En la mayoría de pólizas de hogar, sí. Te entregamos la memoria que pide el perito."),
-            ("¿Y si solo se ha quemado una habitación?",
-             "Trabajamos por estancias: aislamos la zona afectada, descontaminamos y limpiamos el hollín que se haya extendido al resto."),
-        ],
-        "related": ["como-eliminar-olor-humo", "limpieza-hollin-paredes", "seguro-cubre-limpieza-incendio"],
-    },
+    {'slug': 'que-hacer-despues-de-un-incendio',
+     'title': 'Qué hacer después de un incendio en casa: guía paso a paso para las primeras 72 horas',
+     'meta': 'Qué hacer después de un incendio en casa: cuándo se puede entrar, qué hacer hora a hora, '
+             'salud, qué no tocar, cómo ventilar, documentar para el seguro y qué se recupera y qué '
+             'no.',
+     'category': 'general',
+     'quick_answer': 'Después de un incendio en casa: no entre hasta que los bomberos lo autoricen, no reconecte luz ni gas, abra el parte al seguro y fotografíe cada estancia antes de tocar nada. Ventile en cruz sin aire acondicionado, no limpie el hollín con agua y llame a una empresa especializada: las primeras 72 horas deciden qué se recupera.',
+     'sections': [{'h2': 'Antes de entrar: lo que deciden los bomberos',
+                   'paragraphs': ['Cuando el fuego está apagado la vivienda sigue siendo peligrosa. '
+                                  'Puede haber daños en la estructura, un falso techo a punto de caer, '
+                                  'cables con el aislamiento fundido y gases de combustión en las '
+                                  'habitaciones cerradas. Por eso los bomberos revisan la casa antes '
+                                  'de irse, cortan la luz, el gas o el agua si no son seguros, y dicen '
+                                  'si se puede entrar y a qué zonas.',
+                                  'No reconecte ningún suministro por su cuenta. Si los bomberos han '
+                                  'bajado el cuadro o cerrado la llave del gas, lo vuelve a abrir un '
+                                  'técnico después de revisar la instalación, no usted. En un fuego '
+                                  'eléctrico, el hollín que queda dentro de enchufes y cajas es '
+                                  'conductor: dar la luz sin limpiarlos es la forma más rápida de '
+                                  'tener un segundo incendio. Y guarde el nombre del parque y la hora '
+                                  'de la intervención: el atestado es la primera prueba para el '
+                                  'seguro.']},
+                  {'h2': 'Las primeras 72 horas, hora a hora',
+                   'paragraphs': ['Esto es lo que conviene hacer y en qué orden. No hace falta hacerlo '
+                                  'todo el primer día, pero sí en este orden:'],
+                   'table': [('Cuándo', 'Qué hacer', 'Por qué'),
+                             ('Primeras 2 horas',
+                              'Personas y mascotas fuera; esperar la autorización de bomberos; no '
+                              'entrar a por nada',
+                              'La estructura, los gases y la electricidad siguen siendo un riesgo'),
+                             ('Primeras 6 horas',
+                              'Abrir el parte al seguro por teléfono o app; anotar el número de '
+                              'siniestro; pedir alojamiento alternativo si la póliza lo incluye',
+                              'La compañía asigna perito antes y la cobertura de alojamiento suele '
+                              'contar desde el parte'),
+                             ('Primeras 24 horas',
+                              'Entrar solo con autorización, con mascarilla FFP2 y guantes; fotos '
+                              'generales desde la puerta de cada estancia y de detalle; no tocar, no '
+                              'limpiar, no tirar; abrir ventanas en cruz',
+                              'Lo que no está fotografiado el seguro no lo indemniza; el hollín fresco '
+                              'todavía no se ha fijado'),
+                             ('24 a 72 horas',
+                              'Visita técnica de la empresa de limpieza; documentación del estado '
+                              'inicial; sacar los textiles que se puedan recuperar para tratamiento; '
+                              'empezar por cocina, baño y un dormitorio',
+                              'A partir de las 72 horas el hollín ácido se fija en yeso, madera y tela '
+                              'y lo que era limpieza pasa a reposición'),
+                             ('Después',
+                              'Limpieza por estancias, ozonización, memoria para el perito, y solo '
+                              'entonces pintura y reposición',
+                              'Pintar o reponer sobre hollín hace que el olor vuelva en días')]},
+                  {'h2': 'Por qué importan las primeras 72 horas',
+                   'paragraphs': ['El hollín no es solo suciedad: es el residuo ácido de la '
+                                  'combustión, y entra en todo lo poroso. En las primeras horas está '
+                                  'suelto y se puede aspirar y retirar en seco. A partir del segundo o '
+                                  'tercer día empieza a reaccionar con la humedad del ambiente y se '
+                                  'fija en el yeso de las paredes, en la madera de puertas y vigas, en '
+                                  'la fibra de los textiles y en los plásticos. A partir de ahí, lo '
+                                  'que se limpiaba se tiene que reponer, y el olor que se ventilaba se '
+                                  'queda.',
+                                  'Los metales tampoco esperan: el hollín ácido corroe grifería, '
+                                  'electrodomésticos de acero y contactos eléctricos en días. Por eso '
+                                  'la primera visita de una empresa especializada no es para limpiar '
+                                  'todavía: es para documentar, proteger lo que se puede salvar y '
+                                  'decidir el orden.']},
+                  {'h2': 'Salud: qué no respirar, qué no comer, dónde no dormir',
+                   'paragraphs': ['El humo y el hollín irritan ojos, garganta y pulmones horas después '
+                                  'de apagado el fuego, y en las personas mayores, los niños y quien '
+                                  'tenga asma el efecto es mayor. Entre con mascarilla FFP2, guantes y '
+                                  'ropa que pueda tirar. Si alguien tiene tos persistente, mareo o '
+                                  'dificultad para respirar, busque atención médica.',
+                                  'Tire todos los alimentos que hayan estado expuestos al humo, al '
+                                  'calor o al agua de extinción, incluidos los de la nevera y el '
+                                  'congelador: la junta de la puerta no es hermética y los gases '
+                                  'entran. Lo mismo con los medicamentos y los cosméticos abiertos. No '
+                                  'use hornillos de gas, barbacoas ni estufas de camping dentro de '
+                                  'casa para calentarse o cocinar mientras no haya luz: producen '
+                                  'monóxido de carbono.',
+                                  'Y no duerma en la vivienda hasta que esté limpia y ozonizada. El '
+                                  'olor a humo concentrado en una habitación cerrada no es una '
+                                  'molestia, es exposición continua a partículas de combustión. Si su '
+                                  'póliza tiene alojamiento alternativo, es para esto.']},
+                  {'h2': 'Qué NO hacer',
+                   'paragraphs': ['Estos errores son los que más encarecen la limpieza y más '
+                                  'indemnización hacen perder:'],
+                   'list_items': ['<strong>No limpie el hollín con un trapo húmedo ni con '
+                                  'agua.</strong> Lo fija en el yeso y convierte una limpieza en una '
+                                  'imprimación y pintura.',
+                                  '<strong>No encienda el aire acondicionado ni la '
+                                  'calefacción.</strong> Reparten el hollín por los conductos y por '
+                                  'las habitaciones que estaban limpias.',
+                                  '<strong>No conecte electrodomésticos ni dé la luz</strong> hasta '
+                                  'que un técnico revise la instalación y se limpien mecanismos y '
+                                  'cuadro.',
+                                  '<strong>No pinte encima del hollín.</strong> El olor atraviesa la '
+                                  'pintura en días y hay que volver a empezar.',
+                                  '<strong>No tire nada</strong> sin fotografiarlo. Lo que no está '
+                                  'documentado el seguro no lo repone.',
+                                  '<strong>No lleve la ropa a una tintorería normal.</strong> El '
+                                  'lavado en seco convencional sella el olor a humo en la fibra.',
+                                  '<strong>No use ambientadores, velas ni inciensos.</strong> '
+                                  'Enmascaran el olor y después no se sabe si el tratamiento ha '
+                                  'funcionado.',
+                                  '<strong>No firme la conformidad del perito</strong> antes de tener '
+                                  'el presupuesto de limpieza desglosado.']},
+                  {'h2': 'Ventilar sí, pero bien',
+                   'paragraphs': ['Ventilar es lo primero que hace todo el mundo, y casi siempre se '
+                                  'hace mal. Lo correcto es abrir en cruz, dos ventanas enfrentadas, '
+                                  'para que el aire entre por un lado y salga por otro sin remover el '
+                                  'hollín que está posado. Lo incorrecto es poner un ventilador '
+                                  'apuntando a las paredes, encender el aire acondicionado o la '
+                                  'calefacción, o abrir solo la ventana de la habitación quemada, que '
+                                  'empuja el humo hacia el resto de la casa. Si la vivienda tiene '
+                                  'ventilación mecánica, apáguela: el sistema reparte el olor por '
+                                  'todos los conductos.']},
+                  {'h2': 'Documentar para el seguro desde el primer día',
+                   'paragraphs': ['La Ley de Contrato de Seguro da siete días para comunicar el '
+                                  'siniestro, pero cada hora que pasa sin fotos es una partida menos. '
+                                  'Haga una foto general desde la puerta de cada estancia, incluidas '
+                                  'las que no vieron el fuego pero huelen a humo, y después fotos de '
+                                  'detalle de cada cosa dañada: muebles, ropa, electrodomésticos, '
+                                  'paredes. Guárdelas con la fecha. Pida a la empresa de limpieza el '
+                                  'presupuesto desglosado por estancias y la memoria con fotos antes y '
+                                  'después: es lo que el perito valora. Lo explicamos en <a '
+                                  'href="/blog/seguro-cubre-limpieza-incendio/">qué cubre el '
+                                  'seguro</a> y en <a href="/blog/documentacion-perito-seguros/">qué '
+                                  'pide el perito</a>.']},
+                  {'h2': 'Qué se recupera y qué no',
+                   'paragraphs': ['Orientación general; cada caso lo decide el estado real y lo '
+                                  'documentamos en la memoria:'],
+                   'table': [('Elemento', 'Normalmente', 'Condición'),
+                             ('Paredes y techos de yeso',
+                              'Se recuperan',
+                              'Si se limpian en seco antes de 72 horas y nadie ha pasado un trapo '
+                              'húmedo'),
+                             ('Madera: puertas, vigas, tarima',
+                              'Se recupera',
+                              'Si no está carbonizada; el hollín superficial sale con esponja química'),
+                             ('Suelos de terrazo, gres, hidráulico',
+                              'Se recuperan',
+                              'Limpieza en seco primero, desengrasado después'),
+                             ('Ropa, cortinas, tapicerías',
+                              'Depende',
+                              'Tratamiento específico fuera de la vivienda; lo que no, se documenta '
+                              'para reponer'),
+                             ('Colchones y almohadas',
+                              'Casi nunca',
+                              'Absorben el olor en profundidad; se reponen con cargo al contenido'),
+                             ('Electrodomésticos y electrónica',
+                              'Depende',
+                              'Revisión por técnico; el hollín dentro corroe contactos y placas'),
+                             ('Plásticos derretidos o deformados', 'No', 'Se documentan y se reponen'),
+                             ('Alimentos, medicamentos, cosméticos abiertos',
+                              'No',
+                              'Se tiran, incluidos nevera y congelador'),
+                             ('Documentos y fotos en papel',
+                              'A veces',
+                              'Se airean en seco; no se limpian con agua ni se apilan húmedos')]},
+                  {'h2': 'Cuándo llamar a una empresa especializada y cuándo volver a casa',
+                   'paragraphs': ['Siempre que haya hollín en más de una estancia, olor en '
+                                  'habitaciones que no vieron el fuego, o humo en conductos, escalera '
+                                  'o patio, la limpieza doméstica no basta. Una empresa especializada '
+                                  'no viene a fregar: viene a documentar, a retirar el hollín en seco '
+                                  'por capas, a tratar los textiles fuera y a ozonizar cada estancia '
+                                  'hasta que el medidor marca cero. La visita técnica debe ser '
+                                  'gratuita y el presupuesto, cerrado y por estancias.',
+                                  'Vuelva a dormir en casa cuando la ozonización haya terminado, se '
+                                  'haya ventilado y no quede olor en ninguna habitación con la puerta '
+                                  'cerrada durante una hora. Si a las 48 horas de la entrega nota '
+                                  'olor, en nuestro caso volvemos sin cobrar. En las páginas de <a '
+                                  'href="/limpieza-despues-de-incendio-madrid/">Madrid</a>, <a '
+                                  'href="/limpieza-despues-de-incendio-sevilla/">Sevilla</a> y <a '
+                                  'href="/limpieza-despues-de-incendio-alicante/">Alicante</a> '
+                                  'explicamos qué cambia según el tipo de vivienda de cada ciudad.']}],
+     'howto_steps': [{'name': 'Espere la autorización de bomberos',
+                      'text': 'No entre a por nada. Anote el parque, la hora y pida el atestado si lo '
+                              'hay.'},
+                     {'name': 'Abra el parte al seguro',
+                      'text': 'Por teléfono o app, en las primeras horas. Indique estancias afectadas '
+                              'por fuego y por humo y anote el número de siniestro.'},
+                     {'name': 'Entre protegido y fotografíe todo',
+                      'text': 'Mascarilla FFP2, guantes. Una foto general desde la puerta de cada '
+                              'estancia y de detalle de cada daño. No toque, no limpie, no tire.'},
+                     {'name': 'No reconecte luz ni gas',
+                      'text': 'Lo hace un técnico tras revisar la instalación. En fuego eléctrico, '
+                              'antes hay que limpiar mecanismos y cuadro.'},
+                     {'name': 'Ventile en cruz, sin aparatos',
+                      'text': 'Dos ventanas enfrentadas. Sin aire acondicionado, calefacción, '
+                              'ventiladores ni ventilación mecánica.'},
+                     {'name': 'Tire alimentos y medicamentos expuestos',
+                      'text': 'Incluidos los de nevera y congelador. No cocine con gas ni estufas de '
+                              'camping dentro de casa.'},
+                     {'name': 'Llame a una empresa especializada en 24 horas',
+                      'text': 'Visita técnica gratuita, presupuesto cerrado por estancias y memoria '
+                              'para el perito. Las 72 horas corren desde el fuego, no desde la '
+                              'llamada.'},
+                     {'name': 'No duerma en casa hasta la ozonización',
+                      'text': 'Use el alojamiento alternativo de la póliza si lo tiene. Vuelva cuando '
+                              'no quede olor en ninguna habitación cerrada.'}],
+     'faq': [('¿Cuándo puedo volver a entrar en casa después de un incendio?',
+              'Cuando los bomberos lo autoricen, y solo a las zonas que indiquen. Aunque el fuego esté '
+              'apagado puede haber daños en la estructura, gases en habitaciones cerradas e '
+              'instalación eléctrica afectada. No es una formalidad.'),
+             ('¿Puedo dormir en casa si solo se ha quemado la cocina?',
+              'Mejor no, al menos los primeros días. El olor que se nota en el resto de la casa es '
+              'exposición a partículas de combustión, y la ozonización exige la vivienda cerrada y sin '
+              'personas ni mascotas. Si su póliza incluye alojamiento alternativo, es para esto.'),
+             ('¿Qué hago con la comida de la nevera y los medicamentos?',
+              'Tirarlos, aunque parezcan intactos. La junta de la nevera no es hermética y los gases '
+              'de combustión entran. Fotografíelos antes: el contenido de la nevera también es partida '
+              'de contenido para el seguro.'),
+             ('¿Y la ropa que huele a humo?',
+              'No la lave en casa ni la lleve a una tintorería convencional: el lavado en seco con '
+              'percloroetileno sella el olor. Sáquela de la vivienda en bolsas, inventaríela y que la '
+              'trate un proceso específico. Lo que no se recupera se documenta para que el seguro lo '
+              'reponga.'),
+             ('¿Cuánto tarda la limpieza?',
+              'Una cocina pequeña, dos o tres días; un piso completo con olor en todas las estancias, '
+              'entre cinco y diez. Lo que más alarga el plazo es haber esperado más de 72 horas o '
+              'haber limpiado con agua antes de la primera visita.'),
+             ('¿La limpieza la paga el seguro?',
+              'En la mayoría de pólizas de hogar, sí, dentro de la garantía de incendio, con parte en '
+              'plazo, fotos y presupuesto desglosado. Las zonas comunes las cubre el seguro de la '
+              'comunidad. Lo explicamos en qué cubre el seguro en una limpieza tras incendio.')],
+     'related': ['como-eliminar-olor-humo',
+                 'limpieza-hollin-paredes',
+                 'seguro-cubre-limpieza-incendio',
+                 'necesito-vaciar-piso-tras-incendio']},
     {
         "slug": "como-eliminar-olor-humo",
         "title": "Cómo eliminar el olor a humo después de un incendio",
@@ -1634,6 +1820,7 @@ CATEGORY_LABEL = {
 # `updated` con la fecha del día. Los 21 posts iniciales salieron el
 # 2026-05-23 (commit "6 posts long-tail"); el de Móstoles el 2026-10-01.
 POST_DATES = {
+    "que-hacer-despues-de-un-incendio": ("2026-05-23", "2026-12-10"),
     "seguro-no-cubre-limpieza-incendio": ("2026-05-23", "2026-12-03"),
     "limpieza-despues-incendio-portal-comunidad-paiporta": ("2026-12-03", "2026-12-03"),
     "limpieza-despues-incendio-vigas-madera-murcia": ("2026-12-01", "2026-12-01"),
