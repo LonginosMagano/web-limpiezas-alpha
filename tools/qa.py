@@ -59,6 +59,7 @@ for fp in HTMLS:
         "hrefs": hrefs,
         "jsonlds": jsonlds,
         "intro": re.sub(r"<.*?>", "", intro_m.group(1)).strip() if intro_m else "",
+        "noindex": 'name="robots" content="noindex' in html,
     })
 
 print(f"Auditando {len(pages)} páginas HTML…\n")
@@ -94,7 +95,7 @@ if home: check_keyword(home, "HOME")
 if madre: check_keyword(madre, "LANDING-MADRE")
 
 # --- 4. En landings geo: keyword en title, H1, meta y primeros 100 chars --
-geo = [p for p in pages if "/limpieza-despues-de-incendio-" in p["path"]]
+geo = [p for p in pages if "/limpieza-despues-de-incendio-" in p["path"] and not p["noindex"]]
 fails_intro = []
 fails_title = []
 for p in geo:
@@ -271,6 +272,8 @@ sm_paths = {u.replace(DOMAIN, "") for u in sm_urls}
 real_paths = set()
 for p in pages:
     rp = p["path"]
+    if p["noindex"]:
+        continue  # páginas noindex (testimonios, municipios consolidados) no van en el sitemap
     if rp.endswith("/index.html"):
         real_paths.add(rp[:-len("index.html")])
     elif rp == "/404.html":

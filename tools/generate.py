@@ -37,6 +37,7 @@ from data import (
     CCAA, MUNICIPIOS, BARRIOS_MADRID, SLUG_ALIAS, LOCAL_NOTES,
     INTERVENCIONES, HERO_POOL, ASEGURADORAS, ALT_SCENES, DELEGACIONES,
     HORARIO, HORARIO_TEXTO, HORARIO_FRASE, KW_NATURAL,
+    CONSOLIDAR_MUNICIPIOS_PEQUENOS, MUNICIPIOS_CONSOLIDADOS,
 )
 
 
@@ -80,6 +81,7 @@ def with_base(html: str) -> str:
 from templates import TITLE, META, H1, PARRAFOS, COBERTURA_BLURB, FAQ_LOCAL_POOL
 from posts import POSTS, CATEGORY_LABEL
 from contenido_local import load_local
+from contenido_local.municipios_consolidados import TEXTOS as TEXTOS_CONSOLIDADOS
 
 ROOT = Path(__file__).parent.parent
 TODAY = date.today().isoformat()
@@ -291,6 +293,17 @@ for b in BARRIOS_MADRID:
         "parent": "Madrid",
     })
 
+# Consolidación de municipios pequeños (flag en data.py). La URL pasa a ser el
+# ancla dentro de la landing de provincia, así todos los enlaces internos
+# (chips, sidebar, /ubicaciones/) apuntan allí sin tocar nada más.
+if CONSOLIDAR_MUNICIPIOS_PEQUENOS:
+    _prov_url = {p["name"]: p["url"] for p in PAGES if p["kind"] == "provincia"}
+    for p in PAGES:
+        if p["kind"] == "municipio" and p["name"] in MUNICIPIOS_CONSOLIDADOS.get(p["provincia"], []):
+            p["consolidado"] = True
+            p["url_antigua"] = p["url"]
+            p["url"] = f'{_prov_url[p["provincia"]]}#mun-{p["slug"]}'
+
 PAGE_BY_PROV: dict[str, list[GeoPage]] = {}
 for p in PAGES:
     PAGE_BY_PROV.setdefault(p["provincia"], []).append(p)
@@ -306,9 +319,12 @@ def head_block(title: str, description: str, canonical: str,
                og_image: str = "/assets/hero.jpg",
                extra_jsonld: list | None = None,
                preload_image: str | None = None,
-               noindex: bool = False) -> str:
+               noindex: bool = False,
+               extra_head: str = "") -> str:
     """`<head>` común: meta, OG, Twitter, favicon, CSS preload, JSON-LD."""
     robots = '\n<meta name="robots" content="noindex,follow">' if noindex else ""
+    if extra_head:
+        robots += "\n" + extra_head
     css = f"/assets/styles.css?v={CSS_VER}" if CSS_VER else "/assets/styles.css"
     favicon = "/assets/favicon.ico"
     # Longitud SEO: title 30-60, meta description 120-160.
@@ -654,7 +670,38 @@ def form_block(origen: str) -> str:
 
 # ---------------------------------------------------------- generators --
 
+def render_consolidado(p: GeoPage) -> str:
+    """Página mínima de un municipio consolidado: canonical a la provincia,
+    noindex,follow y meta refresh al ancla de su sección."""
+    prov_page = next(x for x in PAGES if x["kind"] == "provincia" and x["name"] == p["provincia"])
+    dest = p["url"]
+    kwn = kw_natural_for(p["slug"])
+    title = fit_title(f"{cap(kwn)} en {p['name']}", p["slug"])
+    desc = (f"{cap(kwn)} en {p['name']}: la información de este municipio está ahora en la "
+            f"página de {p['provincia']}. Llámanos al {PHONE}.")
+    head = head_block(title, desc, prov_page["url"], noindex=True,
+                      extra_jsonld=[organization_ld()],
+                      extra_head=f'<meta http-equiv="refresh" content="0; url={dest}">')
+    body = f"""{header_html()}
+<main id="contenido" tabindex="-1">
+<section class="hero hero-local"><div class="wrap">
+  <p class="eyebrow">{p['provincia']} · {p['ccaa']}</p>
+  <h1>{cap(kwn)} en {p['name']}</h1>
+  <p class="lead">{cap(kwn)} en {p['name']}: esta página se ha unido a la de {p['provincia']}.
+  <a href="{dest}">Ver {p['name']} dentro de la página de {p['provincia']} →</a></p>
+  <div class="cta-row">
+    <a class="btn" href="tel:{PHONE}">Llamar {PHONE}</a>
+    <a class="btn alt" href="https://wa.me/{PHONE_INTL}">WhatsApp</a>
+  </div>
+</div></section>
+</main>
+{footer_html()}"""
+    return head + body
+
+
 def render_geo_page(p: GeoPage) -> str:
+    if p.get("consolidado"):
+        return render_consolidado(p)
     slug = p["slug"]
     ciudad = p["name"]
     provincia = p["provincia"]
@@ -932,6 +979,31 @@ def render_geo_page(p: GeoPage) -> str:
                 f'<div class="chips">{"".join(bits)}</div></div></section>'
             )
 
+    # ---- sección "Municipios de {provincia}" (solo con la consolidación activa) ----
+    municipios_consolidados_html = ""
+    if p["kind"] == "provincia":
+        cons = [pg for pg in PAGE_BY_PARENT.get(provincia, []) if pg.get("consolidado")]
+        if cons:
+            bloques = []
+            for pg in cons:
+                texto = TEXTOS_CONSOLIDADOS.get(pg["name"])
+                if not texto:
+                    raise ValueError(f"Falta texto en municipios_consolidados.py para {pg['name']}")
+                bloques.append(
+                    f'<article class="card" id="mun-{pg["slug"]}">'
+                    f'<h3>{cap(kw_natural_for(pg["slug"]))} en {pg["name"]}</h3>'
+                    f'<p>{texto}</p>'
+                    f'<p><a class="btn alt" href="tel:{PHONE}">Llamar {PHONE}</a></p>'
+                    f'</article>'
+                )
+            municipios_consolidados_html = (
+                '<section class="section municipios-consolidados"><div class="wrap">'
+                f'<h2>Municipios de {provincia} donde también trabajamos</h2>'
+                f'<p>Atendemos estos municipios desde la misma base que {ciudad}, con los mismos equipos y el mismo proceso.</p>'
+                f'<div class="grid">{"".join(bloques)}</div>'
+                '</div></section>\n'
+            )
+
     # ---- sidebar: "Otras poblaciones de provincia" + provincias cercanas ----
     sidebar_links = []
     for pg in PAGE_BY_PROV.get(provincia, []):
@@ -1169,7 +1241,7 @@ def render_geo_page(p: GeoPage) -> str:
 </div></section>
 
 {tambien_html}
-{barrios_section}
+{municipios_consolidados_html}{barrios_section}
 
 {guias_html}
 
@@ -1666,6 +1738,8 @@ def render_sitemap() -> str:
     for post in POSTS:
         urls.append(f"/blog/{post['slug']}/")
     for p in PAGES:
+        if p.get("consolidado"):
+            continue
         urls.append(p["url"])
 
     parts = ['<?xml version="1.0" encoding="UTF-8"?>',

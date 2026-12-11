@@ -50,5 +50,33 @@ Mecanismo: `tools/contenido_local/<slug>.py` con `CONTENIDO` (title, h1, meta, i
 - [ ] como-reclamar-seguro-incendio
 - [ ] plazos-seguro-incendio
 
-## Consolidación de municipios pequeños (tarea única, ~4 semanas)
-- [ ] Propuesta en PR: qué municipios se consolidan en su provincia y cómo
+## Consolidación de municipios pequeños (propuesta lista el 11-12-2026, DESACTIVADA)
+- [x] Implementada detrás de `CONSOLIDAR_MUNICIPIOS_PEQUENOS` en `tools/data.py` (por defecto `False`: producción no cambia).
+
+**Medición (11-12-2026):** las 58 landings de municipio comparten de media el 29 % de sus
+frases de 8 palabras con cualquier otra landing generada (máximos del 44-54 %). La
+similitud es uniforme porque todas salen de la misma plantilla; el criterio de
+consolidación es por tanto tamaño del municipio y demanda, no un ranking de similitud.
+
+**Qué se consolida (12 municipios, menores de ~32.000 habitantes):**
+Toledo: Illescas, Ocaña · Sevilla: Lebrija, Coria del Río · Córdoba: Puente Genil, Montilla ·
+Granada: Almuñécar, Baza · Zaragoza: Calatayud, Ejea de los Caballeros, Utebo · Valencia: Xirivella.
+Los otros 46 municipios (Móstoles, Hospitalet, Elche, Cartagena, Marbella, Dos Hermanas,
+Gandía, Sagunto, Alzira, Mislata, Burjassot, Écija, Mairena, Los Palacios, Molina…) siguen
+con landing propia; los 8 de Madrid, Barcelona, Valencia, Sevilla, Málaga, Zaragoza, Murcia y
+Alicante ya tienen contenido manual.
+
+**Qué pasa al activarlo:**
+- La landing de provincia gana una sección "Municipios de {provincia} donde también
+  trabajamos", con un texto propio de 120-140 palabras por municipio
+  (`tools/contenido_local/municipios_consolidados.py`) y ancla `#mun-{slug}`.
+- La URL antigua `/limpieza-despues-de-incendio-{slug}/` pasa a una página mínima con
+  `canonical` a la provincia, `noindex,follow` y `meta refresh` al ancla (GitHub Pages no
+  permite 301). Sale del sitemap (146 → 134 URLs) y todos los enlaces internos (chips
+  "También cubrimos", sidebar, /ubicaciones/) apuntan al ancla de la provincia.
+- `qa.py` ignora las páginas `noindex` en los checks de landing y de sitemap.
+
+**Cómo activarlo:** `CONSOLIDAR_MUNICIPIOS_PEQUENOS = True` en `tools/data.py`, regenerar y
+fusionar. **Cómo revertirlo:** volver a `False` y regenerar; las landings completas vuelven
+tal cual. Antes de activar conviene mirar en Search Console si alguna de las 12 URLs tiene
+impresiones o clics; si las tiene, quitarla de `MUNICIPIOS_CONSOLIDADOS`.

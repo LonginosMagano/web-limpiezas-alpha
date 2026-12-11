@@ -116,6 +116,23 @@ MUNICIPIOS = {
     "Córdoba": ["Lucena", "Puente Genil", "Montilla"],
 }
 
+# --- Consolidación de municipios pequeños (propuesta, DESACTIVADA por defecto) ---
+# Con True, los municipios de MUNICIPIOS_CONSOLIDADOS dejan de tener landing
+# propia: la landing de su provincia gana una sección "Municipios de {provincia}"
+# con un texto propio por municipio (tools/contenido_local/municipios_consolidados.py)
+# y la URL antigua pasa a una página mínima con canonical a la provincia,
+# noindex,follow y meta refresh al ancla. Salen del sitemap y los enlaces
+# internos apuntan al ancla de la provincia. Ver tools/PROGRESO-SEO.md.
+CONSOLIDAR_MUNICIPIOS_PEQUENOS = False
+MUNICIPIOS_CONSOLIDADOS = {
+    "Toledo": ["Illescas", "Ocaña"],
+    "Sevilla": ["Lebrija", "Coria del Río"],
+    "Córdoba": ["Puente Genil", "Montilla"],
+    "Granada": ["Almuñécar", "Baza"],
+    "Zaragoza": ["Calatayud", "Ejea de los Caballeros", "Utebo"],
+    "Valencia": ["Xirivella"],
+}
+
 # Barrios / distritos de Madrid
 BARRIOS_MADRID = [
     "Salamanca", "Chamberí", "Chamartín", "Retiro", "Centro",

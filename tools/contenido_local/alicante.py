@@ -54,7 +54,7 @@ CONTENIDO = {
             "cocina de apartamento vacacional o en un garaje. En el apartamento, lo primero es "
             "el inventario de mobiliario y textiles pieza a pieza y devolver cuanto antes las "
             "estancias que permiten alojar; en el garaje, un coche quemado deja hollín en todas "
-            "las plazas y es presupuesto de comunidad. En la obra nueva, el pladur y los "
+            "las plazas y es presupuesto de comunidad. En los edificios recientes, el pladur y los "
             "conductos de ventilación se tratan por las dos caras y por dentro, o el olor "
             "vuelve con cada arranque del sistema.",
         ]),
@@ -87,7 +87,7 @@ CONTENIDO = {
         ("Casco y centro", "Casco Antiguo (Santa Cruz, San Roque, el Carmen), Centro, la Rambla, Mercado y Ensanche-Diputación: casas antiguas de callejón y fincas de los 50-70 con portero."),
         ("Barrios del sur y del oeste", "Benalúa, Carolinas Altas y Bajas, San Blas, Los Ángeles, Florida, Babel, San Gabriel y Polígono de San Blas: bloques de los 60-70 con conductos compartidos."),
         ("Zona Norte", "Virgen del Remedio, Juan XXIII, Colonia Requena, Cuatrocientas Viviendas, Garbinet, Ciudad Elegida y Rabasa: bloques de promoción pública con comunidades grandes."),
-        ("Playas y PAU", "Playa de San Juan, Cabo de las Huertas, Albufereta, Vistahermosa, Tómbola, PAU 1, 2 y 5: torres de apartamentos, urbanizaciones con garaje y obra reciente con pladur."),
+        ("Playas y PAU", "Playa de San Juan, Cabo de las Huertas, Albufereta, Vistahermosa, Tómbola, PAU 1, 2 y 5: torres de apartamentos, urbanizaciones con garaje y edificios recientes con pladur."),
     ],
     "faq": [
         ("El piso es de vacaciones y he llegado días después del incendio. ¿Se puede recuperar?",
