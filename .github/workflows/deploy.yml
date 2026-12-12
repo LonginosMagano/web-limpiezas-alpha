@@ -50,3 +50,25 @@ jobs:
           force_orphan: false
           user_name: 'github-actions[bot]'
           user_email: '41898282+github-actions[bot]@users.noreply.github.com'
+
+      # Copia del mismo sitio en Hostalia (Plesk). La cuenta FTP entra
+      # directamente en /limpiezadeincendiosalpha.es, así que se sube a su raíz.
+      - name: Deploy to Hostalia (FTPS)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: 21
+          protocol: ftps
+          local-dir: ./
+          server-dir: ./
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            tools/**
+            source-images/**
+            README.md
+            SEO-PLAYBOOK.md
+            CNAME
