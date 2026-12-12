@@ -1,6 +1,6 @@
 name: Build & deploy site
 
-# Cada push a main regenera el sitio y lo despliega a gh-pages.
+# Cada push a main regenera el sitio y lo despliega a Hostalia por FTPS.
 on:
   push:
     branches: [main]
@@ -37,21 +37,7 @@ jobs:
       - name: Run QA (falla si rompe el checklist)
         run: python3 tools/qa.py
 
-      - name: Deploy to gh-pages
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: .
-          publish_branch: gh-pages
-          # No publicar fuentes ni configuración del workflow
-          exclude_assets: 'tools,.github,.gitignore,README.md,source-images,SEO-PLAYBOOK.md'
-          commit_message: 'Deploy ${{ github.sha }}'
-          keep_files: false
-          force_orphan: false
-          user_name: 'github-actions[bot]'
-          user_email: '41898282+github-actions[bot]@users.noreply.github.com'
-
-      # Copia del mismo sitio en Hostalia (Plesk). La cuenta FTP entra
+      # Despliegue a Hostalia (Plesk). La cuenta FTP entra
       # directamente en /limpiezadeincendiosalpha.es, así que se sube a su raíz.
       - name: Deploy to Hostalia (FTPS)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
@@ -71,4 +57,3 @@ jobs:
             source-images/**
             README.md
             SEO-PLAYBOOK.md
-            CNAME
