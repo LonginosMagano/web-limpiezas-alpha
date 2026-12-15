@@ -39,8 +39,10 @@ Mecanismo: `tools/contenido_local/<slug>.py` con `CONTENIDO` (title, h1, meta, i
 - [x] Zaragoza (01-12-2026)
 - [x] Murcia (08-12-2026)
 - [x] Alicante (08-12-2026)
-- [ ] Valladolid
-- [ ] Toledo
+- [x] Valladolid (15-12-2026)
+- [x] Toledo (15-12-2026)
+
+Las 10 landings principales tienen contenido propio. La tarea semanal de landings queda desactivada el 15-12-2026.
 
 ## Blog: ampliar a 1.200+ palabras (tarea semanal, 1 por semana)
 - [x] cuanto-cuesta-limpieza-tras-incendio (19-11-2026, ~1.600 palabras, 2 tablas, 5 pasos, 6 FAQ)
