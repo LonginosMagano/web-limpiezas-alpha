@@ -49,7 +49,7 @@ Las 10 landings principales tienen contenido propio. La tarea semanal de landing
 - [x] seguro-cubre-limpieza-incendio (26-11-2026, ~1.500 palabras, 2 tablas, 6 pasos, 6 FAQ)
 - [x] seguro-no-cubre-limpieza-incendio (03-12-2026, ~1.500 palabras, 2 tablas, 6 pasos, 6 FAQ)
 - [x] que-hacer-despues-de-un-incendio (10-12-2026, ~1.600 palabras, 2 tablas, 8 pasos, 6 FAQ)
-- [ ] como-reclamar-seguro-incendio
+- [x] como-reclamar-seguro-incendio (17-12-2026, ~1.500 palabras, 1 tabla, 7 pasos, 6 FAQ)
 - [ ] plazos-seguro-incendio
 
 ## Consolidación de municipios pequeños (propuesta lista el 11-12-2026, DESACTIVADA)

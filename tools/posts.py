@@ -858,32 +858,215 @@ POSTS = [
         ],
         "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
     },
-    {
-        "slug": "como-reclamar-seguro-incendio",
-        "title": "Cómo reclamar al seguro después de un incendio",
-        "meta": "Cómo reclamar al seguro después de un incendio paso a paso: plazos, documentación y cómo presentar la memoria para que paguen rápido.",
-        "category": "seguros",
-        "quick_answer": "Para reclamar al seguro después de un incendio: abre parte en menos de 7 días (mejor 24h), guarda todas las fotos antes de mover nada, encarga la limpieza a una empresa que entregue memoria por estancias, presenta esa memoria con el presupuesto al perito y, si la compañía retrasa el pago, presenta queja formal y acude al Servicio de Reclamaciones del Banco de España.",
-        "sections": [
-            {"h2": "Pasos para una reclamación rápida",
-             "paragraphs": ["Cuanto más limpio llega el expediente al perito, antes paga la compañía."],
-            },
-        ],
-        "howto_steps": [
-            {"name": "Abre el parte cuanto antes", "text": "Llama a tu compañía en las primeras 24 horas. Da fecha, hora aproximada y descripción breve del siniestro."},
-            {"name": "Documenta antes de tocar nada", "text": "Fotos generales y de detalle por estancia. Si bomberos intervinieron, pide copia del atestado."},
-            {"name": "Encarga la limpieza con memoria incluida", "text": "Trabaja con una empresa que entregue memoria por estancias y fotos antes/después."},
-            {"name": "Presenta el expediente al perito", "text": "Memoria + presupuesto + inventario + fotos = expediente listo."},
-            {"name": "Si tarda en pagar, presenta queja formal", "text": "Por escrito al Servicio de Atención al Cliente de la aseguradora; si no responden en 2 meses, al Banco de España."},
-        ],
-        "faq": [
-            ("¿Qué plazo tiene el seguro para pagar?",
-             "40 días desde la presentación completa del expediente, según la Ley de Contrato de Seguro."),
-            ("¿Y si no estoy conforme con el peritaje?",
-             "Puedes pedir un segundo perito a tu cargo o un tercero por desacuerdo."),
-        ],
-        "related": ["seguro-cubre-limpieza-incendio", "documentacion-perito-seguros", "plazos-seguro-incendio"],
-    },
+    {'slug': 'como-reclamar-seguro-incendio',
+     'title': 'Cómo reclamar al seguro después de un incendio: plazos, documentación y peritaje',
+     'meta': 'Cómo reclamar al seguro después de un incendio paso a paso: plazos de la Ley de Contrato '
+             'de Seguro, expediente que convence al perito, peritaje contradictorio del artículo 38, '
+             'mora y reclamación ante la DGSFP.',
+     'category': 'seguros',
+     'quick_answer': 'Para reclamar al seguro después de un incendio: dé el parte en siete días, '
+                     'entregue en cinco la relación de bienes dañados, documente con fotos antes de '
+                     'tocar nada y presente al perito memoria, presupuesto por estancias e inventario. '
+                     'Si no está de acuerdo con la valoración, nombre su propio perito; si deniegan, '
+                     'reclame al SAC y a la DGSFP.',
+     'sections': [{'h2': 'Tres reclamaciones distintas, tres caminos',
+                   'paragraphs': ['"Reclamar al seguro" son en realidad tres cosas, y conviene saber '
+                                  'en cuál está antes de escribir una sola carta. La primera es la '
+                                  'declaración del siniestro: dar el parte, entregar la documentación '
+                                  'y conseguir que la compañía valore y pague en plazo. La segunda es '
+                                  'el desacuerdo con la cantidad: la compañía reconoce el siniestro '
+                                  'pero el perito valora por debajo del daño real; para eso existe el '
+                                  'peritaje contradictorio del artículo 38 de la Ley de Contrato de '
+                                  'Seguro. La tercera es la denegación: la compañía dice que no cubre; '
+                                  'para eso están el Servicio de Atención al Cliente y la Dirección '
+                                  'General de Seguros.',
+                                  'La mayoría de los problemas que vemos están en la primera: '
+                                  'expedientes incompletos que se eternizan. Por eso esta guía empieza '
+                                  'por ahí.']},
+                  {'h2': 'Los plazos que marca la ley',
+                   'paragraphs': ['La Ley 50/1980 de Contrato de Seguro fija plazos para las dos '
+                                  'partes. Estos son los que importan en un incendio de vivienda:'],
+                   'table': [('Quién', 'Qué', 'Plazo', 'Artículo'),
+                             ('Usted',
+                              'Comunicar el siniestro',
+                              '7 días desde que lo conoce, salvo que la póliza dé más',
+                              '16'),
+                             ('Usted',
+                              'Relación de bienes existentes, salvados y estimación de daños',
+                              '5 días desde la comunicación',
+                              '38'),
+                             ('Compañía',
+                              'Pagar el importe mínimo de lo que pueda deber',
+                              '40 días desde la declaración',
+                              '18'),
+                             ('Compañía',
+                              'Pagar sin incurrir en mora',
+                              '3 meses desde el siniestro; después, intereses de demora',
+                              '20'),
+                             ('Ambas',
+                              'Nombrar perito si hay desacuerdo en la cantidad',
+                              '8 días desde que la otra parte lo requiere; si no, acepta su dictamen',
+                              '38'),
+                             ('Ambas',
+                              'Pagar lo fijado por los peritos si nadie impugna',
+                              '5 días desde que el dictamen es firme',
+                              '38'),
+                             ('Usted',
+                              'Impugnar judicialmente el dictamen del tercer perito',
+                              '180 días (la compañía, 30)',
+                              '38'),
+                             ('Usted',
+                              'Prescripción de la acción',
+                              '2 años desde el siniestro',
+                              '23')]},
+                  {'h2': 'El expediente que convence al perito',
+                   'paragraphs': ['El perito no valora lo que usted le cuenta: valora lo que puede '
+                                  'comprobar. Cuanto más completo llega el expediente, menos visitas, '
+                                  'menos preguntas y antes paga la compañía. Esto es lo que debe '
+                                  'contener, en este orden:'],
+                   'list_items': ['<strong>Número de siniestro</strong> y copia del parte, con las '
+                                  'estancias afectadas por fuego y por humo, aunque sean distintas.',
+                                  '<strong>Atestado de bomberos o policía</strong>, si lo hay, con la '
+                                  'causa probable. Es la prueba de que el incendio fue accidental.',
+                                  '<strong>Fotos del estado inicial</strong>, generales desde la '
+                                  'puerta de cada estancia y de detalle, antes de que nadie limpiara '
+                                  'nada. Las hacemos en la primera visita si usted no pudo.',
+                                  '<strong>Relación de bienes</strong> dañados y salvados, con foto, '
+                                  'descripción y, cuando exista, factura o referencia. Es lo que la '
+                                  'ley le pide en cinco días.',
+                                  '<strong>Presupuesto de limpieza desglosado</strong> por estancias y '
+                                  'conceptos, separando continente (paredes, techos, suelos, '
+                                  'carpintería) y contenido (textiles, mobiliario). Un precio único '
+                                  'por metro cuadrado no sirve.',
+                                  '<strong>Memoria técnica</strong> que explique por qué el hollín no '
+                                  'se va con una limpieza doméstica y qué se recupera y qué no. Tiene '
+                                  'el detalle en <a href="/blog/documentacion-perito-seguros/">qué '
+                                  'documentación pide el perito</a>.',
+                                  '<strong>Memoria final</strong> con fotos antes y después por '
+                                  'estancia, metros tratados, producto y horas por fase, entregada '
+                                  'antes de la última visita del perito.']},
+                  {'h2': 'Si no está de acuerdo con la cantidad: el peritaje contradictorio',
+                   'paragraphs': ['Cuando la compañía acepta el siniestro pero su perito valora por '
+                                  'debajo del presupuesto, no firme la conformidad. El artículo 38 le '
+                                  'da un procedimiento propio, sin abogados ni juzgado: usted nombra '
+                                  'un perito, la compañía el suyo, y los dos intentan ponerse de '
+                                  'acuerdo. Si lo consiguen, firman un acta conjunta con la valoración '
+                                  'y la compañía paga en cinco días. Si no, nombran un tercer perito '
+                                  'de común acuerdo o, si tampoco se entienden, lo designa el juzgado; '
+                                  'su dictamen vincula a las dos partes salvo que alguien lo impugne '
+                                  'en plazo.',
+                                  'Cada parte paga a su perito y el tercero se paga a medias. Compensa '
+                                  'cuando la diferencia es de miles de euros, que es lo habitual '
+                                  'cuando el perito de la compañía ha valorado una limpieza doméstica '
+                                  'donde hacía falta una descontaminación. Un detalle importante: si '
+                                  'la compañía le requiere por escrito para que nombre perito y usted '
+                                  'deja pasar ocho días, se entiende que acepta su valoración. Anote '
+                                  'la fecha de cualquier carta que reciba.']},
+                  {'h2': 'Si la compañía tarda o no paga: artículos 18 y 20',
+                   'paragraphs': ['Aunque la valoración completa tarde, la compañía debe pagar en '
+                                  'cuarenta días el importe mínimo de lo que pueda deber. Es un '
+                                  'adelanto, y la ley no lo condiciona a que el peritaje haya '
+                                  'terminado. Pídalo por escrito citando el artículo 18 si pasan los '
+                                  'cuarenta días sin noticias.',
+                                  'Si pasan tres meses desde el siniestro sin pagar y sin causa '
+                                  'justificada, la compañía incurre en mora y debe intereses: el '
+                                  'interés legal del dinero aumentado en un cincuenta por ciento y, a '
+                                  'partir de los dos años, no menos del veinte por ciento anual. Los '
+                                  'jueces los imponen de oficio. Mencionarlo por escrito suele '
+                                  'acelerar las cosas más que cualquier llamada. Lo detallamos en <a '
+                                  'href="/blog/plazos-seguro-incendio/">los plazos del seguro tras un '
+                                  'incendio</a>.']},
+                  {'h2': 'Si deniegan la cobertura: SAC y Dirección General de Seguros',
+                   'paragraphs': ['Una denegación se reclama por escrito al Servicio de Atención al '
+                                  'Cliente o al Defensor del Asegurado de la compañía, citando la '
+                                  'cláusula que considera mal aplicada y la cantidad que reclama. Si '
+                                  'no contestan en plazo o mantienen el no, el siguiente escalón es el '
+                                  'Servicio de Reclamaciones de la Dirección General de Seguros y '
+                                  'Fondos de Pensiones, que es el supervisor público de los seguros '
+                                  '(no el Banco de España, que supervisa bancos). Su informe no obliga '
+                                  'a pagar, pero pesa. El paso a paso completo está en <a '
+                                  'href="/blog/seguro-no-cubre-limpieza-incendio/">qué hacer si el '
+                                  'seguro no cubre la limpieza</a>.']},
+                  {'h2': 'Errores que debilitan la reclamación',
+                   'list_items': ['<strong>Firmar la conformidad del perito</strong> para cobrar algo '
+                                  'rápido. Cierra la puerta al artículo 38.',
+                                  '<strong>Reclamar por teléfono.</strong> Solo cuenta lo escrito, con '
+                                  'fecha y acuse de recibo.',
+                                  '<strong>No entregar la relación de bienes en cinco días.</strong> '
+                                  'La ley lo pide y su ausencia se usa después para recortar el '
+                                  'contenido.',
+                                  '<strong>Limpiar o tirar antes de fotografiar.</strong> Lo que ya no '
+                                  'se ve no se indemniza.',
+                                  '<strong>Un presupuesto por metro cuadrado sin desglose.</strong> El '
+                                  'perito no puede asignarlo a continente y contenido.',
+                                  '<strong>Mezclar vivienda y zonas comunes.</strong> Son dos seguros; '
+                                  'la escalera la reclama la comunidad contra el suyo.',
+                                  '<strong>Dejar correr los plazos</strong> de ocho días para nombrar '
+                                  'perito y de dos años de prescripción.']},
+                  {'h2': 'Cómo lo hacemos nosotros',
+                   'paragraphs': ['No somos peritos ni abogados, y la reclamación es suya. Lo que '
+                                  'ponemos de nuestra parte es el expediente: fotos del estado inicial '
+                                  'en la primera visita, relación de bienes dañados, presupuesto por '
+                                  'estancias con continente y contenido separados, memoria técnica y '
+                                  'memoria final, en el formato que los peritos aceptan. Y si la '
+                                  'valoración se queda corta, le decimos por escrito qué partida '
+                                  'consideramos mal valorada y por qué, para que su perito tenga el '
+                                  'argumento hecho. En las páginas de <a '
+                                  'href="/limpieza-despues-de-incendio-barcelona/">Barcelona</a>, <a '
+                                  'href="/limpieza-despues-de-incendio-malaga/">Málaga</a> y <a '
+                                  'href="/limpieza-despues-de-incendio-murcia/">Murcia</a> explicamos '
+                                  'cómo cambia la documentación según el tipo de finca.']}],
+     'howto_steps': [{'name': 'Dé el parte en las primeras 24 horas',
+                      'text': 'Por teléfono o app, con estancias afectadas por fuego y por humo. Anote '
+                              'el número de siniestro. La ley da siete días; cada hora cuenta para el '
+                              'hollín.'},
+                     {'name': 'Fotografíe antes de tocar nada',
+                      'text': 'Generales desde la puerta de cada estancia y de detalle de cada daño, '
+                              'con fecha. Pida el atestado de bomberos o policía si lo hay.'},
+                     {'name': 'Entregue la relación de bienes en cinco días',
+                      'text': 'Dañados y salvados, con foto y referencia. Es el artículo 38 y es lo '
+                              'que después sostiene la partida de contenido.'},
+                     {'name': 'Pida la visita técnica de limpieza',
+                      'text': 'Gratuita. De ella salen el presupuesto por estancias, la memoria '
+                              'técnica y las fotos que faltaban.'},
+                     {'name': 'Presente el expediente al perito y guarde copia',
+                      'text': 'Parte, atestado, fotos, relación de bienes, presupuesto y memoria, por '
+                              'correo electrónico para que quede fecha.'},
+                     {'name': 'Compare la valoración con el presupuesto antes de firmar',
+                      'text': 'Si hay diferencia, pida por escrito qué partidas recortan y por qué. No '
+                              'firme la conformidad.'},
+                     {'name': 'Si no hay acuerdo, nombre su perito; si deniegan, SAC y DGSFP',
+                      'text': 'Artículo 38 para la cantidad; reclamación escrita y después Dirección '
+                              'General de Seguros para una denegación. Dos años de prescripción.'}],
+     'faq': [('¿Qué plazo tiene el seguro para pagar?',
+              'Cuarenta días desde la declaración para el importe mínimo de lo que pueda deber '
+              '(artículo 18). Si pasan tres meses sin pagar sin causa justificada, incurre en mora y '
+              'debe intereses (artículo 20). La valoración completa suele cerrarse en semanas cuando '
+              'el expediente está completo.'),
+             ('¿Y si no estoy conforme con el peritaje?',
+              'No firme la conformidad y nombre su propio perito (artículo 38). Si los dos peritos no '
+              'se ponen de acuerdo, un tercero decide y su dictamen vincula a las dos partes. Cada uno '
+              'paga a su perito y el tercero se paga a medias.'),
+             ('¿Tengo que entregar un inventario? ¿En qué plazo?',
+              'Sí. La ley pide la relación de bienes existentes, salvados y la estimación de daños en '
+              'cinco días desde la comunicación del siniestro. Con foto y referencia de cada cosa. '
+              'Nosotros la preparamos en la primera visita.'),
+             ('¿Puedo reclamar si ya he limpiado?',
+              'Sí, pero con menos pruebas. Lo que no está fotografiado el perito no lo puede valorar. '
+              'Reúna lo que tenga: fotos del móvil, facturas, testigos, el atestado. Y no limpie nada '
+              'más hasta documentarlo.'),
+             ('¿La reclamación la hago yo o la comunidad?',
+              'Cada uno la suya. Su vivienda la reclama usted contra su póliza de hogar; la escalera, '
+              'el patio y el ascensor los reclama la comunidad de propietarios contra la suya, a '
+              'través del administrador. Por eso entregamos dos presupuestos.'),
+             ('¿Necesito abogado?',
+              'Para el parte, el expediente y el peritaje contradictorio, no. Para la reclamación al '
+              'SAC y a la DGSFP, tampoco. Solo si llega a juicio y el importe supera los dos mil euros '
+              'hacen falta abogado y procurador.')],
+     'related': ['seguro-cubre-limpieza-incendio',
+                 'documentacion-perito-seguros',
+                 'plazos-seguro-incendio',
+                 'seguro-no-cubre-limpieza-incendio']},
     {
         "slug": "seguro-hogar-vs-comunidad-incendio",
         "title": "Diferencias entre seguro de hogar y seguro de comunidad ante un incendio",
@@ -1820,6 +2003,7 @@ CATEGORY_LABEL = {
 # `updated` con la fecha del día. Los 21 posts iniciales salieron el
 # 2026-05-23 (commit "6 posts long-tail"); el de Móstoles el 2026-10-01.
 POST_DATES = {
+    "como-reclamar-seguro-incendio": ("2026-05-23", "2026-12-17"),
     "que-hacer-despues-de-un-incendio": ("2026-05-23", "2026-12-10"),
     "seguro-no-cubre-limpieza-incendio": ("2026-05-23", "2026-12-03"),
     "limpieza-despues-incendio-portal-comunidad-paiporta": ("2026-12-03", "2026-12-03"),
