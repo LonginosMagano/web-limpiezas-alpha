@@ -21,6 +21,9 @@ RewriteRule ^servicios/eliminacion-humo-hollin/?$ /servicios/limpieza-tras-incen
 RewriteRule ^servicios/limpieza-cocina-incendiada/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
 RewriteRule ^servicios/recuperacion-vivienda-quemada/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
 RewriteRule ^servicios/informe-seguro-incendio/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
+# Artículos retirados el 17-12-2026
+RewriteRule ^blog/limpieza-despues-incendio-vigas-madera-murcia/?$ /blog/ [L,R=301]
+RewriteRule ^blog/limpieza-despues-incendio-portal-comunidad-paiporta/?$ /blog/ [L,R=301]
 
 # Página 404 personalizada
 ErrorDocument 404 /404.html

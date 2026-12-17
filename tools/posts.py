@@ -24,19 +24,19 @@ POSTS = [
             {"h2": "¿Por qué importan las primeras 72 horas?",
              "paragraphs": [
                 "El hollín es ácido y empieza a fijarse en superficies porosas en cuestión de horas. Si pasas más de 72 horas sin tratarlo, las paredes, los techos, los plásticos y los textiles absorben el olor a humo de forma permanente y los metales se empiezan a corroer.",
-                "Por eso lo primero no es limpiar: es proteger, documentar y llamar a quien sepa intervenir sin fijar más daño del que ya hay.",
+                "Por eso lo primero no es limpiar: es proteger, documentar y llamar a quien sepa intervenir sin fijar más daño del que ya hay."
              ]},
             {"h2": "Qué NO hacer",
              "paragraphs": [
-                "Estos errores son los más caros tras un incendio en una vivienda:",
+                "Estos errores son los más caros tras un incendio en una vivienda:"
              ],
              "list_items": [
                 "<strong>No limpies el hollín con un trapo húmedo.</strong> Lo fijas en la pared y deja una mancha que ya no sale.",
                 "<strong>No conectes electrodomésticos</strong> hasta que el SAT confirme que es seguro.",
                 "<strong>No pintes encima del hollín.</strong> El olor traspasa la pintura en días.",
                 "<strong>No tires nada a la basura</strong> sin haberlo fotografiado para el seguro.",
-                "<strong>No uses ambientadores</strong>: enmascaran pero no eliminan, y luego es peor.",
-             ]},
+                "<strong>No uses ambientadores</strong>: enmascaran pero no eliminan, y luego es peor."
+             ]}
         ],
         "howto_steps": [
             {"name": "Confirma con bomberos que se puede entrar", "text": "Solo cuando los bomberos certifican que la estructura es segura puedes acceder a la vivienda."},
@@ -44,7 +44,7 @@ POSTS = [
             {"name": "Haz fotos generales y de detalle antes de mover nada", "text": "Una serie por estancia, otra por daño concreto. Sirven para el perito y para la empresa de limpieza."},
             {"name": "Ventila con cuidado, sin corrientes fuertes", "text": "Las corrientes fuertes esparcen el hollín a habitaciones sin daño. Mejor ventanas semiabiertas."},
             {"name": "Llama a una empresa especializada en limpieza tras incendio", "text": "Cuanto antes intervengan, menos pierdes. Pide presupuesto cerrado y memoria para el seguro."},
-            {"name": "No vuelvas a dormir en la vivienda hasta haber neutralizado el olor", "text": "El olor a humo concentrado es tóxico. Espera a la entrega final con ozonización completada."},
+            {"name": "No vuelvas a dormir en la vivienda hasta haber neutralizado el olor", "text": "El olor a humo concentrado es tóxico. Espera a la entrega final con ozonización completada."}
         ],
         "faq": [
             ("¿Cuánto tarda la limpieza tras un incendio doméstico?",
@@ -52,7 +52,7 @@ POSTS = [
             ("¿La cubre el seguro?",
              "En la mayoría de pólizas de hogar, sí. Te entregamos la memoria que pide el perito."),
             ("¿Y si solo se ha quemado una habitación?",
-             "Trabajamos por estancias: aislamos la zona afectada, descontaminamos y limpiamos el hollín que se haya extendido al resto."),
+             "Trabajamos por estancias: aislamos la zona afectada, descontaminamos y limpiamos el hollín que se haya extendido al resto.")
         ],
         "related": ["como-eliminar-olor-humo", "limpieza-hollin-paredes", "seguro-cubre-limpieza-incendio"],
     },
@@ -66,20 +66,20 @@ POSTS = [
             {"h2": "Por qué vuelve el olor a humo aunque hayas limpiado",
              "paragraphs": [
                 "El olor a humo no está solo en las superficies visibles. Se mete dentro de la pared (yeso poroso), en los huecos de armarios, en los conductos del aire acondicionado, en el interior de los muebles y, sobre todo, en los textiles. Si limpias solo lo que ves, en 3-5 días el olor regresa.",
-                "Por eso una limpieza tras incendio bien hecha trata la estancia completa, no la mancha.",
+                "Por eso una limpieza tras incendio bien hecha trata la estancia completa, no la mancha."
              ]},
             {"h2": "Qué es la ozonización (y por qué funciona)",
              "paragraphs": [
                 "El ozono (O₃) oxida las moléculas de humo a nivel químico. No las tapa: las destruye. Se aplica con un generador en una estancia cerrada, sin personas ni mascotas dentro, durante varias horas. Tras el tratamiento se ventila y el olor neutro vuelve.",
-                "El hidroxilo es una alternativa más lenta pero compatible con presencia humana. Lo usamos en locales que no pueden cerrarse del todo.",
+                "El hidroxilo es una alternativa más lenta pero compatible con presencia humana. Lo usamos en locales que no pueden cerrarse del todo."
              ]},
             {"h2": "Qué hacer con la ropa y los textiles",
              "list_items": [
                 "Sofás, alfombras y colchones: tratamiento con extracción húmeda + ozonización.",
                 "Ropa: lavado especializado a temperatura controlada (no en seco normal).",
                 "Cortinas: si son de fibra natural, casi siempre recuperables; si son sintéticas, valorar.",
-                "Peluches y textiles de niños: tratamiento individual o sustitución según contaminación.",
-             ]},
+                "Peluches y textiles de niños: tratamiento individual o sustitución según contaminación."
+             ]}
         ],
         "faq": [
             ("¿Cuánto dura la ozonización de un piso?",
@@ -87,7 +87,7 @@ POSTS = [
             ("¿Es peligroso el ozono?",
              "Sí si hay personas o animales dentro durante el tratamiento. Por eso solo lo aplican profesionales."),
             ("¿Y si solo huele un poco?",
-             "Aun así trátalo. El olor leve se vuelve a fijar con la humedad y reaparece más fuerte."),
+             "Aun así trátalo. El olor leve se vuelve a fijar con la humedad y reaparece más fuerte.")
         ],
         "related": ["limpieza-hollin-paredes", "como-limpiar-ropa-humo", "que-hacer-despues-de-un-incendio"],
     },
@@ -101,7 +101,7 @@ POSTS = [
             {"h2": "Por qué la bayeta húmeda es el peor enemigo",
              "paragraphs": [
                 "El hollín está formado por partículas finísimas de carbono con grasa quemada. Si pasas un trapo mojado, lo conviertes en barro y lo empujas dentro de los poros del yeso. A partir de ahí, ya no hay producto que lo saque sin levantar la pintura.",
-                "El primer pase siempre tiene que ser en seco: esponja química o microfibra seca, retirando capas hasta dejar la superficie limpia de polvo de hollín.",
+                "El primer pase siempre tiene que ser en seco: esponja química o microfibra seca, retirando capas hasta dejar la superficie limpia de polvo de hollín."
              ]},
             {"h2": "Proceso correcto",
              "paragraphs": ["Esto es lo que hacemos en cada vivienda:"],
@@ -110,20 +110,20 @@ POSTS = [
                 "Aspirado HEPA del polvo de hollín suelto.",
                 "Limpieza en seco con esponja química (chemsponge) en techos y paredes.",
                 "Lavado con desengrasante específico solo cuando la capa seca está retirada.",
-                "Imprimación selladora si el hollín fue muy intenso o si quedan zonas con olor.",
+                "Imprimación selladora si el hollín fue muy intenso o si quedan zonas con olor."
              ]},
             {"h2": "Cuándo hace falta repintar y cuándo no",
              "paragraphs": [
                 "Si el hollín no penetró (incendio breve, paredes pintadas con plástico): basta con limpieza seca + lavado y queda como nueva.",
                 "Si el hollín se fijó (incendio intenso, paredes en gotelé o yeso poroso): se limpia, se aplica imprimación selladora antihollín y luego se repinta.",
-                "Si la pared está calcinada: hay que picar y reponer. Eso ya no es limpieza, es obra.",
-             ]},
+                "Si la pared está calcinada: hay que picar y reponer. Eso ya no es limpieza, es obra."
+             ]}
         ],
         "faq": [
             ("¿Vale el quitamanchas normal del supermercado?",
              "No. Necesitas un desengrasante específico para hollín, normalmente con base alcalina."),
             ("¿Y el ozono limpia las paredes?",
-             "No. El ozono neutraliza el olor pero no retira la mancha. Primero limpieza, después ozono."),
+             "No. El ozono neutraliza el olor pero no retira la mancha. Primero limpieza, después ozono.")
         ],
         "related": ["como-eliminar-olor-humo", "que-hacer-despues-de-un-incendio"],
     },
@@ -140,7 +140,7 @@ POSTS = [
                 "Tipo de combustión: cocina (grasa) vs eléctrica (carbón seco) vs sintéticos (pegajoso).",
                 "Necesidad o no de retirar textiles y mobiliario para tratamiento aparte.",
                 "Número de estancias que necesitan ozonización.",
-                "Si hace falta limpieza de fachada o trasteros además de la vivienda.",
+                "Si hace falta limpieza de fachada o trasteros además de la vivienda."
              ]},
             {"h2": "Rangos orientativos (vivienda)",
              "table": [
@@ -150,7 +150,7 @@ POSTS = [
                 ("Piso completo con hollín y olor", "2.500 – 8.000 €", "5-10 días"),
                 ("Vivienda grande / chalet", "6.000 – 15.000 €", "1-3 semanas"),
                 ("Local comercial pequeño", "3.000 – 8.000 €", "3-7 días"),
-                ("Nave industrial", "Desde 8.000 €", "Según superficie"),
+                ("Nave industrial", "Desde 8.000 €", "Según superficie")
              ]},
             {"h2": "Qué debe incluir un presupuesto serio",
              "list_items": [
@@ -159,14 +159,14 @@ POSTS = [
                 "Memoria con fotos antes/después para el seguro incluida.",
                 "Tratamiento de olor (ozono/hidroxilo) incluido.",
                 "Garantía: si pasadas 48h hay olor residual, vuelta sin coste.",
-                "Plazo cerrado de ejecución.",
-             ]},
+                "Plazo cerrado de ejecución."
+             ]}
         ],
         "faq": [
             ("¿Hay que pagar la visita técnica?",
              "No. La visita y el presupuesto son gratis y sin compromiso."),
             ("¿Quién paga si lo cubre el seguro?",
-             "Tú adelantas o pagamos contra la aseguradora, según la póliza. Lo dejamos claro antes."),
+             "Tú adelantas o pagamos contra la aseguradora, según la póliza. Lo dejamos claro antes.")
         ],
         "related": ["seguro-cubre-limpieza-incendio", "documentacion-perito-seguros", "limpieza-despues-incendio-suelo-porcelanico-mostoles"],
     },
@@ -182,27 +182,27 @@ POSTS = [
                 "<strong>Cocina:</strong> casi siempre el foco. Desengrase de campana, muebles altos, azulejos y techos.",
                 "<strong>Salón y dormitorios:</strong> lo afectado suele ser el olor y el hollín fino. Estancia por estancia.",
                 "<strong>Baños:</strong> normalmente menos daño, pero los conductos pueden traer olor desde la cocina.",
-                "<strong>Trasteros y armarios cerrados:</strong> a veces es donde más se concentra el olor por falta de ventilación.",
+                "<strong>Trasteros y armarios cerrados:</strong> a veces es donde más se concentra el olor por falta de ventilación."
              ]},
             {"h2": "Qué se recupera y qué no",
              "paragraphs": [
                 "Recuperable casi siempre: paredes, techos, suelos, mobiliario de melamina, azulejos, electrodomésticos exteriores tras revisión SAT.",
                 "Recuperable con tratamiento: ropa, sofás, alfombras, cortinas, colchones (en muchos casos sí).",
-                "Habitualmente no recuperable: alimentos abiertos, plásticos blandos derretidos, productos cosméticos y medicamentos expuestos al humo, mobiliario calcinado, electrónica con humo en el interior.",
-             ]},
+                "Habitualmente no recuperable: alimentos abiertos, plásticos blandos derretidos, productos cosméticos y medicamentos expuestos al humo, mobiliario calcinado, electrónica con humo en el interior."
+             ]}
         ],
         "howto_steps": [
             {"name": "Confirma que es seguro entrar", "text": "Solo si bomberos lo autorizan. Si no, espera."},
             {"name": "Inventario fotográfico", "text": "Foto general por estancia + foto detalle de cada daño antes de mover nada."},
             {"name": "Separa lo evidentemente perdido", "text": "Saca a un punto de la vivienda (no a la basura) lo claramente irrecuperable, anotándolo."},
             {"name": "Llama a la empresa de limpieza", "text": "Pide visita técnica y presupuesto cerrado antes de tocar el hollín."},
-            {"name": "Mientras llegamos, ventila con suavidad", "text": "Ventanas semiabiertas, sin corrientes que esparzan el hollín a otras estancias."},
+            {"name": "Mientras llegamos, ventila con suavidad", "text": "Ventanas semiabiertas, sin corrientes que esparzan el hollín a otras estancias."}
         ],
         "faq": [
             ("¿Puedo dormir en la vivienda mientras se limpia?",
              "Mejor no. El hollín suelto y los productos de limpieza no son compatibles con permanencia continua."),
             ("¿Necesito que esté el dueño durante el trabajo?",
-             "Solo al principio (visita técnica y presupuesto) y al final (entrega). El resto del tiempo trabajamos con llaves."),
+             "Solo al principio (visita técnica y presupuesto) y al final (entrega). El resto del tiempo trabajamos con llaves.")
         ],
         "related": ["que-hacer-despues-de-un-incendio", "cuanto-cuesta-limpieza-tras-incendio"],
     },
@@ -215,21 +215,21 @@ POSTS = [
         "sections": [
             {"h2": "Por qué la tintorería habitual no sirve",
              "paragraphs": [
-                "La limpieza en seco convencional utiliza percloroetileno, que reacciona con las partículas de humo y las deja fijadas en la fibra. Es el error más caro: cuando lo ves no tiene marcha atrás. La ropa parece limpia, pero el olor dura años.",
+                "La limpieza en seco convencional utiliza percloroetileno, que reacciona con las partículas de humo y las deja fijadas en la fibra. Es el error más caro: cuando lo ves no tiene marcha atrás. La ropa parece limpia, pero el olor dura años."
              ]},
             {"h2": "Proceso recomendado",
              "list_items": [
                 "Inventario y separación por tipo de fibra y nivel de contaminación.",
                 "Pre-tratamiento con ozono en cámara para neutralizar el humo.",
                 "Lavado especializado a temperatura controlada con desodorizantes específicos.",
-                "Secado y control: si tras dos lavados el olor persiste, se descarta.",
-             ]},
+                "Secado y control: si tras dos lavados el olor persiste, se descarta."
+             ]}
         ],
         "faq": [
             ("¿Y los abrigos y prendas que solo van a tinte?",
              "Pásalos por tratamiento especializado antes de cualquier limpieza en seco. Nunca al revés."),
             ("¿Se cubre por el seguro?",
-             "Sí, normalmente como continente o como contenido según la póliza."),
+             "Sí, normalmente como continente o como contenido según la póliza.")
         ],
         "related": ["como-eliminar-olor-humo", "que-hacer-despues-de-un-incendio"],
     },
@@ -247,7 +247,7 @@ POSTS = [
                 "Daños del humo y el hollín.",
                 "Daños por el agua o productos de extinción.",
                 "Limpieza, desescombro y descontaminación post-incendio.",
-                "En algunas pólizas, alojamiento alternativo si la vivienda no es habitable.",
+                "En algunas pólizas, alojamiento alternativo si la vivienda no es habitable."
              ]},
             {"h2": "Qué pide el perito normalmente",
              "list_items": [
@@ -255,14 +255,14 @@ POSTS = [
                 "Fotos generales y de detalle de los daños.",
                 "Presupuesto desglosado de la limpieza.",
                 "Memoria final con fotos antes/después por estancia.",
-                "Inventario de bienes muebles afectados.",
-             ]},
+                "Inventario de bienes muebles afectados."
+             ]}
         ],
         "faq": [
             ("¿Y si el seguro pone problemas?",
              "Lo más habitual es que pidan más documentación. Por eso entregamos memoria lista y fotos por estancia desde el inicio."),
             ("¿Hay franquicia?",
-             "Depende de la póliza. Lo revisas con tu mediador antes de aceptar el presupuesto."),
+             "Depende de la póliza. Lo revisas con tu mediador antes de aceptar el presupuesto.")
         ],
         "related": ["documentacion-perito-seguros", "como-reclamar-seguro-incendio", "plazos-seguro-incendio"],
     },
@@ -279,7 +279,7 @@ POSTS = [
                 "Copia de la póliza vigente.",
                 "DNI y datos bancarios para el cobro.",
                 "Si hay alquiler: contrato vigente.",
-                "Si hay terceros afectados (vecinos, comunidad): datos de contacto.",
+                "Si hay terceros afectados (vecinos, comunidad): datos de contacto."
              ]},
             {"h2": "Documentos que entrega la empresa de limpieza",
              "list_items": [
@@ -287,14 +287,14 @@ POSTS = [
                 "Memoria técnica con fotos antes/después.",
                 "Inventario de bienes retirados o tratados.",
                 "Factura con concepto detallado al cierre.",
-                "Certificado de descontaminación si se solicita.",
-             ]},
+                "Certificado de descontaminación si se solicita."
+             ]}
         ],
         "faq": [
             ("¿En qué formato entregáis la memoria?",
              "PDF con índice por estancias, foto antes y foto después de cada zona y resumen ejecutivo de una página para el perito."),
             ("¿Cuándo se entrega?",
-             "Al finalizar la limpieza, junto con la factura."),
+             "Al finalizar la limpieza, junto con la factura.")
         ],
         "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
     },
@@ -307,20 +307,20 @@ POSTS = [
         "sections": [
             {"h2": "Pasos para una reclamación rápida",
              "paragraphs": ["Cuanto más limpio llega el expediente al perito, antes paga la compañía."],
-            },
+            }
         ],
         "howto_steps": [
             {"name": "Abre el parte cuanto antes", "text": "Llama a tu compañía en las primeras 24 horas. Da fecha, hora aproximada y descripción breve del siniestro."},
             {"name": "Documenta antes de tocar nada", "text": "Fotos generales y de detalle por estancia. Si bomberos intervinieron, pide copia del atestado."},
             {"name": "Encarga la limpieza con memoria incluida", "text": "Trabaja con una empresa que entregue memoria por estancias y fotos antes/después."},
             {"name": "Presenta el expediente al perito", "text": "Memoria + presupuesto + inventario + fotos = expediente listo."},
-            {"name": "Si tarda en pagar, presenta queja formal", "text": "Por escrito al Servicio de Atención al Cliente de la aseguradora; si no responden en 2 meses, al Banco de España."},
+            {"name": "Si tarda en pagar, presenta queja formal", "text": "Por escrito al Servicio de Atención al Cliente de la aseguradora; si no responden en 2 meses, al Banco de España."}
         ],
         "faq": [
             ("¿Qué plazo tiene el seguro para pagar?",
              "40 días desde la presentación completa del expediente, según la Ley de Contrato de Seguro."),
             ("¿Y si no estoy conforme con el peritaje?",
-             "Puedes pedir un segundo perito a tu cargo o un tercero por desacuerdo."),
+             "Puedes pedir un segundo perito a tu cargo o un tercero por desacuerdo.")
         ],
         "related": ["seguro-cubre-limpieza-incendio", "documentacion-perito-seguros", "plazos-seguro-incendio"],
     },
@@ -336,19 +336,19 @@ POSTS = [
                 "<strong>Seguro de comunidad:</strong> elementos comunes (fachada, escalera, ascensor, cubierta), responsabilidad civil de la comunidad.",
                 "<strong>Seguro de hogar (continente):</strong> elementos fijos de la vivienda (paredes, suelos, instalaciones, baños y cocina fijos).",
                 "<strong>Seguro de hogar (contenido):</strong> muebles, ropa, electrodomésticos, objetos personales.",
-                "<strong>Responsabilidad civil del hogar:</strong> daños causados a vecinos si el incendio se originó en tu vivienda.",
+                "<strong>Responsabilidad civil del hogar:</strong> daños causados a vecinos si el incendio se originó en tu vivienda."
              ]},
             {"h2": "Qué hacer si afecta a más de un vecino",
              "paragraphs": [
                 "Cada afectado abre su propio parte en su compañía. La administración de la comunidad coordina al perito de la comunidad y, en daños cruzados, las aseguradoras llegan a acuerdos entre ellas mediante el convenio CIDE/ASCIDE de responsabilidad civil.",
-                "Lo importante: no esperes a saber quién paga. Empieza la limpieza con la empresa especializada y deja que las aseguradoras se entiendan después.",
-             ]},
+                "Lo importante: no esperes a saber quién paga. Empieza la limpieza con la empresa especializada y deja que las aseguradoras se entiendan después."
+             ]}
         ],
         "faq": [
             ("¿Y si el incendio empezó en una zona común?",
              "Lo cubre el seguro de comunidad. Cada vecino afectado abre paralelamente su parte por daños propios."),
             ("¿Quién paga el alojamiento mientras se limpia?",
-             "Si tu póliza de hogar incluye esa garantía, ella. Si no, depende del origen del siniestro."),
+             "Si tu póliza de hogar incluye esa garantía, ella. Si no, depende del origen del siniestro.")
         ],
         "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
     },
@@ -364,7 +364,7 @@ POSTS = [
                 "Negligencia probada (por ejemplo, dejar olla en fuego desatendida).",
                 "Causa excluida en póliza (incendio intencional, sobrecargas de instalación no homologada).",
                 "Falta de mantenimiento de instalaciones eléctricas o de gas.",
-                "Retraso en avisar a la compañía.",
+                "Retraso en avisar a la compañía."
              ]},
             {"h2": "Qué puedes hacer",
              "list_items": [
@@ -372,14 +372,14 @@ POSTS = [
                 "Presentar reclamación formal al SAC de la aseguradora.",
                 "Acudir al Defensor del Asegurado y, después, al Banco de España.",
                 "Encargar peritaje independiente que contradiga el de la aseguradora.",
-                "Planificar la limpieza en fases si el coste pesa.",
-             ]},
+                "Planificar la limpieza en fases si el coste pesa."
+             ]}
         ],
         "faq": [
             ("¿Vale la pena pelearlo?",
              "Casi siempre sí. Una buena memoria técnica revierte muchas denegaciones iniciales."),
             ("¿Cuánto tarda una reclamación?",
-             "El SAC tiene 2 meses; el Banco de España resuelve en 6-12 meses."),
+             "El SAC tiene 2 meses; el Banco de España resuelve en 6-12 meses.")
         ],
         "related": ["seguro-cubre-limpieza-incendio", "como-reclamar-seguro-incendio"],
     },
@@ -397,19 +397,19 @@ POSTS = [
                 ("Visita del perito", "—", "3-7 días"),
                 ("Informe pericial", "—", "2-4 semanas"),
                 ("Anticipo del 50%", "40 días desde aviso", "Si hay urgencia, pídelo"),
-                ("Pago final", "40 días desde expediente completo", "Llega en 30-60 días"),
+                ("Pago final", "40 días desde expediente completo", "Llega en 30-60 días")
              ]},
             {"h2": "Cómo acortar los plazos",
              "list_items": [
                 "Abrir parte en menos de 24h.",
                 "Memoria + presupuesto + fotos antes/después en el primer envío.",
                 "Empresa de limpieza que se comunique directamente con el perito.",
-                "Pedir anticipo del 50% como permite la Ley de Contrato de Seguro.",
-             ]},
+                "Pedir anticipo del 50% como permite la Ley de Contrato de Seguro."
+             ]}
         ],
         "faq": [
             ("¿Y si no pagan en 40 días?",
-             "La compañía debe intereses del artículo 20 de la LCS, que son moratorios al 20% anual."),
+             "La compañía debe intereses del artículo 20 de la LCS, que son moratorios al 20% anual.")
         ],
         "related": ["como-reclamar-seguro-incendio", "documentacion-perito-seguros"],
     },
@@ -425,21 +425,21 @@ POSTS = [
             {"h2": "Por qué Madrid tiene casuística propia",
              "paragraphs": [
                 "Madrid mezcla fincas clásicas del Ensanche con muchos bloques de los 60-70 y vivienda nueva en barrios como Valdebebas. Cada arquitectura plantea retos distintos: en los edificios antiguos, los patios de luces y las cajas de escalera estrechas hacen que el humo afecte a vecinos sin tocar su vivienda directamente.",
-                "Por eso en Madrid trabajamos mucho con comunidades de propietarios y administradores de fincas, no solo con propietarios particulares.",
+                "Por eso en Madrid trabajamos mucho con comunidades de propietarios y administradores de fincas, no solo con propietarios particulares."
              ]},
             {"h2": "Recomendación por barrios",
              "list_items": [
                 "<strong>Centro y Salamanca:</strong> mucho yeso poroso, ozonización imprescindible.",
                 "<strong>Tetuán, Carabanchel, Vallecas:</strong> bloques con conductos de gas comunes, atención al riesgo de propagación.",
                 "<strong>Chamartín y Chamberí:</strong> fincas señoriales, textiles de calidad que conviene tratar y no descartar.",
-                "<strong>Periferia (Vicálvaro, Villaverde):</strong> casas más nuevas, limpieza más rápida.",
-             ]},
+                "<strong>Periferia (Vicálvaro, Villaverde):</strong> casas más nuevas, limpieza más rápida."
+             ]}
         ],
         "faq": [
             ("¿En cuánto tiempo podéis estar en Madrid?",
              "Si nos avisas antes de las 18h, normalmente el mismo día."),
             ("¿Trabajáis con administradores de fincas?",
-             "Sí, es buena parte de los siniestros que atendemos en Madrid."),
+             "Sí, es buena parte de los siniestros que atendemos en Madrid.")
         ],
         "related": ["limpieza-hollin-paredes", "que-hacer-despues-de-un-incendio"],
     },
@@ -454,14 +454,14 @@ POSTS = [
             {"h2": "Particularidades de Barcelona",
              "paragraphs": [
                 "Las fincas modernistas del Eixample y de Gràcia conservan techos altos, molduras y suelos hidráulicos. Un incendio en una cocina puede afectar a estos elementos delicados, que no se limpian igual que un techo de placa lisa.",
-                "Además, los patios de luces y los huecos de escalera estrechos hacen que el humo suba a viviendas que no se vieron directamente afectadas por el fuego.",
-             ]},
+                "Además, los patios de luces y los huecos de escalera estrechos hacen que el humo suba a viviendas que no se vieron directamente afectadas por el fuego."
+             ]}
         ],
         "faq": [
             ("¿Limpiáis suelos hidráulicos?",
              "Sí, con productos compatibles que no dañan la pátina."),
             ("¿Atendéis L'Hospitalet, Badalona y Sant Cugat?",
-             "Sí, tenemos landings específicas para esos municipios."),
+             "Sí, tenemos landings específicas para esos municipios.")
         ],
         "related": ["limpieza-hollin-paredes", "que-hacer-despues-de-un-incendio"],
     },
@@ -476,20 +476,20 @@ POSTS = [
             {"h2": "Particularidades de la vivienda turística",
              "paragraphs": [
                 "En Málaga, gran parte de la vivienda turística está concentrada en zonas como Centro Histórico, Pedregalejo o la Costa del Sol. Un incendio en una de estas viviendas implica cancelaciones inmediatas y pérdida de ingresos por noche.",
-                "Por eso planificamos el trabajo en turnos ampliados, priorizando estancias críticas (cocina, dormitorios, baño principal) para que el dueño pueda relistar el alojamiento en plataformas en cuanto la primera fase esté lista.",
+                "Por eso planificamos el trabajo en turnos ampliados, priorizando estancias críticas (cocina, dormitorios, baño principal) para que el dueño pueda relistar el alojamiento en plataformas en cuanto la primera fase esté lista."
              ]},
             {"h2": "Coordinación con plataformas y huéspedes",
              "list_items": [
                 "Entrega de informe técnico que sirve para justificar cancelaciones en Airbnb/Booking.",
                 "Plan por fases para reabrir habitaciones progresivamente si es posible.",
-                "Memoria final para reclamar lucro cesante al seguro si la póliza lo cubre.",
-             ]},
+                "Memoria final para reclamar lucro cesante al seguro si la póliza lo cubre."
+             ]}
         ],
         "faq": [
             ("¿En cuánto tiempo está lista una vivienda turística estándar?",
              "Un apartamento de 60-80 m² suele estar listo en 3-5 días con turnos extendidos."),
             ("¿Cubrís Marbella, Mijas, Fuengirola?",
-             "Sí, todos los municipios principales de la provincia."),
+             "Sí, todos los municipios principales de la provincia.")
         ],
         "related": ["que-hacer-despues-de-un-incendio", "como-eliminar-olor-humo"],
     },
@@ -503,7 +503,7 @@ POSTS = [
         "sections": [
             {"h2": "Por qué la tintorería habitual la arruina",
              "paragraphs": [
-                "El percloroetileno que usan las tintorerías reacciona con las partículas de humo y fija el olor en la fibra de manera permanente. Es el error número uno que vemos al llegar a una vivienda: el cliente intentó salvar la ropa por su cuenta y ya no hay forma de quitar el olor.",
+                "El percloroetileno que usan las tintorerías reacciona con las partículas de humo y fija el olor en la fibra de manera permanente. Es el error número uno que vemos al llegar a una vivienda: el cliente intentó salvar la ropa por su cuenta y ya no hay forma de quitar el olor."
              ]},
             {"h2": "Qué se recupera y qué no",
              "list_items": [
@@ -511,21 +511,21 @@ POSTS = [
                 "<strong>Lana, seda:</strong> recuperables pero con cuidado especial.",
                 "<strong>Sintéticos (poliéster, nylon):</strong> dependen del nivel de contaminación.",
                 "<strong>Cuero:</strong> habitualmente NO recuperable si tuvo contacto directo con humo denso.",
-                "<strong>Plumas y rellenos:</strong> rara vez recuperables.",
-             ]},
+                "<strong>Plumas y rellenos:</strong> rara vez recuperables."
+             ]}
         ],
         "howto_steps": [
             {"name": "Separa por tipo de fibra y nivel de contaminación", "text": "Tres montones: alta contaminación (olor fuerte), media y baja. No mezcles."},
             {"name": "Mete cada montón en bolsas de plástico cerradas", "text": "Evita que el humo del piso ahumado contamine prendas que estaban más lejos."},
             {"name": "NO laves a alta temperatura inmediatamente", "text": "El calor fija el olor. Necesitas ozonización previa o lavado especializado."},
             {"name": "Llama a una empresa especializada en limpieza tras incendio", "text": "Recogemos la ropa, la tratamos con ozono o hidroxilo y devolvemos lo recuperable."},
-            {"name": "Lo que no se recupera, inventaríalo para el seguro", "text": "Foto de cada prenda perdida + tipo + valor aproximado. Va a la indemnización."},
+            {"name": "Lo que no se recupera, inventaríalo para el seguro", "text": "Foto de cada prenda perdida + tipo + valor aproximado. Va a la indemnización."}
         ],
         "faq": [
             ("¿Cuánto tarda el tratamiento?",
              "Entre 3 y 7 días desde la recogida. Te avisamos antes de devolver."),
             ("¿Lo cubre el seguro?",
-             "Sí. Como continente o como contenido, según tu póliza."),
+             "Sí. Como continente o como contenido, según tu póliza.")
         ],
         "related": ["como-limpiar-ropa-humo", "como-eliminar-olor-humo"],
     },
@@ -538,27 +538,27 @@ POSTS = [
         "sections": [
             {"h2": "El error de los ambientadores",
              "paragraphs": [
-                "Los aerosoles y ambientadores no eliminan el olor a humo: lo enmascaran durante horas y al disiparse, el olor vuelve incluso más concentrado porque las moléculas siguen ahí, ahora con perfume encima. Lo correcto es destruirlas químicamente con ozono o hidroxilo.",
+                "Los aerosoles y ambientadores no eliminan el olor a humo: lo enmascaran durante horas y al disiparse, el olor vuelve incluso más concentrado porque las moléculas siguen ahí, ahora con perfume encima. Lo correcto es destruirlas químicamente con ozono o hidroxilo."
              ]},
             {"h2": "Lo que SÍ funciona, por orden de eficacia",
              "list_items": [
                 "Ozonización profesional por estancia (la única solución completa).",
                 "Tratamiento con generador de hidroxilo si hay personas o mascotas en la vivienda.",
                 "Limpieza profunda de superficies, conductos del aire y textiles.",
-                "Recambio del aire del extractor de cocina (suele estar saturado).",
-             ]},
+                "Recambio del aire del extractor de cocina (suele estar saturado)."
+             ]}
         ],
         "howto_steps": [
             {"name": "Ventila con corrientes suaves, no fuertes", "text": "Una corriente brusca esparce el hollín a habitaciones limpias. Mejor ventanas semiabiertas durante varias horas."},
             {"name": "Saca a otra estancia los textiles afectados", "text": "Sofás, cortinas, mantas, colchones siguen liberando olor mientras estén allí."},
             {"name": "No uses ambientadores ni encender velas perfumadas", "text": "Empeoran el problema y disimulan el avance del olor."},
-            {"name": "Llama para ozonización profesional", "text": "Lo único que ataca el problema en serio. Salimos el mismo día en muchas ciudades."},
+            {"name": "Llama para ozonización profesional", "text": "Lo único que ataca el problema en serio. Salimos el mismo día en muchas ciudades."}
         ],
         "faq": [
             ("¿Cuánto tarda la ozonización en eliminar el olor?",
              "Entre 6 y 24 horas por estancia, dependiendo de la intensidad."),
             ("¿Puedo estar en casa mientras se hace?",
-             "No con ozono. Sí con hidroxilo (es más lento pero compatible con personas)."),
+             "No con ozono. Sí con hidroxilo (es más lento pero compatible con personas).")
         ],
         "related": ["como-eliminar-olor-humo", "limpieza-hollin-paredes"],
     },
@@ -577,18 +577,18 @@ POSTS = [
                 "Inventario detallado: muebles, electrodomésticos, ropa, objetos personales perdidos.",
                 "Presupuesto desglosado por concepto y por estancia.",
                 "Certificado de descontaminación final (si aplica).",
-                "Datos de la empresa de limpieza con NIF y seguro de RC.",
+                "Datos de la empresa de limpieza con NIF y seguro de RC."
              ]},
             {"h2": "Por qué una memoria mal hecha retrasa el pago",
              "paragraphs": [
-                "Si el perito recibe fotos sueltas sin estructura, presupuestos vagos o sin desglose, abrirá expediente de aclaración. Cada aclaración suma 15-30 días al plazo de pago. Por eso entregamos memoria en formato PDF ordenado con índice y mismo formato que pide cada aseguradora.",
-             ]},
+                "Si el perito recibe fotos sueltas sin estructura, presupuestos vagos o sin desglose, abrirá expediente de aclaración. Cada aclaración suma 15-30 días al plazo de pago. Por eso entregamos memoria en formato PDF ordenado con índice y mismo formato que pide cada aseguradora."
+             ]}
         ],
         "faq": [
             ("¿La memoria la hace la empresa de limpieza o yo?",
              "Nosotros. Tú no tienes por qué saber qué formato pide el perito."),
             ("¿Cuándo se entrega?",
-             "Al finalizar la limpieza, junto con la factura y el certificado final."),
+             "Al finalizar la limpieza, junto con la factura y el certificado final.")
         ],
         "related": ["documentacion-perito-seguros", "como-reclamar-seguro-incendio"],
     },
@@ -607,28 +607,28 @@ POSTS = [
                 ("Piso completo (3 hab.)", "5-7 días", "2-3 días", "7-10 días"),
                 ("Chalet o piso grande", "8-12 días", "3 días", "11-15 días"),
                 ("Local comercial", "3-5 días", "1-2 días", "4-7 días"),
-                ("Nave industrial", "1-3 semanas", "1 semana", "2-4 semanas"),
+                ("Nave industrial", "1-3 semanas", "1 semana", "2-4 semanas")
              ]},
             {"h2": "Qué acelera el plazo",
              "list_items": [
                 "Llamar dentro de las primeras 72 horas (el hollín no se ha fijado todavía).",
                 "Tener al perito asignado desde día 1 para coordinar.",
                 "Permitir trabajar con llaves (sin tener que estar presente cada día).",
-                "Sacar voluntariamente lo claramente perdido antes de empezar.",
+                "Sacar voluntariamente lo claramente perdido antes de empezar."
              ]},
             {"h2": "Qué lo ralentiza",
              "list_items": [
                 "Esperar varias semanas antes de actuar (el hollín se mete en paredes y conductos).",
                 "Intentar limpiar antes con bayetas húmedas (fija las manchas).",
                 "Pisos compartidos con otros vecinos sin coordinación.",
-                "Daños estructurales que obligan a paralizar hasta que el albañil reponga.",
-             ]},
+                "Daños estructurales que obligan a paralizar hasta que el albañil reponga."
+             ]}
         ],
         "faq": [
             ("¿Puedo dormir en casa mientras se limpia?",
              "Mejor no hasta la ozonización final. El hollín suelto y los productos no son compatibles con permanencia."),
             ("¿Y si tengo que volver a alquilar el piso?",
-             "Te damos plazo cerrado tras la primera visita. Si es vivienda turística, trabajamos en turnos extendidos."),
+             "Te damos plazo cerrado tras la primera visita. Si es vivienda turística, trabajamos en turnos extendidos.")
         ],
         "related": ["cuanto-cuesta-limpieza-tras-incendio", "que-hacer-despues-de-un-incendio"],
     },
@@ -643,28 +643,28 @@ POSTS = [
              "list_items": [
                 "<strong>Claramente perdido:</strong> calcinado, derretido, con olor irrecuperable. Foto + nota + a contenedor.",
                 "<strong>Recuperable con tratamiento:</strong> textiles, muebles de melamina, electrodomésticos exteriores. Lo retiramos para tratar.",
-                "<strong>Sin daño aparente:</strong> normalmente lo que estaba en armarios cerrados. Lo dejamos donde está hasta que el resto esté limpio.",
+                "<strong>Sin daño aparente:</strong> normalmente lo que estaba en armarios cerrados. Lo dejamos donde está hasta que el resto esté limpio."
              ]},
             {"h2": "Errores que cuestan dinero del seguro",
              "list_items": [
                 "Tirar sin fotografiar: el perito no puede valorar lo que no ve.",
                 "Llevar al punto limpio antes del inventario: ya no se puede reclamar.",
                 "Limpiar electrodomésticos por dentro sin esperar al SAT: pierdes la garantía.",
-                "Mezclar lo ahumado con lo limpio: contaminas lo que estaba salvado.",
-             ]},
+                "Mezclar lo ahumado con lo limpio: contaminas lo que estaba salvado."
+             ]}
         ],
         "howto_steps": [
             {"name": "Antes de mover nada, foto general de cada estancia", "text": "Vista amplia que muestre el estado real del piso."},
             {"name": "Foto detalle de cada bien dañado", "text": "Muebles, electrodomésticos, ropa. Con etiqueta o nota del valor aproximado si te acuerdas."},
             {"name": "Separa físicamente lo perdido en un punto del piso", "text": "Apártalo pero no lo saques aún. El perito puede querer verlo."},
             {"name": "Espera al perito y a la valoración", "text": "Ese tiempo lo aprovechamos limpiando lo que sí se queda."},
-            {"name": "Cuando el perito autorice, retiramos lo perdido", "text": "Bajo inventario firmado para que conste en la indemnización."},
+            {"name": "Cuando el perito autorice, retiramos lo perdido", "text": "Bajo inventario firmado para que conste en la indemnización."}
         ],
         "faq": [
             ("¿Quién paga la retirada de lo perdido?",
              "Normalmente el seguro lo cubre como gestión de residuos del siniestro."),
             ("¿Tengo que estar yo presente durante la retirada?",
-             "No. Trabajamos con llaves y te enviamos el inventario firmado al cierre."),
+             "No. Trabajamos con llaves y te enviamos el inventario firmado al cierre.")
         ],
         "related": ["limpiar-vivienda-quemada-por-donde-empezar", "que-hacer-despues-de-un-incendio", "limpieza-despues-incendio-suelo-porcelanico-mostoles"],
     },
@@ -677,7 +677,7 @@ POSTS = [
         "sections": [
             {"h2": "Por qué se fija el hollín",
              "paragraphs": [
-                "El hollín es una mezcla de carbono fino + grasa quemada. Cuando se humedece o se calienta, esa grasa se vuelve líquida y penetra en cualquier superficie porosa: yeso, madera, textil, tela. Al enfriarse o secarse, queda dentro. Por eso bayetas húmedas y calefacción son los dos enemigos número uno.",
+                "El hollín es una mezcla de carbono fino + grasa quemada. Cuando se humedece o se calienta, esa grasa se vuelve líquida y penetra en cualquier superficie porosa: yeso, madera, textil, tela. Al enfriarse o secarse, queda dentro. Por eso bayetas húmedas y calefacción son los dos enemigos número uno."
              ]},
             {"h2": "Las 5 reglas de oro de las primeras 24h",
              "list_items": [
@@ -685,14 +685,14 @@ POSTS = [
                 "<strong>No enciendas calefacción ni aire acondicionado.</strong> Calienta el hollín y lo fija más rápido.",
                 "<strong>Ventila con corrientes suaves, no fuertes.</strong> Las fuertes esparcen el hollín a estancias limpias.",
                 "<strong>Cubre muebles con plástico antes de salir del piso.</strong> Evita que se contaminen más.",
-                "<strong>Llama a profesionales antes de 72 horas.</strong> El primer pase tiene que ser en seco, con esponja química.",
-             ]},
+                "<strong>Llama a profesionales antes de 72 horas.</strong> El primer pase tiene que ser en seco, con esponja química."
+             ]}
         ],
         "faq": [
             ("¿Y si ya he pasado un trapo húmedo?",
              "Probablemente esa zona necesite imprimación selladora antes de repintar. Aún así no es irreversible."),
             ("¿Hay que dejar la luz encendida o apagada?",
-             "Apagada. El calor de las bombillas tradicionales también fija."),
+             "Apagada. El calor de las bombillas tradicionales también fija.")
         ],
         "related": ["limpieza-hollin-paredes", "que-hacer-despues-de-un-incendio"],
     },
@@ -827,254 +827,6 @@ POSTS = [
               'orientación profesional antes de tocar suelos, juntas o paredes afectadas.')],
      'related': ['cuanto-cuesta-limpieza-tras-incendio',
                  'necesito-vaciar-piso-tras-incendio',
-                 'como-eliminar-olor-humo']},
-    {'slug': 'limpieza-despues-incendio-vigas-madera-murcia',
-     'title': 'Limpieza después de incendio: el reloj no sustituye la revisión de las vigas',
-     'meta': 'Limpieza después de incendio en vigas de madera: cómo ordenar las decisiones, '
-             'pedir una revisión clara y evitar actuar bajo presión en Murcia.',
-     'category': 'ciudad',
-     'city': 'Murcia',
-     'quick_answer': 'Después de un incendio, es comprensible querer recuperar cuanto antes la '
-                     'normalidad. Pero el reloj, por sí solo, no indica qué necesita cada superficie '
-                     'ni permite valorar unas vigas de madera. Antes de decidir sobre una limpieza, '
-                     'conviene aclarar el alcance, qué se ha observado y qué aspectos siguen '
-                     'pendientes de revisión.',
-     'sections': [{'h2': 'El plazo no sustituye la revisión de las vigas',
-                   'paragraphs': ['<img src="/assets/limpieza-despues-incendio-vigas-madera-murcia.webp" '
-                                  'width="583" height="777" '
-                                  'alt="Profesional en escalera trabaja con un paño junto a vigas de madera oscuras y un techo claro en una vivienda de Murcia." '
-                                  'loading="lazy">',
-                                  'En una intervención de limpieza, una fecha sin alcance definido dice '
-                                  'poco. Antes de estimar la duración, conviene nombrar qué elementos se '
-                                  'revisarán y si la propuesta cubre las vigas, la estancia completa u '
-                                  'otras superficies. No son el mismo encargo.',
-                                  'La fecha de visita, el momento de recibir una propuesta y la duración '
-                                  'de un trabajo son preguntas distintas. Si todavía no se han definido '
-                                  'las zonas que entran en la revisión, un plazo único no describe qué '
-                                  'ocurrirá en esa vivienda. Pide que separen esas fechas y expliquen '
-                                  'qué información falta para concretarlas.',
-                                  'La expresión <strong>limpieza después de incendio</strong> abarca '
-                                  'situaciones distintas. Sin una revisión del lugar y de las superficies, '
-                                  'no se puede concluir qué tareas hacen falta, qué límites existen o si '
-                                  'hay otros aspectos que deben valorarse antes. Tampoco es prudente '
-                                  'deducir el estado de la madera a partir de una impresión general.',
-                                  'Una secuencia sensata empieza por reunir información y separar lo '
-                                  'confirmado de lo que aún no se sabe. El paso siguiente es definir el '
-                                  'alcance de la revisión y, solo entonces, hablar de opciones. No hay '
-                                  'que convertir la rapidez en una prueba de calidad: cada decisión debe '
-                                  'responder a lo que se haya podido observar, no a una fecha supuesta.']},
-                  {'h2': 'Antes de contratar, pregunta qué incluye la revisión',
-                   'paragraphs': ['Pregunta qué zonas y elementos se valorarán, cuáles quedan fuera y '
-                                  'qué observaciones respaldan cada conclusión. En una casa con estructura '
-                                  'de madera, aclara si la propuesta revisa cada elemento por separado o '
-                                  'solo determinadas superficies.',
-                                  'La revisión no garantiza que un elemento se limpie o conserve, ni '
-                                  'implica que exista un daño. Sirve para separar lo observado de lo que '
-                                  'aún requiere valoración.',
-                                  'En una vivienda de Murcia con madera vista, la conversación sobre la '
-                                  'limpieza debe aclarar qué elementos se incluyen y qué observaciones la '
-                                  'sustentan. Saber que la estructura es de madera no permite anticipar '
-                                  'el acabado ni el resultado de un servicio; esa precisión ayuda a '
-                                  'evitar respuestas genéricas.',
-                                  'Cuando estos elementos están en altura, la propuesta también debería '
-                                  'precisar qué zonas se revisarán y si el acceso a algún punto queda '
-                                  'fuera del alcance inicial. La persona propietaria no necesita elegir '
-                                  'equipos ni técnicas; basta con que la valoración identifique límites '
-                                  'y explique qué información hace falta para concretar el siguiente paso.']},
-                  {'h2': 'Preguntas prudentes antes de decidir',
-                   'paragraphs': ['Antes de acordar el trabajo, pregunta qué elementos incluye la '
-                                  'revisión, qué observaciones están confirmadas y qué puntos siguen '
-                                  'pendientes. También pide que te expliquen los límites de la propuesta '
-                                  'con palabras claras.',
-                                  'Pregunta qué tareas se incluyen, qué información falta para valorar el '
-                                  'caso y cómo te comunicarán un cambio de alcance. No tomes una fecha de '
-                                  'respuesta como si confirmara por sí sola el estado de la madera.',
-                                  'Estas preguntas ordenan la conversación, no sustituyen una inspección. '
-                                  'Si una respuesta depende de una valoración pendiente, conviene dejarlo '
-                                  'claro antes de acordar el trabajo.']},
-                  {'h2': 'La madera requiere hablar con precisión',
-                   'paragraphs': ['Las vigas pueden llamar la atención tras un incendio, pero su '
-                                  'apariencia por sí sola no determina qué ocurrió ni qué tratamiento '
-                                  'correspondería. La conversación debe distinguir lo que se ha observado '
-                                  'de lo que aún requiere valoración. Sin ese contraste, no se puede '
-                                  'afirmar si existe hollín, quemadura, daño o un resultado concreto de '
-                                  'limpieza.',
-                                  'También conviene separar las vigas de los materiales que las rodean. '
-                                  'El techo claro, sus revestimientos y la madera pueden formar parte del '
-                                  'mismo espacio sin compartir estado ni necesidades. Si una propuesta '
-                                  'resume todas las superficies en una frase, es razonable preguntar qué '
-                                  'elementos se revisaron y cuáles no, para entender exactamente a qué '
-                                  'se refiere cada conclusión.',
-                                  'Por eso, una comunicación responsable evita etiquetar las vigas como '
-                                  'dañadas, limpias o recuperables sin una valoración fiable. También '
-                                  'distingue entre lo que alguien observa y lo que una revisión permite '
-                                  'sostener. Si se necesita una respuesta específica sobre un elemento, '
-                                  'la pregunta adecuada es qué evaluación permite responderla, no qué '
-                                  'conclusión cabe adivinar desde fuera.',
-                                  'La página de <a href="/servicios/limpieza-tras-incendio/">limpieza '
-                                  'tras incendio</a> puede servir para conocer el servicio y plantear '
-                                  'dudas sobre su alcance. La información general no reemplaza la '
-                                  'valoración de una vivienda concreta; sí puede ayudar a preparar una '
-                                  'conversación más clara.']},
-                  {'h2': 'El calendario se concreta después de acordar el alcance',
-                   'paragraphs': ['Preguntar por fechas es razonable, pero una fecha estimada debe '
-                                  'vincularse a una tarea concreta. La visita de valoración, la '
-                                  'preparación de una propuesta y la eventual intervención son momentos '
-                                  'distintos. Sin saber qué superficies entran en el trabajo, un plazo '
-                                  'único para las vigas no describe lo que va a ocurrir en una vivienda '
-                                  'concreta.',
-                                  'La respuesta puede indicar qué falta para fijar el siguiente paso, '
-                                  'sin adelantar una duración que no se ha confirmado. Así se organiza la '
-                                  'recuperación sin presentar el tiempo como garantía. Si cambian las '
-                                  'zonas incluidas o aparece una necesidad distinta, la propiedad debería '
-                                  'poder entender por qué se modifica el plan y qué parte de la propuesta '
-                                  'resulta afectada.',
-                                  'Una estimación temporal es más útil cuando identifica a qué tarea '
-                                  'corresponde y qué supuestos la acompañan. Pregunta si se refiere a la '
-                                  'valoración, a la preparación de una propuesta o al trabajo acordado. '
-                                  'Si esas etapas aparecen mezcladas, no podrás saber qué fecha está '
-                                  'confirmando la respuesta ni qué puede modificarla.',
-                                  'En una vivienda con varias superficies, el alcance puede cambiar si la '
-                                  'consulta inicial se amplía. Por eso, pide que cualquier ajuste se '
-                                  'explique antes de tomarlo como parte del mismo encargo. La comunicación '
-                                  'debe dejar claro qué elemento se incorpora, qué motivo se ha observado '
-                                  'y si la previsión temporal necesita revisarse.',
-                                  'La planificación también depende de decisiones que corresponden a la '
-                                  'propiedad, como confirmar qué áreas desea incluir en la consulta. No '
-                                  'hace falta fijar por adelantado una fecha para cada resultado. Primero '
-                                  'se aclara qué se revisará; después, quien presenta la propuesta puede '
-                                  'explicar qué plazo estima y a qué parte del servicio se refiere.',
-                                  'Si varias personas coordinan la recuperación, compartir una descripción '
-                                  'común del alcance evita confundir una visita con el inicio del trabajo. '
-                                  'Anota qué fecha se ha propuesto para cada etapa y qué información falta '
-                                  'para confirmarla. Así, el calendario sirve para organizarse, sin '
-                                  'atribuirle respuestas que solo puede dar una valoración de la vivienda.']},
-                  {'h2': 'Un orden de decisiones que evita la presión',
-                   'paragraphs': ['Primero, conviene identificar qué información está disponible y qué '
-                                  'preguntas siguen abiertas. Después, acordar qué revisión hace falta y '
-                                  'qué elementos incluye. Con esa base, ya se puede hablar de posibles '
-                                  'trabajos, límites y próximos pasos sin prometer resultados ni asignar '
-                                  'plazos que no estén confirmados.',
-                                  'Si la situación genera dudas, puede resultar útil repasar la página '
-                                  'de <a href="/limpieza-despues-de-incendio-murcia/">limpieza después de '
-                                  'incendio en Murcia</a> como orientación general. Para cuestiones sobre '
-                                  'el olor, está disponible <a href="/blog/como-eliminar-olor-humo/">la '
-                                  'información sobre el olor a humo</a>; cualquier decisión sobre una '
-                                  'vivienda concreta debe basarse en su valoración, no en una '
-                                  'recomendación genérica.',
-                                  'El reloj puede ayudar a organizar conversaciones y prioridades, pero '
-                                  'no reemplaza esa revisión ni determina qué resultado es posible. Pedir '
-                                  'que expliquen el alcance y reconozcan lo que todavía no saben permite '
-                                  'decidir con menos presión y con expectativas más realistas.',
-                                  'Para recibir orientación paso a paso, llama al '
-                                  '<a href="tel:681811301">681811301</a>.']}],
-     'howto_steps': [],
-     'faq': [('¿El tiempo transcurrido permite saber qué necesitan las vigas?',
-              'No por sí solo. Para valorar unas vigas concretas hace falta una revisión que explique '
-              'qué se ha observado y qué aspectos siguen sin confirmarse.'),
-             ('¿Se puede asegurar de antemano que las vigas se conservarán?',
-              'No con la información disponible. La posibilidad de conservarlas o limpiarlas no debe '
-              'afirmarse sin una valoración específica.'),
-             ('¿Qué conviene preguntar al solicitar una revisión?',
-              'Qué zonas y elementos incluye, qué observaciones están confirmadas, qué queda pendiente '
-              'y cuáles son los límites de la valoración propuesta.'),
-             ('¿Qué diferencia hay entre revisión e intervención?',
-              'La revisión recoge observaciones y ayuda a definir el alcance; la intervención es el '
-              'trabajo que, si se acuerda, responde a ese alcance. No conviene presentarlos como si '
-              'fueran la misma etapa.'),
-             ('¿Qué fechas conviene diferenciar al pedir una propuesta?',
-              'La visita de valoración, la entrega de la propuesta y el posible inicio del trabajo. '
-              'Pide que cada una se explique por separado; sin un alcance definido, no hay un '
-              'calendario aplicable a todas las viviendas.')],
-     'related': ['cuanto-cuesta-limpieza-tras-incendio',
-                 'limpieza-despues-incendio-suelo-porcelanico-mostoles',
-                 'como-eliminar-olor-humo']},
-    # ---------------- 20261114-0902 · alpha ----------------
-    {'slug': 'limpieza-despues-incendio-portal-comunidad-paiporta',
-     'title': 'Limpieza después de incendio en Paiporta: por qué el portal tardó más de lo esperado',
-     'meta': 'Incendio eléctrico en Paiporta: el portal quedó negro de hollín. Qué puede hacer un vecino antes de que llegue el equipo, qué no debe tocar y por qué el orden de las fases cambia el resultado.',
-     'category': 'ciudad',
-     'quick_answer': 'Un incendio eléctrico en Paiporta dejó el portal de la comunidad completamente ennegrecido. La limpieza después del incendio tardó más de lo previsto en algunas zonas porque alguien había intentado limpiar en seco antes de llamar. Qué hace bien quien actúa rápido y qué error lo complica todo.',
-     'sections': [
-         {'h2': 'Llega el olor antes que nadie',
-          'paragraphs': [
-              '<img src="/assets/limpieza-despues-incendio-portal-comunidad-paiporta.webp" '
-              'width="1200" height="800" '
-              'alt="Técnico en escalera limpiando azulejos negros de hollín en portal de comunidad de vecinos en Paiporta tras incendio eléctrico" '
-              'loading="lazy">',
-              'Cuando hay un incendio en un edificio, los vecinos del portal lo saben antes de ver nada. '
-              'El olor a quemado baja por la escalera y se instala en el rellano. Después viene la imagen: '
-              'las paredes que eran blancas son negras. Los azulejos que brillaban están opacos. El techo '
-              'ha cambiado de color.',
-              'En una comunidad de Paiporta, un incendio eléctrico produjo exactamente eso. El humo subió '
-              'por el portal y se depositó en los azulejos de gres de suelo a techo. El aspecto era el de '
-              'un espacio completamente ahumado, aunque la estructura no había sufrido daños mayores.',
-              'La reacción natural de los vecinos fue querer limpiar. Y eso, en algunas zonas, complicó el '
-              'trabajo posterior.',
-          ]},
-         {'h2': 'Lo que un vecino puede hacer bien antes de que llegue el equipo',
-          'paragraphs': [
-              'No todo lo que se puede hacer es malo. Hay acciones que ayudan y no estropean nada:',
-              'Fotografiar el estado del portal desde distintos ángulos, con y sin flash. Esas fotos son '
-              'útiles para el seguro, para el administrador de finca y como registro del antes. Ventilar '
-              'el espacio sin forzar corrientes de aire que redistribuyan el hollín suelto. Avisar al '
-              'administrador de finca para que notifique el seguro antes de que nadie toque nada.',
-              'Lo que conviene no hacer: pasar trapos en seco por las paredes, usar agua sin producto '
-              'específico, ni encender la aspiradora doméstica para intentar retirar el hollín de las '
-              'superficies verticales.',
-          ]},
-         {'h2': 'Por qué el hollín fijado tarda más en salir',
-          'paragraphs': [
-              'El hollín seco sobre azulejo liso tiene una ventana de actuación. Mientras está en la '
-              'superficie, sin contacto y sin humedad, se puede retirar con aspiración y productos '
-              'adecuados de forma relativamente eficaz.',
-              'Cuando alguien frota en seco, el hollín se incrusta en las juntas y en cualquier '
-              'irregularidad de la superficie. Cuando alguien aplica agua sin producto específico, las '
-              'partículas se disuelven parcialmente y penetran. En el portal de Paiporta, las zonas que '
-              'nadie había tocado salieron más rápido que las que algún vecino había intentado limpiar '
-              'a su manera.',
-              'La '
-              '<a href="/servicios/limpieza-tras-incendio/">limpieza después de incendio</a> '
-              'requiere un orden: primero aspiración del hollín suelto, luego producto específico '
-              'aplicado de arriba abajo, luego aclarado. Saltarse el primer paso multiplica el tiempo '
-              'del segundo.',
-          ]},
-         {'h2': 'Qué se recupera y qué no',
-          'paragraphs': [
-              'El azulejo de gres es una superficie que aguanta bien la limpieza después de un incendio '
-              'cuando no ha habido calor directo. En el portal de Paiporta, los azulejos recuperaron su '
-              'color blanco original. Las fotos del antes y el después muestran el contraste completo.',
-              'Las juntas entre azulejos necesitaron más atención: son más porosas que la superficie lisa '
-              'y retienen el hollín con más fuerza. En algunos casos, las juntas muy afectadas necesitan '
-              'rejuntado posterior a la limpieza.',
-              'Los marcos de madera, las luminarias y el buzón también reciben hollín. Dependiendo del '
-              'material y del tiempo transcurrido, pueden limpiarse o necesitar sustitución.',
-              'Si el portal de tu comunidad ha sufrido un incendio, lo primero es documentar y no tocar. '
-              'Consulta también la sección de '
-              '<a href="/faq/">preguntas frecuentes sobre limpieza después de incendio</a> '
-              'o mira si cubrimos tu zona en '
-              '<a href="/limpieza-despues-de-incendio-valencia/">limpieza después de incendio en Valencia</a>. '
-              'Para recibir orientación paso a paso, llama al '
-              '<a href="tel:681811301">681 81 13 01</a>.',
-          ]},
-     ],
-     'howto_steps': [],
-     'faq': [
-         ('¿Qué hago si un vecino ha intentado limpiar el hollín antes de llamar a un profesional?',
-          'No estropees más. Deja de intentar limpiar y llama al profesional. Cuéntale qué se hizo y '
-          'en qué zonas: eso le permite ajustar el producto y la técnica para recuperar esas áreas, '
-          'aunque requieran más tiempo.'),
-         ('¿Se puede recuperar el color original de los azulejos del portal tras un incendio?',
-          'En la mayoría de los casos sí, si la superficie no ha sufrido calor directo intenso. El '
-          'azulejo de gres responde bien a la limpieza profesional. Las juntas pueden necesitar más '
-          'trabajo o rejuntado posterior.'),
-         ('¿Cuánto tiempo puede pasar desde el incendio hasta la limpieza sin que empeore?',
-          'Cuanto antes mejor, especialmente si hay humedad ambiental. El hollín seco se fija con la '
-          'humedad y el tiempo. En un portal cerrado, unas horas pueden marcar la diferencia en el '
-          'trabajo necesario.'),
-     ],
-     'related': ['limpieza-despues-incendio-suelo-porcelanico-mostoles',
-                 'que-hacer-despues-de-un-incendio',
                  'como-eliminar-olor-humo']}
 ]
 
