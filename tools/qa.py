@@ -20,7 +20,13 @@ HTMLS = [h for h in HTMLS if Path(h).relative_to(ROOT).parts[0] != "tools"]
 
 # Keyword y dominio se importan de data.py para no desincronizarse con el generador.
 sys.path.insert(0, str(Path(__file__).parent))
-from data import KEYWORD, DOMAIN  # noqa: E402
+from data import KEYWORD, DOMAIN, KW_NATURAL  # noqa: E402
+
+def has_kw(text: str) -> bool:
+    """True si el texto contiene la keyword o una de sus formas naturales."""
+    t = (text or "").lower()
+    return KEYWORD.lower() in t or any(k in t for k in KW_NATURAL)
+
 BASE_PATH = ""
 
 errors, warnings, oks = [], [], []
@@ -53,6 +59,7 @@ for fp in HTMLS:
         "hrefs": hrefs,
         "jsonlds": jsonlds,
         "intro": re.sub(r"<.*?>", "", intro_m.group(1)).strip() if intro_m else "",
+        "noindex": 'name="robots" content="noindex' in html,
     })
 
 print(f"Auditando {len(pages)} páginas HTML…\n")
@@ -74,10 +81,9 @@ else: ok("Cada página tiene exactamente 1 H1")
 
 # --- 3. Keyword en H1+title+intro de home y landing madre ---------------
 def check_keyword(p, label):
-    kw = KEYWORD.lower()
-    if kw not in p["title"].lower():
+    if not has_kw(p["title"]):
         err(f"[{label}] keyword no está en <title>: {p['path']}")
-    elif kw not in " ".join(p["h1"]).lower():
+    elif not has_kw(" ".join(p["h1"])):
         err(f"[{label}] keyword no está en H1: {p['path']}")
     else:
         ok(f"[{label}] keyword en H1+title")
@@ -89,13 +95,13 @@ if home: check_keyword(home, "HOME")
 if madre: check_keyword(madre, "LANDING-MADRE")
 
 # --- 4. En landings geo: keyword en title, H1, meta y primeros 100 chars --
-geo = [p for p in pages if "/limpieza-despues-de-incendio-" in p["path"]]
+geo = [p for p in pages if "/limpieza-despues-de-incendio-" in p["path"] and not p["noindex"]]
 fails_intro = []
 fails_title = []
 for p in geo:
-    if KEYWORD.lower() not in p["title"].lower():
+    if not has_kw(p["title"]):
         fails_title.append(p["path"])
-    if KEYWORD.lower() not in p["intro"][:120].lower():
+    if not has_kw(p["intro"][:120]):
         fails_intro.append(p["path"])
 if fails_title: err(f"Geo sin keyword en title: {len(fails_title)} ({fails_title[:2]})")
 else: ok(f"Las {len(geo)} landings geo tienen keyword en <title>")
@@ -178,7 +184,7 @@ for p in geo:
     ok_alt = False
     for a in content_imgs:
         m = re.search(r'alt="([^"]+)"', a)
-        if m and KEYWORD.lower() in m.group(1).lower():
+        if m and has_kw(m.group(1)):
             ok_alt = True
             break
     if not ok_alt:
@@ -266,6 +272,8 @@ sm_paths = {u.replace(DOMAIN, "") for u in sm_urls}
 real_paths = set()
 for p in pages:
     rp = p["path"]
+    if p["noindex"]:
+        continue  # páginas noindex (testimonios, municipios consolidados) no van en el sitemap
     if rp.endswith("/index.html"):
         real_paths.add(rp[:-len("index.html")])
     elif rp == "/404.html":

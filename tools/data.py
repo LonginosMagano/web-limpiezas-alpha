@@ -31,6 +31,10 @@ HORARIO_TEXTO = "L–V 7:00–22:00 · S–D 8:00–16:00"
 HORARIO_FRASE = "de 7:00 a 22:00 de lunes a viernes y de 8:00 a 16:00 los fines de semana"
 
 KEYWORD = "Limpieza Después de Incendio"
+# Formas naturales de la keyword para title, H1, meta e intro (en frase, sin
+# mayúsculas de título). qa.py acepta cualquiera de ellas.
+KW_NATURAL = ["limpieza tras incendio", "limpieza de incendios",
+              "limpieza después de incendio"]
 KEYWORD_SLUG = "limpieza-despues-de-incendio"
 
 # --- Datos del titular para aviso legal / política de privacidad (LSSI/RGPD) ---
@@ -110,6 +114,23 @@ MUNICIPIOS = {
     "Toledo": ["Talavera de la Reina", "Illescas", "Ocaña"],
     "Granada": ["Motril", "Almuñécar", "Baza"],
     "Córdoba": ["Lucena", "Puente Genil", "Montilla"],
+}
+
+# --- Consolidación de municipios pequeños (propuesta, DESACTIVADA por defecto) ---
+# Con True, los municipios de MUNICIPIOS_CONSOLIDADOS dejan de tener landing
+# propia: la landing de su provincia gana una sección "Municipios de {provincia}"
+# con un texto propio por municipio (tools/contenido_local/municipios_consolidados.py)
+# y la URL antigua pasa a una página mínima con canonical a la provincia,
+# noindex,follow y meta refresh al ancla. Salen del sitemap y los enlaces
+# internos apuntan al ancla de la provincia. Ver tools/PROGRESO-SEO.md.
+CONSOLIDAR_MUNICIPIOS_PEQUENOS = False
+MUNICIPIOS_CONSOLIDADOS = {
+    "Toledo": ["Illescas", "Ocaña"],
+    "Sevilla": ["Lebrija", "Coria del Río"],
+    "Córdoba": ["Puente Genil", "Montilla"],
+    "Granada": ["Almuñécar", "Baza"],
+    "Zaragoza": ["Calatayud", "Ejea de los Caballeros", "Utebo"],
+    "Valencia": ["Xirivella"],
 }
 
 # Barrios / distritos de Madrid
