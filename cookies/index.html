@@ -151,7 +151,7 @@ pequeñas preferencias de visualización, pero no impide el uso del sitio.</p>
       }, {once: true});
     }
   })();
-  // Formulario inline (FormSubmit AJAX)
+  // Formulario inline: envía a /contact.php sin recargar
   document.addEventListener("submit", function(e){
     var f = e.target.closest("form.callback-form");
     if(!f) return;

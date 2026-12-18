@@ -407,7 +407,7 @@ def footer_html() -> str:
       }}, {{once: true}});
     }}
   }})();
-  // Formulario inline (FormSubmit AJAX)
+  // Formulario inline: envía a /contact.php sin recargar
   document.addEventListener("submit", function(e){{
     var f = e.target.closest("form.callback-form");
     if(!f) return;
@@ -589,7 +589,6 @@ def form_block(origen: str) -> str:
   <p>Solo necesitamos 3 datos. Te llamamos en menos de 1 hora en horario laboral.</p>
   <form class="callback-form" action="{FORM_ACTION}" method="POST">
     <input type="hidden" name="_subject" value="🔥 Limpiezas de Incendios Alpha — nuevo aviso web (desde {origen})">
-    <input type="hidden" name="_captcha" value="true">
     <input type="hidden" name="Origen" value="{DOMAIN}{origen}">
     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label for="cf-name">Nombre</label>
@@ -2308,10 +2307,9 @@ necesarios, se suprimirán.</p>
 del formulario y del correo intervienen los siguientes proveedores, que actúan
 como encargados del tratamiento:</p>
 <ul>
-<li><strong>{PROVEEDOR_FORMULARIO}</strong>: procesa el envío del formulario de
-contacto. Puede implicar una transferencia internacional de datos a EE. UU.,
-amparada en las garantías adecuadas previstas por el RGPD (cláusulas
-contractuales tipo).</li>
+<li><strong>{PROVEEDOR_FORMULARIO}</strong>: alojamiento web donde se procesa el
+envío del formulario de contacto, en servidores situados en la Unión Europea.
+No se realizan transferencias internacionales de datos.</li>
 <li><strong>{PROVEEDOR_CORREO}</strong>: proveedor del correo electrónico donde
 recibimos tu solicitud.</li>
 </ul>
