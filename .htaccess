@@ -24,6 +24,7 @@ RewriteRule ^servicios/informe-seguro-incendio/?$ /servicios/limpieza-tras-incen
 # Artículos retirados el 17-12-2026
 RewriteRule ^blog/limpieza-despues-incendio-vigas-madera-murcia/?$ /blog/ [L,R=301]
 RewriteRule ^blog/limpieza-despues-incendio-portal-comunidad-paiporta/?$ /blog/ [L,R=301]
+RewriteRule ^blog/limpieza-despues-incendio-suelo-porcelanico-mostoles/?$ /blog/ [L,R=301]
 
 # Página 404 personalizada
 ErrorDocument 404 /404.html
