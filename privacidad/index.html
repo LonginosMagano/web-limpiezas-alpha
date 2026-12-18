@@ -71,11 +71,10 @@ necesarios, se suprimirán.</p>
 del formulario y del correo intervienen los siguientes proveedores, que actúan
 como encargados del tratamiento:</p>
 <ul>
-<li><strong>Formspree, Inc. (formspree.io, EE. UU.)</strong>: procesa el envío del formulario de
-contacto. Puede implicar una transferencia internacional de datos a EE. UU.,
-amparada en las garantías adecuadas previstas por el RGPD (cláusulas
-contractuales tipo).</li>
-<li><strong>DreamHost, LLC</strong>: proveedor del correo electrónico donde
+<li><strong>Hostalia (Acens Technologies, S.L.U., España)</strong>: alojamiento web donde se procesa el
+envío del formulario de contacto, en servidores situados en la Unión Europea.
+No se realizan transferencias internacionales de datos.</li>
+<li><strong>Hostalia (Acens Technologies, S.L.U., España)</strong>: proveedor del correo electrónico donde
 recibimos tu solicitud.</li>
 </ul>
 <h2>Tus derechos</h2>
@@ -171,7 +170,7 @@ rel="noopener" target="_blank">www.aepd.es</a>).</p>
       }, {once: true});
     }
   })();
-  // Formulario inline (FormSubmit AJAX)
+  // Formulario inline: envía a /contact.php sin recargar
   document.addEventListener("submit", function(e){
     var f = e.target.closest("form.callback-form");
     if(!f) return;

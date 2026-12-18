@@ -15,12 +15,9 @@ PHONE_INTL = "34681811301"
 # Debe ser un buzón REAL del propio dominio (NAP coherente). Si aún no existe,
 # crearlo en el hosting de correo antes de desplegar.
 EMAIL = "info@limpiezadeincendiosalpha.es"
-# ID del formulario de Formspree (formato nuevo: https://formspree.io/f/XXXX).
-# Pega aquí el ID que aparece en tu panel de Formspree. Si se deja vacío se usa
-# el endpoint antiguo por email, que Formspree ya descontinuó (los envíos NO
-# llegan). Rellenar para que el formulario de contacto funcione.
-FORMSPREE_ID = "xlgwbzyq"
-FORM_ACTION = f"https://formspree.io/f/{FORMSPREE_ID}" if FORMSPREE_ID else f"https://formspree.io/{EMAIL}"
+# Formulario propio: contact.php en la raíz del hosting envía por correo con mail() de PHP
+# al buzón EMAIL. Sustituye al formulario compartido de Formspree.
+FORM_ACTION = "/contact.php"
 # Horario de atención. Debe coincidir SIEMPRE con la ficha de Google Business
 # (schema, llms.txt y texto visible salen de aquí).
 HORARIO = [
@@ -39,8 +36,8 @@ NIF = ""  # DNI/NIF del titular. Obligatorio (LSSI art. 10). Rellenar para
           # cumplimiento completo; mientras esté vacío no se muestra.
 DIRECCION = "Calle de Juan de Mena, 7, 3ª planta, 28014 Madrid"
 # Encargado del tratamiento que procesa el envío del formulario de contacto.
-PROVEEDOR_FORMULARIO = "Formspree, Inc. (formspree.io, EE. UU.)"
-PROVEEDOR_CORREO = "DreamHost, LLC"
+PROVEEDOR_FORMULARIO = "Hostalia (Acens Technologies, S.L.U., España)"
+PROVEEDOR_CORREO = "Hostalia (Acens Technologies, S.L.U., España)"
 
 # Pool de keywords secundarias / sinónimos del núcleo
 KW_VARIANTS_NUCLEO = [

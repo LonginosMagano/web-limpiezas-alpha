@@ -62,9 +62,8 @@
   <p class="eyebrow">Nosotros te llamamos</p>
   <h2 class="form-title">Pide tu valoración</h2>
   <p>Solo necesitamos 3 datos. Te llamamos en menos de 1 hora en horario laboral.</p>
-  <form class="callback-form" action="https://formspree.io/f/xlgwbzyq" method="POST">
+  <form class="callback-form" action="/contact.php" method="POST">
     <input type="hidden" name="_subject" value="🔥 Limpiezas de Incendios Alpha — nuevo aviso web (desde /limpieza-despues-de-incendio-benalmadena/)">
-    <input type="hidden" name="_captcha" value="true">
     <input type="hidden" name="Origen" value="https://limpiezadeincendiosalpha.es/limpieza-despues-de-incendio-benalmadena/">
     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label for="cf-name">Nombre</label>
@@ -257,7 +256,7 @@
       }, {once: true});
     }
   })();
-  // Formulario inline (FormSubmit AJAX)
+  // Formulario inline: envía a /contact.php sin recargar
   document.addEventListener("submit", function(e){
     var f = e.target.closest("form.callback-form");
     if(!f) return;
