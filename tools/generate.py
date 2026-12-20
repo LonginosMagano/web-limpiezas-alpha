@@ -229,7 +229,8 @@ for prov, muns in MUNICIPIOS.items():
             "parent": prov,
         })
 
-for b in BARRIOS_MADRID:
+BARRIOS_RETIRADOS = [f"madrid-{slugify(b)}" for b in BARRIOS_MADRID]
+for b in []:  # distritos de Madrid retirados: redirigen a Madrid
     bslug = f"madrid-{slugify(b)}"
     ccaa_name, ccaa_slug = CCAA_OF_PROV["Madrid"]
     PAGES.append({
@@ -266,7 +267,9 @@ def head_block(title: str, description: str, canonical: str,
     favicon = "/assets/favicon.ico"
     # Longitud SEO: title 30-60, meta description 120-160.
     title = clamp_title(title)
-    description = fit_meta(description, seed=canonical)
+    # Las landings geo llevan meta fija y sencilla: no se rellena.
+    if not canonical.startswith(f"/{KEYWORD_SLUG}-"):
+        description = fit_meta(description, seed=canonical)
     canonical_abs = DOMAIN + canonical
     og_image_abs = DOMAIN + og_image
     jsonld = json.dumps(extra_jsonld or [], ensure_ascii=False, separators=(",", ":"))
@@ -448,12 +451,12 @@ def organization_ld() -> dict:
 def local_business_ld(ciudad: str, url: str) -> dict:
     # Si hay delegación física en esta ciudad, usamos su dirección real
     # (NAP) y coordenadas; si no, dirección genérica de localidad.
-    deleg = DELEGACIONES.get(ciudad)
+    deleg = DELEGACIONES.get("Madrid")
     if deleg:
         address = {
             "@type": "PostalAddress",
             "streetAddress": deleg["calle"],
-            "addressLocality": ciudad,
+            "addressLocality": "Madrid",
             "postalCode": deleg["cp"],
             "addressCountry": "ES",
         }
@@ -581,7 +584,7 @@ FAQ_GLOBAL = [
 
 # ---------------------------------------------------------- form block --
 
-def form_block(origen: str) -> str:
+def form_block(origen: str, ciudad: str = "") -> str:
     """Formulario inline: Nombre, Teléfono, Población. Origen oculto."""
     return f"""<aside class="card form-card">
   <p class="eyebrow">Nosotros te llamamos</p>
@@ -596,7 +599,7 @@ def form_block(origen: str) -> str:
     <label for="cf-phone">Teléfono</label>
     <input id="cf-phone" name="phone" type="tel" placeholder="600 000 000" required>
     <label for="cf-ciudad">Población</label>
-    <input id="cf-ciudad" name="ciudad" placeholder="Ej. {pick(['Madrid','Valencia','Sevilla','Barcelona','Murcia'], origen)}" required>
+    <input id="cf-ciudad" name="ciudad" placeholder="Ej. {ciudad or 'Madrid'}" required>
     <label class="form-consent"><input type="checkbox" name="consent" value="si" required> He leído y acepto la <a href="/privacidad/">política de privacidad</a>.</label>
     <button class="btn" type="submit">Te llamamos</button>
     <p class="form-ok" style="display:none;color:#087a52">Recibido. Te llamamos en breve.</p>
@@ -608,15 +611,19 @@ def form_block(origen: str) -> str:
 
 def render_geo_page(p: GeoPage) -> str:
     slug = p["slug"]
+    # PLANTILLA ÚNICA: todas las landings comparten el mismo texto; solo
+    # cambian el nombre de la ciudad (y su provincia/CCAA). SEED es fija.
+    SEED = "plantilla-unica"
+    anchor_for = lambda _o, _d, nombre: nombre  # anchors = nombre del destino
     ciudad = p["name"]
     provincia = p["provincia"]
     ccaa = p["ccaa"]
     url = p["url"]
-    kw_var = kw_variant_for(slug)
+    kw_var = KW_VARIANTS_NUCLEO[0]
 
-    title_t = pick(TITLE, slug)
-    meta_t = pick(META, slug)
-    h1_t = pick(H1, slug)
+    title_t = TITLE[0]
+    meta_t = META[0]
+    h1_t = H1[0]
 
     # Foto hero con variedad real:
     #  - Las 8 capitales (Madrid, BCN, etc.) → su par único en INTERVENCIONES.
@@ -625,17 +632,19 @@ def render_geo_page(p: GeoPage) -> str:
     #    capital, para que ninguna landing repita la foto de una capital.
     intervenciones_heroes = {pair[1] for pair in INTERVENCIONES.values()}
     pool_libre = [f for f in HERO_POOL if f not in intervenciones_heroes]
-    if ciudad in INTERVENCIONES and p["kind"] == "provincia":
-        hero_photo = INTERVENCIONES[ciudad][1]
-    else:
+    hero_photo = HERO_POOL[0]
+    if False:
         hero_photo = pool_libre[h("hero-" + slug) % len(pool_libre)] if pool_libre else HERO_POOL[h("hero-" + slug) % len(HERO_POOL)]
 
-    fmt = dict(keyword=KEYWORD, kw_var=kw_var, ciudad=ciudad,
+    # Los barrios llevan "(Madrid)" en title/meta/H1 para no chocar con
+    # provincias homónimas (p. ej. Salamanca).
+    nombre_seo = f"{ciudad} (Madrid)" if p["kind"] == "barrio" else ciudad
+    fmt = dict(keyword=KEYWORD, kw_var=kw_var, ciudad=nombre_seo,
                provincia=provincia, brand=BRAND, phone=PHONE)
 
-    title = geo_title(ciudad, slug)
-    desc = fit_meta(meta_t.format(**fmt), seed=slug)
-    h1 = h1_t.format(**fmt)
+    title = f"Limpiezas en {ciudad}"
+    desc = f"Empresa de limpiezas en {ciudad}. Contacte con nosotros para más información."
+    h1 = f"Limpiezas en {ciudad}"
 
     # ---- intro (la keyword principal en los primeros 100 caracteres) ----
     # Rotamos 6 leads narrativos por hash(slug) para que ninguna landing
@@ -660,10 +669,10 @@ def render_geo_page(p: GeoPage) -> str:
          f"con paciencia y método, no con un trapo y un ambientador. Por "
          f"eso, antes de tocar la pared, llámenos y véngale a echar un ojo."),
     ]
-    intro = INTRO_LEADS[h("intro-" + slug) % len(INTRO_LEADS)]
+    intro = INTRO_LEADS[0]
 
     # ---- cuerpo: 6 párrafos rotados por hash(slug) ----
-    notes = LOCAL_NOTES.get(provincia, {}) if p["kind"] != "barrio" else LOCAL_NOTES.get("Madrid", {})
+    notes = {}
     local = {
         "tipo": notes.get("tipo", "viviendas, locales y pequeñas comunidades"),
         "rasgo": notes.get("rasgo", "trato cercano y respuesta rápida"),
@@ -672,18 +681,18 @@ def render_geo_page(p: GeoPage) -> str:
     parr_fmt = dict(fmt, **local)
     # Muestreo determinista sin repetición (antes: paso 3 sobre un pool de 12
     # => 3 de los 7 párrafos salían duplicados en todas las landings).
-    chosen = random.Random(h(slug)).sample(PARRAFOS, 7)
+    chosen = random.Random(h(SEED)).sample(PARRAFOS, 7)
     body_html = "\n".join(f"<p>{para.format(**parr_fmt)}</p>" for para in chosen)
 
     # ---- cobertura ----
-    cobertura = pick(COBERTURA_BLURB, slug).format(**fmt)
+    cobertura = COBERTURA_BLURB[0].format(**fmt)
 
     # ---- FAQ local (4 preguntas elegidas por hash) ----
     faqs = []
     for i in range(4):
-        item = FAQ_LOCAL_POOL[(h(slug) + i * 2) % len(FAQ_LOCAL_POOL)]
+        item = FAQ_LOCAL_POOL[(h(SEED) + i * 2) % len(FAQ_LOCAL_POOL)]
         if item in faqs:
-            item = FAQ_LOCAL_POOL[(h(slug) + i * 2 + 1) % len(FAQ_LOCAL_POOL)]
+            item = FAQ_LOCAL_POOL[(h(SEED) + i * 2 + 1) % len(FAQ_LOCAL_POOL)]
         faqs.append(item)
     # dedupe preservando orden
     seen = set(); ufaqs = []
@@ -710,8 +719,8 @@ def render_geo_page(p: GeoPage) -> str:
          f"El hollín ácido entra en grietas y textiles: cuanto menos se mueva, mejor para el seguro."),
         (f"¿Operáis en toda la zona de {ciudad}?",
          f"Sí, cubrimos {ciudad} y todos sus alrededores. Si la urgencia lo requiere, "
-         f"salimos el mismo día. Disponemos de base física en la zona para garantizar "
-         f"respuesta rápida en las primeras 72 horas críticas."),
+         f"salimos el mismo día. Coordinamos el servicio desde nuestra delegación de Madrid "
+         f"para dar respuesta rápida en las primeras 72 horas críticas."),
     ]
     faq_pairs = pz_faqs + faq_pairs
 
@@ -907,9 +916,19 @@ def render_geo_page(p: GeoPage) -> str:
       </div>
     </aside>"""
 
+    tambien_html = ""
+    barrios_section = ""
+    sidebar_html = """<aside class="sidebar">
+      <div class="card">
+        <h3>¿Necesitas ayuda?</h3>
+        <p>Llámanos y te valoramos sin compromiso.</p>
+        <p><a class="btn" href="tel:{PHONE}">Llamar {PHONE}</a></p>
+      </div>
+    </aside>""".replace("{PHONE}", PHONE)
+
     # ---- breadcrumbs ----
     crumbs = [("Inicio", "/"), ("Ubicaciones", "/ubicaciones/")]
-    if p["kind"] in ("municipio", "barrio"):
+    if False:
         provincia_page = next((x for x in PAGES
                                if x["kind"] == "provincia" and x["name"] == provincia), None)
         if provincia_page:
@@ -935,7 +954,7 @@ def render_geo_page(p: GeoPage) -> str:
       <p class="eyebrow">Cliente (ejemplo)</p>
       <blockquote class="card">
         <p>{testimonio}</p>
-        <footer>— {nombre_test}, {barrio_t} ({ciudad})</footer>
+        <footer>— María ({ciudad})</footer>
       </blockquote>
     </div></section>"""
 
@@ -966,11 +985,11 @@ def render_geo_page(p: GeoPage) -> str:
     # 3 enlaces curados por hash(slug), distintos entre sí
     picked = []
     for i in range(3):
-        idx = (h("ctx-" + slug) + i * 4) % len(contextual_pool)
+        idx = (h("ctx-" + SEED) + i * 4) % len(contextual_pool)
         if contextual_pool[idx] not in picked:
             picked.append(contextual_pool[idx])
     # Frase con anchor variado hacia el servicio madre
-    servicio_anchor = ANCHOR_TEMPLATES[h("serv-" + slug) % len(ANCHOR_TEMPLATES)].format(
+    servicio_anchor = ANCHOR_TEMPLATES[1].format(
         keyword=KEYWORD, ciudad=ciudad
     )
     contextual = (
@@ -989,13 +1008,13 @@ def render_geo_page(p: GeoPage) -> str:
     from posts import POSTS as _POSTS  # import local para evitar ciclo
     blog_links = []
     # Post de ciudad si existe (Madrid, Barcelona, Málaga)
-    city_post = next((p for p in _POSTS if p.get("city") == ciudad), None)
+    city_post = None
     if city_post:
         blog_links.append((f"/blog/{city_post['slug']}/", city_post["title"]))
     # 3-4 posts generales (rotación por hash para no clonar)
     generales = [p for p in _POSTS if p["category"] in ("general", "seguros")]
     for i in range(4 if not city_post else 3):
-        pg_post = generales[(h("blog-" + slug) + i * 7) % len(generales)]
+        pg_post = generales[(h("blog-" + SEED) + i * 7) % len(generales)]
         link = (f"/blog/{pg_post['slug']}/", pg_post["title"])
         if link not in blog_links:
             blog_links.append(link)
@@ -1015,7 +1034,7 @@ def render_geo_page(p: GeoPage) -> str:
 
     # ---- bloque visible de delegación física (NAP) si existe ----
     delegacion_html = ""
-    deleg = DELEGACIONES.get(ciudad)
+    deleg = DELEGACIONES.get("Madrid")
     if deleg:
         dir_linea = deleg["calle"]
         if deleg.get("distrito"):
@@ -1023,14 +1042,12 @@ def render_geo_page(p: GeoPage) -> str:
         dir_linea += f", {deleg['cp']} {ciudad}"
         delegacion_html = (
             '<section class="section delegacion"><div class="wrap">'
-            '<p class="eyebrow">Delegación local</p>'
-            f'<h2>Estamos en {ciudad}</h2>'
-            f'<p>No somos un número de teléfono lejano: tenemos base física en '
-            f'{ciudad}. Esto nos permite llegar antes y conocer de primera mano '
-            f'cómo son las viviendas y los edificios de la zona.</p>'
+            '<p class="eyebrow">Delegación</p>'
+            '<h2>Nuestra delegación</h2>'
+            '<p>Coordinamos todos los servicios desde nuestra delegación de Madrid.</p>'
             '<address class="delegacion-card">'
-            f'<strong>{BRAND} · {ciudad}</strong><br>'
-            f'{dir_linea}<br>'
+            f'<strong>{BRAND} · Madrid</strong><br>'
+            f'{deleg["calle"]}, {deleg["cp"]} Madrid<br>'
             f'<a href="tel:{PHONE}">{PHONE}</a>'
             '</address>'
             '</div></section>'
@@ -1046,18 +1063,18 @@ def render_geo_page(p: GeoPage) -> str:
 <section class="hero hero-local">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">{provincia} · {ccaa}</p>
+      <p class="eyebrow">Limpiezas Alpha</p>
       <h1>{h1}</h1>
       <p class="lead">{intro}</p>
       <img class="hero-img" src="/{urlsafe(hero_photo)}"
-        alt="{KEYWORD} en {ciudad}: {ALT_SCENES[h('alt-' + slug) % len(ALT_SCENES)].lower()} ({kw_var}, {provincia})"
+        alt="{KEYWORD} en {ciudad}: {ALT_SCENES[0].lower()} "
         width="800" height="450" loading="eager" fetchpriority="high">
       <div class="cta-row">
         <a class="btn" href="tel:{PHONE}">Llamar {PHONE}</a>
         <a class="btn alt" href="https://wa.me/{PHONE_INTL}">WhatsApp</a>
       </div>
     </div>
-    {form_block(url)}
+    {form_block(url, ciudad)}
   </div>
 </section>
 
@@ -1071,9 +1088,9 @@ def render_geo_page(p: GeoPage) -> str:
       {body_html}
       <h2>Zonas de cobertura en {ciudad}</h2>
       <p>{cobertura}</p>
-      <p>{KW_SECUNDARIAS[h(slug) % len(KW_SECUNDARIAS)].capitalize()},
-      {KW_SECUNDARIAS[(h(slug)+3) % len(KW_SECUNDARIAS)]} o
-      {KW_SECUNDARIAS[(h(slug)+7) % len(KW_SECUNDARIAS)]}: cualquier
+      <p>{KW_SECUNDARIAS[h(SEED) % len(KW_SECUNDARIAS)].capitalize()},
+      {KW_SECUNDARIAS[(h(SEED)+3) % len(KW_SECUNDARIAS)]} o
+      {KW_SECUNDARIAS[(h(SEED)+7) % len(KW_SECUNDARIAS)]}: cualquier
       escenario lo cubrimos con el mismo proceso técnico.</p>
       {contextual}
     </article>
@@ -1627,7 +1644,8 @@ RewriteRule ^ https://%1%{{REQUEST_URI}} [L,R=301]
 RewriteRule ^provincias/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-$1/ [L,R=301]
 RewriteRule ^localidades/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-$1/ [L,R=301]
 RewriteRule ^zonas/([a-z0-9-]+)/?$ /ubicaciones/ [L,R=301]
-RewriteRule ^barrios/madrid/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-madrid-$1/ [L,R=301]
+RewriteRule ^barrios/madrid/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-madrid/ [L,R=301]
+RewriteRule ^{KEYWORD_SLUG}-madrid-[a-z0-9-]+/?$ /{KEYWORD_SLUG}-madrid/ [L,R=301]
 RewriteRule ^barrios/valencia/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-valencia-$1/ [L,R=301]
 RewriteRule ^servicios/eliminacion-humo-hollin/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
 RewriteRule ^servicios/limpieza-cocina-incendiada/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
@@ -2360,6 +2378,19 @@ def clean_old() -> None:
             shutil.rmtree(p)
 
 
+def write_barrio_redirects() -> None:
+    """Las landings de distritos de Madrid se retiraron: su URL antigua
+    redirige a la de Madrid (GitHub Pages no lee .htaccess)."""
+    dest = f"/{KEYWORD_SLUG}-madrid/"
+    for bslug in BARRIOS_RETIRADOS:
+        html = (f'<!doctype html><html lang="es"><head><meta charset="utf-8">'
+                f'<title>Redirigiendo…</title><meta name="robots" content="noindex">'
+                f'<link rel="canonical" href="{DOMAIN}{dest}">'
+                f'<meta http-equiv="refresh" content="0; url={dest}"></head>'
+                f'<body><a href="{dest}">Ir a Madrid</a></body></html>')
+        write(ROOT / f"{KEYWORD_SLUG}-{bslug}" / "index.html", html)
+
+
 def main() -> None:
     clean_old()
 
@@ -2373,6 +2404,7 @@ def main() -> None:
         slug = p["slug"]
         dirname = f"{KEYWORD_SLUG}-{slug}"
         write(ROOT / dirname / "index.html", render_geo_page(p))
+    write_barrio_redirects()
     # Ubicaciones
     write(ROOT / "ubicaciones" / "index.html", render_ubicaciones())
     # 404

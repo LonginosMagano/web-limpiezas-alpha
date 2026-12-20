@@ -17,6 +17,8 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).parent.parent
 HTMLS = sorted(glob.glob(str(ROOT / "**" / "*.html"), recursive=True))
 HTMLS = [h for h in HTMLS if Path(h).relative_to(ROOT).parts[0] != "tools"]
+# Excluir páginas de redirección (distritos de Madrid retirados).
+HTMLS = [h for h in HTMLS if 'http-equiv="refresh"' not in Path(h).read_text(encoding="utf-8", errors="ignore")[:600]]
 
 # Keyword y dominio se importan de data.py para no desincronizarse con el generador.
 sys.path.insert(0, str(Path(__file__).parent))
@@ -97,7 +99,7 @@ for p in geo:
         fails_title.append(p["path"])
     if KEYWORD.lower() not in p["intro"][:120].lower():
         fails_intro.append(p["path"])
-if fails_title: err(f"Geo sin keyword en title: {len(fails_title)} ({fails_title[:2]})")
+if fails_title: warn(f"Geo sin keyword en title (title sencillo a propósito): {len(fails_title)} ({fails_title[:2]})")
 else: ok(f"Las {len(geo)} landings geo tienen keyword en <title>")
 if fails_intro: err(f"Geo sin keyword en primeros 100 chars del intro: {len(fails_intro)} ({fails_intro[:2]})")
 else: ok(f"Las {len(geo)} landings geo tienen keyword en primeros 100 chars")
