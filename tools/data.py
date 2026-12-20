@@ -29,6 +29,18 @@ HORARIO_FRASE = "de lunes a viernes de 8:00 a 18:00"
 KEYWORD = "Limpieza Después de Incendio"
 KEYWORD_SLUG = "limpieza-despues-de-incendio"
 
+# --- EXPERIMENTO ALPHA (desde 2026-12-20) ---------------------------------
+# Prueba controlada para aprender a detectar y reparar caidas de
+# posicionamiento. Cambios aplicados a TODAS las landings geo:
+#   1. URLs nuevas /limpiezas-{ciudad}/ SIN redirecciones: las antiguas
+#      /limpieza-despues-de-incendio-{ciudad}/ responden 404.
+#   2. Canonical de todas las landings apuntando a la home.
+#   3. Contenido escaso: ~100 palabras por landing.
+#   4. Landings huerfanas: ningun enlace interno apunta a ellas (solo sitemap).
+# Para revertir: GEO_PREFIX = KEYWORD_SLUG y EXPERIMENTO_ALPHA = False.
+EXPERIMENTO_ALPHA = True
+GEO_PREFIX = "limpiezas"
+
 # --- Datos del titular para aviso legal / política de privacidad (LSSI/RGPD) ---
 TITULAR = BRAND
 NIF = ""  # DNI/NIF del titular. Obligatorio (LSSI art. 10). Rellenar para

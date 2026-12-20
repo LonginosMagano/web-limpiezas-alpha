@@ -29,7 +29,7 @@ def urlsafe(p: str) -> str:
 import sys
 sys.path.insert(0, str(Path(__file__).parent))
 from data import (
-    BRAND, DOMAIN, BASE_PATH, PHONE, PHONE_INTL, EMAIL, FORM_ACTION, KEYWORD, KEYWORD_SLUG,
+    BRAND, DOMAIN, BASE_PATH, PHONE, PHONE_INTL, EMAIL, FORM_ACTION, KEYWORD, KEYWORD_SLUG, GEO_PREFIX, EXPERIMENTO_ALPHA,
     TITULAR, NIF, DIRECCION, PROVEEDOR_FORMULARIO, PROVEEDOR_CORREO,
     KW_VARIANTS_NUCLEO, KW_SECUNDARIAS,
     CCAA, MUNICIPIOS, BARRIOS_MADRID, SLUG_ALIAS, LOCAL_NOTES,
@@ -206,7 +206,7 @@ for ccaa_name, ccaa_slug, provs in CCAA:
             "name": provincia,
             "ciudad": provincia,
             "slug": pslug,
-            "url": f"/{KEYWORD_SLUG}-{pslug}/",
+            "url": f"/{GEO_PREFIX}-{pslug}/",
             "provincia": provincia,
             "ccaa": ccaa_name,
             "ccaa_slug": ccaa_slug,
@@ -222,7 +222,7 @@ for prov, muns in MUNICIPIOS.items():
             "name": m,
             "ciudad": m,
             "slug": mslug,
-            "url": f"/{KEYWORD_SLUG}-{mslug}/",
+            "url": f"/{GEO_PREFIX}-{mslug}/",
             "provincia": prov,
             "ccaa": ccaa_name,
             "ccaa_slug": ccaa_slug,
@@ -238,7 +238,7 @@ for b in []:  # distritos de Madrid retirados: redirigen a Madrid
         "name": b,
         "ciudad": f"{b} (Madrid)",
         "slug": bslug,
-        "url": f"/{KEYWORD_SLUG}-{bslug}/",
+        "url": f"/{GEO_PREFIX}-{bslug}/",
         "provincia": "Madrid",
         "ccaa": ccaa_name,
         "ccaa_slug": ccaa_slug,
@@ -260,7 +260,7 @@ def head_block(title: str, description: str, canonical: str,
                og_image: str = "/assets/hero.jpg",
                extra_jsonld: list | None = None,
                preload_image: str | None = None,
-               noindex: bool = False) -> str:
+               noindex: bool = False, pad_meta: bool = True) -> str:
     """`<head>` común: meta, OG, Twitter, favicon, CSS preload, JSON-LD."""
     robots = '\n<meta name="robots" content="noindex,follow">' if noindex else ""
     css = f"/assets/styles.css?v={CSS_VER}" if CSS_VER else "/assets/styles.css"
@@ -268,7 +268,7 @@ def head_block(title: str, description: str, canonical: str,
     # Longitud SEO: title 30-60, meta description 120-160.
     title = clamp_title(title)
     # Las landings geo llevan meta fija y sencilla: no se rellena.
-    if not canonical.startswith(f"/{KEYWORD_SLUG}-"):
+    if pad_meta and not canonical.startswith(f"/{KEYWORD_SLUG}-"):
         description = fit_meta(description, seed=canonical)
     canonical_abs = DOMAIN + canonical
     og_image_abs = DOMAIN + og_image
@@ -1641,12 +1641,7 @@ RewriteCond %{{HTTP_HOST}} ^www\\.(.+)$ [NC]
 RewriteRule ^ https://%1%{{REQUEST_URI}} [L,R=301]
 
 # 301 de URLs antiguas → nueva arquitectura
-RewriteRule ^provincias/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-$1/ [L,R=301]
-RewriteRule ^localidades/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-$1/ [L,R=301]
 RewriteRule ^zonas/([a-z0-9-]+)/?$ /ubicaciones/ [L,R=301]
-RewriteRule ^barrios/madrid/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-madrid/ [L,R=301]
-RewriteRule ^{KEYWORD_SLUG}-madrid-[a-z0-9-]+/?$ /{KEYWORD_SLUG}-madrid/ [L,R=301]
-RewriteRule ^barrios/valencia/([a-z0-9-]+)/?$ /{KEYWORD_SLUG}-valencia-$1/ [L,R=301]
 RewriteRule ^servicios/eliminacion-humo-hollin/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
 RewriteRule ^servicios/limpieza-cocina-incendiada/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
 RewriteRule ^servicios/recuperacion-vivienda-quemada/?$ /servicios/limpieza-tras-incendio/ [L,R=301]
@@ -1815,11 +1810,11 @@ def render_post(post: dict) -> str:
             '<aside class="city-cta">'
             f'<p class="eyebrow">¿Necesitas ayuda en {post["city"]}?</p>'
             f'<p>Tenemos equipo local con desplazamiento en menos de 4 horas. '
-            f'Mira <a href="/{KEYWORD_SLUG}-{city_slug}/">'
+            f'Mira <a href="/{GEO_PREFIX}-{city_slug}/">'
             f'la landing de {post["city"]} con FAQ específica</a> '
             f'o consulta <a href="/servicios/limpieza-tras-incendio/">'
             f'qué incluye nuestro servicio</a>.</p>'
-            f'<p><a class="btn" href="/{KEYWORD_SLUG}-{city_slug}/">'
+            f'<p><a class="btn" href="/{GEO_PREFIX}-{city_slug}/">'
             f'Ver servicio en {post["city"]} →</a></p>'
             '</aside>'
         )
@@ -2366,6 +2361,11 @@ pequeñas preferencias de visualización, pero no impide el uso del sitio.</p>
 
 def clean_old() -> None:
     """Elimina el contenido antiguo (provincias/, localidades/, zonas/, barrios/, spintax/) y servicios obsoletos."""
+    # Landings con prefijo distinto del actual (p. ej. tras el cambio de URLs).
+    for prefijo in {KEYWORD_SLUG, "limpiezas"} - {GEO_PREFIX}:
+        for p in ROOT.glob(f"{prefijo}-*"):
+            if p.is_dir():
+                shutil.rmtree(p)
     for d in ["provincias", "localidades", "zonas", "barrios", "spintax"]:
         p = ROOT / d
         if p.exists():
@@ -2391,6 +2391,59 @@ def write_barrio_redirects() -> None:
         write(ROOT / f"{KEYWORD_SLUG}-{bslug}" / "index.html", html)
 
 
+def render_geo_thin(p: GeoPage) -> str:
+    """EXPERIMENTO ALPHA: landing escasa (~100 palabras) con canonical a la home."""
+    ciudad = p["name"]
+    url = p["url"]
+    title = f"Limpiezas en {ciudad}"
+    desc = f"Empresa de limpiezas en {ciudad}. Contacte con nosotros para más información."
+    texto = (
+        f"Realizamos limpiezas después de un incendio en {ciudad}. Retiramos el "
+        f"hollín de paredes, techos y muebles, eliminamos el olor a humo y "
+        f"dejamos la vivienda, el local o la nave en condiciones de volver a "
+        f"usarse. Antes de empezar hacemos una visita y te damos un presupuesto "
+        f"cerrado y sin compromiso. También preparamos las fotos y la "
+        f"documentación que suele pedir el seguro. Trabajamos en toda la zona "
+        f"de {ciudad} y sus alrededores. Atendemos {HORARIO_FRASE}. "
+        f"Si has tenido un incendio en {ciudad}, llámanos y te explicamos "
+        f"cómo podemos ayudarte."
+    )
+    jsonld = [local_business_ld(ciudad, url)]
+    head = head_block(title, desc, "/", pad_meta=False, extra_jsonld=jsonld)
+    body = f"""{header_html()}
+<main id="contenido" tabindex="-1">
+<section class="section"><div class="wrap">
+  <h1>{title}</h1>
+  <p>{texto}</p>
+  <div class="cta-row">
+    <a class="btn" href="tel:{PHONE}">Llamar {PHONE}</a>
+  </div>
+</div></section>
+</main>
+{footer_html()}"""
+    return head + body
+
+
+_RE_LANDING_LINK = re.compile(
+    r'<a\b[^>]*href="(?:https?://[^"/]+)?/(?:%s|limpiezas)-[a-z0-9-]+/?"[^>]*>(.*?)</a>'
+    % re.escape(KEYWORD_SLUG), re.S)
+
+
+def strip_landing_links() -> int:
+    """EXPERIMENTO ALPHA: quita todos los enlaces internos hacia landings geo
+    (se deja el texto del enlace). Las landings solo quedan en el sitemap."""
+    n = 0
+    for f in ROOT.rglob("*.html"):
+        if f.relative_to(ROOT).parts[0] in ("tools", "source-images", ".git"):
+            continue
+        t = f.read_text(encoding="utf-8")
+        t2, k = _RE_LANDING_LINK.subn(r"\1", t)
+        if k:
+            f.write_text(t2, encoding="utf-8")
+            n += k
+    return n
+
+
 def main() -> None:
     clean_old()
 
@@ -2402,9 +2455,11 @@ def main() -> None:
     # Geo landings
     for p in PAGES:
         slug = p["slug"]
-        dirname = f"{KEYWORD_SLUG}-{slug}"
-        write(ROOT / dirname / "index.html", render_geo_page(p))
-    write_barrio_redirects()
+        dirname = f"{GEO_PREFIX}-{slug}"
+        write(ROOT / dirname / "index.html",
+              render_geo_thin(p) if EXPERIMENTO_ALPHA else render_geo_page(p))
+    if not EXPERIMENTO_ALPHA:
+        write_barrio_redirects()
     # Ubicaciones
     write(ROOT / "ubicaciones" / "index.html", render_ubicaciones())
     # 404
@@ -2432,6 +2487,8 @@ def main() -> None:
     write(ROOT / "llms.txt", render_llms())
     write(ROOT / ".htaccess", render_htaccess())
     write(ROOT / ".nojekyll", "")
+    if EXPERIMENTO_ALPHA:
+        print(f"  Experimento Alpha: {strip_landing_links()} enlaces internos a landings retirados")
 
     total = len(PAGES) + 1 + 1 + 1 + 1 + 7  # geo + home + servicio + ubicaciones + 404 + placeholders
     print(f"Generadas {total} páginas HTML + sitemap + robots + llms + .htaccess + .nojekyll")
